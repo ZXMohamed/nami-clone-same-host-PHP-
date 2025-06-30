@@ -22,7 +22,7 @@ function getlanguage($lang) {
     
         if ($jsonData === false) {
             http_response_code(500);
-            return(json_encode(['error' => 'Could not read language file.']));
+            return(['error' => 'Could not read language file.']);
         } else {
 
             return($jsonData);
@@ -31,7 +31,7 @@ function getlanguage($lang) {
     } else {
 
         http_response_code(404);
-        return(json_encode(['error' => 'Language file not found.']));
+        return(['error' => 'Language file not found.']);
 
     }
 
@@ -50,7 +50,7 @@ function getsocial() {
     
         if ($jsonData === false) {
             http_response_code(500);
-            return(json_encode(['error' => 'Could not read social file.']));
+            return(['error' => 'Could not read social file.']);
         } else {
 
             return($jsonData);
@@ -59,7 +59,7 @@ function getsocial() {
     } else {
 
         http_response_code(404);
-        return(json_encode(['error' => 'social file not found.']));
+        return(['error' => 'social file not found.']);
 
     }
 
@@ -94,35 +94,57 @@ function getlocation() {
 
 }
 
+//*companyfile storage
+// echo "<br>".getcompanyfile();
+function getcompanyfile() {
+    
+    $pdf = '../storage/companyfile/docs/GgRwfmRFyX1725454186.pdf';
+    
+    if (file_exists($pdf)) {
+
+        return(['file' => $pdf]);
+
+    } else {
+
+        http_response_code(404);
+        return(['error' => 'location file not found.']);
+
+    }
+
+
+}
+
 //*servicesimage storage
 // echo "<br>".getservicesimage("all");
 function getservicesimage($id) {
 
-    $path='../storage/services/images/';
+    $path='/storage/services/images/';
     $images=[];
     $imagesarr=[];
+    $type = ".svg";
 
     if($id=="all"){
-        $images = array_diff(scandir($path), ['.', '..']);
+
+        $images = array_diff(scandir("../".$path), ['.', '..']);
+
+    }else if(file_exists("../".$path.$id.$type)){
+
+        $images = [$id.$type];
+
     }else{
-        $images = [$id.'.svg'];
+
+        http_response_code(404);
+        $imagesarr=array_merge($imagesarr,["id-" . $id => ['error' => 'image file not found.']]);
+
     }
 
     foreach($images as $img){
 
-        if (file_exists($path.$img)) {
-            $imagesarr=array_merge($imagesarr,[explode(".",$img)[0] =>['image' => $path.$img]]);
-            
-        } else {
-            
-            http_response_code(404);
-            $imagesarr=array_merge($imagesarr,[explode(".",$img)[0] =>['error' => 'image file not found.']]);
-    
-        }
+        $imagesarr=array_merge($imagesarr,["id-" . explode(".",$img)[0] => ['image' => $path.$img]]);
 
     }    
 
-    return(json_encode($imagesarr));
+    return($imagesarr);
 
 }
 //*whysecimage storage
@@ -157,31 +179,33 @@ function getwhysecimage() {
 // echo "<br>".getproductsimage("all");
 function getproductsimage($id) {
 
-    $path='../storage/products/images/';
+    $path='/storage/products/images/';
     $images=[];
     $imagesarr=[];
+    $type = ".webp";
 
     if($id=="all"){
-        $images = array_map('basename', glob($path . '/*', GLOB_ONLYDIR));
+        $images = array_map('basename', glob("../".$path . '/*', GLOB_ONLYDIR));
     }else{
         $images = [$id];
     }
 
     foreach($images as $img){
 
-        if (file_exists($path.$img."/".$img.".webp")) {
-            $imagesarr=array_merge($imagesarr,[$img =>['image' => $path.$img."/".$img.".webp"]]);
+        if (file_exists("../".$path.$img."/".$img.$type)) {
+
+            $imagesarr=array_merge($imagesarr,["id-" . $img =>['image' => $path.$img."/".$img.$type]]);
             
         } else {
             
             http_response_code(404);
-            $imagesarr=array_merge($imagesarr,[$img =>['error' => 'image file not found.']]);
+            $imagesarr=array_merge($imagesarr,["id-" . $img =>['error' => 'image file not found.']]);
     
         }
 
     }    
 
-    return(json_encode($imagesarr));
+    return($imagesarr);
 
 }
 
@@ -189,31 +213,30 @@ function getproductsimage($id) {
 // echo "<br>".getservicesbadgeimage("all");
 function getservicesbadgeimage($id) {
 
-    $path='../storage/servicebadge/images/';
+    $path='/storage/servicebadge/images/';
     $images=[];
     $imagesarr=[];
+    $type = ".svg";
+
 
     if($id=="all"){
-        $images = array_diff(scandir($path), ['.', '..']);
-    }else{
-        $images = [$id.'.svg'];
+        $images = array_diff(scandir("../".$path), ['.', '..']);
+    }else if(file_exists("../".$path.$id.$type)){
+        $images = [$id.$type];
+    }else {
+
+        http_response_code(404);
+        $imagesarr=array_merge($imagesarr,["id-" . $id =>['error' => 'image file not found.']]);
+    
     }
 
     foreach($images as $img){
 
-        if (file_exists($path.$img)) {
-            $imagesarr=array_merge($imagesarr,[explode(".",$img)[0] =>['image' => $path.$img]]);
-            
-        } else {
-            
-            http_response_code(404);
-            $imagesarr=array_merge($imagesarr,[explode(".",$img)[0] =>['error' => 'image file not found.']]);
-    
-        }
+        $imagesarr=array_merge($imagesarr,["id-" . explode(".",$img)[0] =>['image' => $path.$img]]);
 
     }    
 
-    return(json_encode($imagesarr));
+    return($imagesarr);
 
 }
 

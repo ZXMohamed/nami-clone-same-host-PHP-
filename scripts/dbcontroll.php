@@ -1,6 +1,7 @@
 <?php
 
-include("./configrution.php");
+// $basedir = dirname(__FILE__) . DIRECTORY_SEPARATOR;
+include("configrution.php");
 
 //*services db 
 //$all load services
@@ -14,7 +15,9 @@ function getservices($id) {
     $services=[];
     $objectives=[];
 
-    $servicessql = ($id=="all")?"SELECT * FROM services":"SELECT * FROM services where id = ".$id;
+    // $servicessql = ($id=="all")?"SELECT * FROM services":"SELECT * FROM services where id = ".$id;
+    $objectivesgroup = "CONCAT('[', GROUP_CONCAT('\"', objectives.objective, '\"'), ']')";
+    $servicessql = "SELECT services.id,services.title,services.description,".$objectivesgroup." as objectives FROM services LEFT JOIN objectives ON objectives.id = services.id ".(($id=="all")? "" : "where services.id = ".$id)." GROUP BY services.id";
     $servicesresult = $conn->query($servicessql);
 
     if ($servicesresult->num_rows > 0) {
@@ -27,21 +30,21 @@ function getservices($id) {
 
     }
 
-    $objectivessql = ($id=="all")?"SELECT * FROM objectives":"SELECT * FROM objectives  where id = ".$id;
-    $objectivesresult = $conn->query($objectivessql);
+    // $objectivessql = ($id=="all")?"SELECT * FROM objectives":"SELECT * FROM objectives  where id = ".$id;
+    // $objectivesresult = $conn->query($objectivessql);
 
-    if ($objectivesresult->num_rows > 0) {
+    // if ($objectivesresult->num_rows > 0) {
 
-        $objectives = $objectivesresult->fetch_all(MYSQLI_ASSOC);
+    //     $objectives = $objectivesresult->fetch_all(MYSQLI_ASSOC);
 
-    } else {
+    // } else {
 
-        //$send {}
+    //     //$send {}
 
-    }
+    // }
 
     //$assemble data
-    $asm = array_merge($services,$objectives);
+    $asm = array_merge($services);//$objectives
 
 
 
@@ -121,7 +124,9 @@ function getproducts($id) {
     $features=[];
     $programminglanguages=[];
 
-    $productssql = ($id=="all")?"SELECT * FROM products":"SELECT * FROM products where id = ".$id;
+    // $productssql = ($id=="all")?"SELECT * FROM products":"SELECT * FROM products where id = ".$id;
+    $servicebadgesgroup = "CONCAT('[', GROUP_CONCAT('{ \"id\" : \"', `service-badge`.id, '\",' , '\"title\" : \"', `service-badge`.title, '\" }'), ']')";
+    $productssql = "SELECT products.id,products.title,products.description,".$servicebadgesgroup." as servicebadges FROM products_service_badge psb JOIN products ON products.id = psb.pid JOIN `service-badge` ON `service-badge`.id = psb.sbid ".(($id=="all")? "" : "where products.id = ".$id)." GROUP BY products.id;";
     $productsresult = $conn->query($productssql);
 
     if ($productsresult->num_rows > 0) {
@@ -134,22 +139,24 @@ function getproducts($id) {
 
     }
 
-    $servicebadgesql = ($id=="all")?"SELECT * FROM products_service_badge":"SELECT * FROM products_service_badge where pid = ".$id;
-    $servicebadgeresult = $conn->query($servicebadgesql);
+    // $servicebadgesql = ($id=="all")?"SELECT * FROM products_service_badge":"SELECT * FROM products_service_badge where pid = ".$id;
+    // $servicebadgeresult = $conn->query($servicebadgesql);
 
-    if ($servicebadgeresult->num_rows > 0) {
+    // if ($servicebadgeresult->num_rows > 0) {
 
-        $servicebadge = $servicebadgeresult->fetch_all(MYSQLI_ASSOC);
+    //     $servicebadge = $servicebadgeresult->fetch_all(MYSQLI_ASSOC);
 
-    } else {
+    // } else {
 
-        //$send []
+    //     //$send []
 
-    }
+    // }
 
     //$if $id != all => get 
     if($id != "all"){
-        $objectivessql = "SELECT * FROM products_objectives  where id = ".$id;
+        $servicebadgesgroup = "CONCAT('[', GROUP_CONCAT('{ \"id\" : \"', `service-badge`.id, '\",' , '\"title\" : \"', `service-badge`.title, '\" }'), ']')";
+        $objectivesgroup = "CONCAT('[', GROUP_CONCAT('\"', products_objectives.objective, '\"'), ']')";
+        $objectivessql = "SELECT products.id,products.title,products.description,".$servicebadgesgroup."as servicebadges,".$objectivesgroup." as objectives FROM products_service_badge psb JOIN products ON products.id = psb.pid JOIN `service-badge` ON `service-badge`.id = psb.sbid JOIN products_objectives ON products_objectives.id = products.pid where products.id = ".$id." GROUP BY products.id;";
         $objectivesresult = $conn->query($objectivessql);
 
         if ($objectivesresult->num_rows > 0) {
@@ -191,7 +198,7 @@ function getproducts($id) {
     }
 
     //$assemble data
-    $asm = array_merge($products,$servicebadge,$objectives,$features,$programminglanguages);
+    $asm = array_merge($products,$objectives,$features,$programminglanguages);//$servicebadge
 
 
 

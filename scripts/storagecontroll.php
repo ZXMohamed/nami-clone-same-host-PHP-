@@ -98,11 +98,11 @@ function getlocation() {
 // echo "<br>".getcompanyfile();
 function getcompanyfile() {
     
-    $pdf = '../storage/companyfile/docs/GgRwfmRFyX1725454186.pdf';
+    $pdf = '/storage/companyfile/docs/GgRwfmRFyX1725454186.pdf';
     
-    if (file_exists($pdf)) {
+    if (file_exists("..".$pdf)) {
 
-        return(['file' => $pdf]);
+        return(['url' => "http://localhost/nami-clone-data-api".$pdf]);
 
     } else {
 

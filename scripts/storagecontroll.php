@@ -140,7 +140,7 @@ function getservicesimage($id) {
 
     foreach($images as $img){
 
-        $imagesarr=array_merge($imagesarr,["id-" . explode(".",$img)[0] => ['image' => $path.$img]]);
+        $imagesarr=array_merge($imagesarr,["id-" . explode(".",$img)[0] => ['image' => "http://localhost/nami-clone-data-api".$path.$img]]);
 
     }    
 
@@ -194,7 +194,7 @@ function getproductsimage($id) {
 
         if (file_exists("../".$path.$img."/".$img.$type)) {
 
-            $imagesarr=array_merge($imagesarr,["id-" . $img =>['image' => $path.$img."/".$img.$type]]);
+            $imagesarr=array_merge($imagesarr,["id-" . $img =>['image' => "http://localhost/nami-clone-data-api".$path.$img."/".$img.$type]]);
             
         } else {
             
@@ -232,7 +232,7 @@ function getservicesbadgeimage($id) {
 
     foreach($images as $img){
 
-        $imagesarr=array_merge($imagesarr,["id-" . explode(".",$img)[0] =>['image' => $path.$img]]);
+        $imagesarr=array_merge($imagesarr,["id-" . explode(".",$img)[0] =>['image' => "http://localhost/nami-clone-data-api".$path.$img]]);
 
     }    
 

@@ -17,7 +17,7 @@ function getservices($id) {
 
     // $servicessql = ($id=="all")?"SELECT * FROM services":"SELECT * FROM services where id = ".$id;
     $objectivesgroup = "CONCAT('[', GROUP_CONCAT('\"', objectives.objective, '\"'), ']')";
-    $servicessql = "SELECT services.id,services.title,services.description,".$objectivesgroup." as objectives FROM services LEFT JOIN objectives ON objectives.id = services.id ".(($id=="all")? "" : "where services.id = ".$id)." GROUP BY services.id";
+    $servicessql = "SELECT services.id,services.title,services.description,".$objectivesgroup." as objectives FROM services JOIN objectives ON objectives.id = services.id ".(($id=="all")? "" : "where services.id = ".$id)." GROUP BY services.id";
     $servicesresult = $conn->query($servicessql);
 
     if ($servicesresult->num_rows > 0) {

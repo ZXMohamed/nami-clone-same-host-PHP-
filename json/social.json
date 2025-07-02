@@ -36,6 +36,7 @@
         }
     },
     "phone":{
+        "title":"+201099347981",
         "link":"tel:+201099347981",
         "icon":{
             "image":"http://localhost/nami-clone-data-api/storage/social/images/phone.svg",
@@ -43,7 +44,8 @@
         }
     },
     "email":{
-        "link":"info@nami-tec.com",
+        "title":"info@nami-tec.com",
+        "link":"mailto:info@nami-tec.com",
         "icon":{
             "outline":"http://localhost/nami-clone-data-api/storage/social/images/mail.svg"
         }

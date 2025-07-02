@@ -1,8 +1,7 @@
 {
-    "location":{
-        "icon":{
-            "outlined":"../storage/social/images/facebook.svg"
-        },
-        "address":"Nasr city - MAKRM EBEED /Al-Khair Tower - Al-Najjar Street - Shebin Al-Koum - Menoufia"
-    }
+    "link":"https://www.google.com/maps/place/NAMI/@30.5721273,31.005378,17z/data=!3m1!4b1!4m6!3m5!1s0x14f7d7535f84af0b:0x6cb07bdd6958300f!8m2!3d30.5721228!4d31.0099914!16s%2Fg%2F11w267jp1l?authuser=0&coh=219816&entry=tts&g_ep=EgoyMDI0MDgxOC4wKgBIAVAD",
+    "icon":{
+        "outline":"http://localhost/nami-clone-data-api/storage/location/location.svg"
+    },
+    "address":"Nasr city - MAKRM EBEED /Al-Khair Tower - Al-Najjar Street - Shebin Al-Koum - Menoufia"
 }

@@ -2,11 +2,13 @@
 include ("../scripts/dbcontroll.php");
 include ("../scripts/storagecontroll.php");
 
+header("Access-Control-Allow-Origin: *");
+
 if ($_SERVER["REQUEST_METHOD"] == "GET") {
 
     $id = count($_GET)==0?"all":htmlspecialchars($_GET['id']);
 
-    if (empty($id)|| $id=="all") {
+    if (empty($id) || $id=="all") {
         
         //$get all services data from db
         //$get all services image from storage

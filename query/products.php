@@ -2,6 +2,8 @@
 include ("../scripts/dbcontroll.php");
 include ("../scripts/storagecontroll.php");
 
+header("Access-Control-Allow-Origin: *");
+
 if ($_SERVER["REQUEST_METHOD"] == "GET") {
 
     $id = count($_GET)==0?"all":htmlspecialchars($_GET['id']);

@@ -1,42 +1,50 @@
 {
     "facebook":{
+        "title":"facebook",
         "link":"https://www.facebook.com/namitecgroup/",
         "icon":{ 
             "fill" : "http://localhost/nami-clone-data-api/storage/social/images/facebook.svg"
         }
     },
     "linkedin":{
+        "title":"linkedin",
         "link":"https://www.linkedin.com/company/namitec/?viewAsMember=true",
         "icon":{
             "fill":"http://localhost/nami-clone-data-api/storage/social/images/linkedin.svg"
         }
     },
     "x":{
+        "title":"x",
         "link":"https://www.x.com/nami_software",
         "icon":{
             "fill":"http://localhost/nami-clone-data-api/storage/social/images/x.svg"
         }
     },
     "instagram":{
+        "title":"instagram",
         "link":"https://www.instagram.com/nami_software",
         "icon":{
             "fill":"http://localhost/nami-clone-data-api/storage/social/images/instagram.svg"
         }
     },
     "snapchat":{
+        "title":"snapchat",
         "link":"https://www.snapchat.com/add/namifortech?share_id=NkdTI5a2Ro0&locale=ar-EG",
         "icon":{
             "fill":"http://localhost/nami-clone-data-api/storage/social/images/snapchat.svg"
         }
     },
     "whatsapp":{
+        "title":"whatsapp",
+        "number":"+201099347981",
         "link":"https://Wa.me/+201099347981",
         "icon":{
             "image":"http://localhost/nami-clone-data-api/storage/social/images/whatsapp.svg"
         }
     },
     "phone":{
-        "title":"+201099347981",
+        "title":"phone",
+        "number":"+201099347981",
         "link":"tel:+201099347981",
         "icon":{
             "image":"http://localhost/nami-clone-data-api/storage/social/images/phone.svg",
@@ -44,10 +52,29 @@
         }
     },
     "email":{
-        "title":"info@nami-tec.com",
-        "link":"mailto:info@nami-tec.com",
-        "icon":{
-            "outline":"http://localhost/nami-clone-data-api/storage/social/images/mail.svg"
+        "support":{
+            "title":"Support",
+            "title-en":"Support",
+            "title-ar":"الدعم",
+            "email":"info@nami-tec.com",
+            "link":"mailto:info@nami-tec.com",
+            "icon":{
+                "outline":"http://localhost/nami-clone-data-api/storage/social/images/mail.svg"
+            }
+        },
+        "humanResources":{
+            "title":"Human resources",
+            "title-en":"Human resources",
+            "title-ar":"الموارد البشرية",
+            "email":"hr@nami-tec.com",
+            "link":"mailto:hr@nami-tec.com"
+        },
+        "sales":{
+            "title":"Sales and marketing",
+            "title-en":"Sales and marketing",
+            "title-ar":"المبيعات والتسويق",
+            "email":"sales@nami-tec.com",
+            "link":"mailto:sales@nami-tec.com"
         }
     }
 }

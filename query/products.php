@@ -2,11 +2,16 @@
 include ("../scripts/dbcontroll.php");
 include ("../scripts/storagecontroll.php");
 
-header("Access-Control-Allow-Origin: *");
+// header("Access-Control-Allow-Origin: *");
+header("Access-Control-Allow-Origin: ". $_SERVER['HTTP_ORIGIN']);
+header('Content-Type: application/json; charset=utf-8');
+header("Access-Control-Allow-Credentials: true");
+header("Access-Control-Allow-Methods: GET, POST, OPTIONS");
+header("Access-Control-Allow-Headers: Content-Type, Authorization");
 
 if ($_SERVER["REQUEST_METHOD"] == "GET") {
 
-    $id = count($_GET)==0?"all":htmlspecialchars($_GET['id']);
+    $id = array_key_exists("id", $_GET)?htmlspecialchars($_GET['id']):"all";
 
     if (empty($id)|| $id=="all") {
         //$get all products data from db
@@ -21,7 +26,7 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
 
         foreach($products as $product){
 
-            $productservicebadges = json_decode($product['servicebadges'],true);
+            $productservicebadges = json_decode($product['serviceBadges'],true);
 
             $newproductservicebadges=[];
 
@@ -30,7 +35,7 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
                 $newproductservicebadges = array_merge($newproductservicebadges,$newpsb);
             }
 
-            $product['servicebadges'] = $newproductservicebadges;
+            $product['serviceBadges'] = $newproductservicebadges;
             
             $new = ["id-" . $product['id'] => array_merge($product,$images['id-' . $product['id']])];
             
@@ -52,7 +57,7 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
 
         foreach($products as $product){
 
-            $productservicebadges = json_decode($product['servicebadges'],true);
+            $productservicebadges = json_decode($product['serviceBadges'],true);
 
             $newproductservicebadges=[];
 
@@ -62,7 +67,7 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
                 $newproductservicebadges = array_merge($newproductservicebadges,$newpsb);
             }
 
-            $product['servicebadges'] = $newproductservicebadges;
+            $product['serviceBadges'] = $newproductservicebadges;
             
             $new = ["id-" . $product['id'] => array_merge($product,$images['id-' . $product['id']])];
             

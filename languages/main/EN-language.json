@@ -1,0 +1,152 @@
+{
+    "page":{
+        "language":"en",
+        "direction":"ltr",
+        "title":"Nami Software Solutions",
+        "meta":{}
+    },
+    "navBar":{
+        "navLogo":"http://localhost/nami-clone-data-api/storage/images/global/namilogo-EN.svg",
+        "navTabs":["Home","About us","Services","Our products","Portfolio","Marketing","Blogs","Careers","Contact us"]
+    },
+    "home":{
+        "title":{
+            "first" : "Nami",
+            "middle" : "Software",
+            "last" : "Solutions"
+        },
+        "description":"For website design and development services and phone applications operating on the Android and iOS operating systems, the company provides integrated web solutions to all institutions in the world and has a huge customer base in all countries of the world.",
+        "buttons":{
+            "portfolio":"Portfolio",
+            "ourProducts":"our Products",
+            "requestQuotation":"Request for Quotation"
+        }
+    },
+    "requestQuotation":{
+        "form":{
+            "title":"",
+            "inputs":{
+                "name":"Name",
+                "email":"Email",
+                "phone":"Phone",
+                "description":"Description"
+            },
+            "submit":"Send"
+        }
+    },
+    "about":{
+        "title":"Know about us ..",
+        "subtitle":"Nami is a company specialized in providing Integrated web services",
+        "description":"Starting from graphic design to programming and designing smart phone applications, Nami strivesAnd its work team from the day of its establishment until it became one of the most important Arab web development companies, and weWe know the path and we are walking on it with great strides.",
+        "buttons":{
+            "companyFile":"Download the company file"
+        },
+        "establishment":{
+            "title":"Establishment",
+            "establishmentDate":"2017"
+        }
+    },
+    "our":{
+        "vision":{
+            "title":"Our vision",
+            "description":"We seek to be the world's leading company in providing innovative technological solutions that help organizations achieve digital excellence and enhance their presence on the Internet in a unique and distinct way."
+        },
+        "message":{
+            "title":"Our message",
+            "description":"We empower our clients by providing website and mobile application design and development solutions that combine creativity, advanced technology, and a unique user experience to achieve their sustainable digital success."
+        },
+        "values":{
+            "title":"Our values",
+            "description":"We at Nami Corporation are proud of a set of core values ​​that drive our operations, build our relationships with our customers, and define our approach to providing integrated technology solutions.",
+            "values":[ { "title": "Innovation" }, { "title": "Quality"}, { "title": "Focus on the client" }, { "title": "Teamwork" }, { "title": "Quick response"}, { "title": "Continuous learning"}, { "title": "Sustainability" }]
+        }
+    },
+    "services":{
+        "title":"Our Services",
+        "subtitle":"Where quality meets innovation",
+        "description":"Nami Foundation provides integrated digital solutions for resale in website design And mobile applications. We resell upgraded products with the highest quality standards to meet your needs.",
+        "buttons":{
+            "readMore":"ReadMore"
+        }
+    },
+    "products":{
+        "header":{
+            "title":"Our products",
+            "subtitle":"Where quality meets innovation",
+            "buttons":{
+                "headerButton":"Show all"
+            }
+        }
+    },
+    "statistics":{
+        "title":"Statistics",
+        "subtitle":"Good planning is not enough Great callings require the extraordinary!"
+    },
+    "projects":{
+        "header":{
+            "title":"Newest portfolio",
+            "subtitle":"We bring your digital vision to life",
+            "buttons":{
+                "headerButton":"Show all"
+            }
+        }
+    },
+    "careers":{
+        "title":"Careers",
+        "subtitle":"Build your future with our company",
+        "description":"At our company, we strive to create an environment focused on learning and striving to achieve a person's fullest potential. We got itWe maintain a prominent presence in the industry thanks to our continuous efforts, and we invite you to be part of the story of our continuous development.",
+        "form":{
+            "title":"Upload your CV",
+            "inputs":{
+                "name":"Full name",
+                "phone":"phone number",
+                "job":"select the job",
+                "cvFile":{"title":"choose file","noFile":"No file chosen"}
+            },
+            "submit":"Apply now"
+        }
+    },
+    "contact":{
+        "title":"Contact with us",
+        "subtitle":"Let us help you build your next app.",
+        "description":"Our team of professionals is committed to delivering exceptional results in software development and technical project management. Share your project details with us so we can create a custom experience that meets your vision.",
+        "form":{
+            "title":"",
+            "inputs":{
+                "name":"name",
+                "email":"email",
+                "phone":"phone",
+                "subject":"subject",
+                "message":"message"
+            },
+            "submit":"Send"
+        },
+        "locationTitle":"Visit us",
+        "supportTitle":"Message us",
+        "callTitle":"Call us at"
+    },
+    "ticker":{
+        "items":["Software","Graphic Design","Information Security","E-Commerce","Search Engine Optimization (SEO)","Digital marketing","Project management","Machine learning","Web development"]
+    },
+    "footer":{
+        "footerLogo":"http://localhost/nami-clone-data-api/storage/images/global/namilogo-EN.svg",
+        "description":"At Integrated Solutions, we combine creativity and professionalism to transform your ideas into inspiring digital experiences. Connect with us today to achieve tangible success together.",
+        "tabs":{
+            "services":{
+                "title":"Services",
+                "items":["Design services","Cloud services","Technical consulting","Digital marketing","Mobile application development","Website development"]
+            },
+            "links":{
+                "title":"Links",
+                "items":["Home","About us","Services","Contact us"]
+            },
+            "contactEmail":{
+                "title":"Contact email",
+                "items":["Support","Human resources","Sales and marketing"]
+            }
+        },
+        "downBar":{
+            "copyRights":"© 2025 All rights reserved for Nami Software Development Company."
+        }
+    }
+}

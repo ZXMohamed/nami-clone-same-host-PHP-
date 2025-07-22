@@ -3,5 +3,7 @@
     "icon":{
         "outline":"http://localhost/nami-clone-data-api/storage/location/location.svg"
     },
-    "address":"Nasr city - MAKRM EBEED /Al-Khair Tower - Al-Najjar Street - Shebin Al-Koum - Menoufia"
+    "address":"Nasr city - MAKRM EBEED /Al-Khair Tower - Al-Najjar Street - Shebin Al-Koum - Menoufia",
+    "address-en":"Nasr city - MAKRM EBEED /Al-Khair Tower - Al-Najjar Street - Shebin Al-Koum - Menoufia",
+    "address-ar":"مدينة نصر ، مكرم عبيد / برج الخير، شبين الكوم، المنوفية"
 }

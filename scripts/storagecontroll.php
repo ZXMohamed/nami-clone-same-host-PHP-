@@ -2,17 +2,42 @@
 
 //*language storage
 // echo "<br>".getlanguage("ar");
-function getlanguage($lang) {
+function getavailablelanguages() {
+
+    $jsonFilePath = "../languages/availablelanguages.json";
     
-    switch (strtolower($lang)) {
-        case "en":
-            $jsonFilePath = '../languages/EN.json';
+    if (file_exists($jsonFilePath)) {
+    
+        $jsonData = file_get_contents($jsonFilePath);
+    
+        if ($jsonData === false) {
+            http_response_code(500);
+            return(['error' => 'Could not read language file.']);
+        } else {
+
+            return($jsonData);
+        }
+
+    } else {
+
+        http_response_code(404);
+        return(['error' => 'Language file not found.']);
+
+    }
+
+
+}
+function getlanguage($lang,$page) {
+    
+    switch ($lang) {
+        case "EN":
+            $jsonFilePath = '../languages/'.$page.'/EN-language.json';
             break;
-        case "ar":
-            $jsonFilePath = '../languages/AR.json';
+        case "AR":
+            $jsonFilePath = '../languages/'.$page.'/AR-language.json';
             break;
         default:
-            $jsonFilePath = '../languages/EN.json';
+            $jsonFilePath = '../languages/'.$page.'/EN-language.json';
             break;
     }
     
@@ -206,6 +231,8 @@ function getproductsimage($id) {
     }    
 
     return($imagesarr);
+
+    //! product file ###########--
 
 }
 

@@ -1,0 +1,4484 @@
+{
+    "Mqane App": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/Hy9SQi3cHxlhYGeprddMYZ/%D9%85%D9%82%D8%A7%D9%86%D9%8A?page-id=0%3A1&node-id=2201-3443&starting-point-node-id=3%3A2040&t=DP8vnO2ng8KwFpjG-1"
+            },
+            {
+                "title": "website",
+                "link": "https://mqane.com/"
+            },
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/us/app/%D9%85%D9%82%D8%A7%D9%86%D9%8A-mqane/id6477574946"
+            },
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.nami.maqane"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "F": [
+            "Efficiently Manage Care Schedules",
+            "Record Health Data for Each Livestock"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/oasQ6NATs01724050274.webp"
+        ],
+        "PV": [
+            "https://nami-tec.com/storage/images/projectImage/kc70nR3ta81724676458.webp",
+            "https://nami-tec.com/storage/images/projectImage/3kY39Mh49g1724676459.webp",
+            "https://nami-tec.com/storage/images/projectImage/KmkJoA0Igp1724676457.webp",
+            "https://nami-tec.com/storage/images/projectImage/VcZqOFAF2i1724676458.webp",
+            "https://nami-tec.com/storage/images/projectImage/ocCMP1XaZt1724676456.webp",
+            "https://nami-tec.com/storage/images/projectImage/o9jSiVMABK1724676457.webp",
+            "https://nami-tec.com/storage/images/projectImage/LfYFLuDwWd1724676456.webp"
+        ],
+        "ar": {
+            "name": "مقاني",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/Hy9SQi3cHxlhYGeprddMYZ/%D9%85%D9%82%D8%A7%D9%86%D9%8A?page-id=0%3A1&node-id=2201-3443&starting-point-node-id=3%3A2040&t=DP8vnO2ng8KwFpjG-1"
+                },
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://mqane.com/"
+                },
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/us/app/%D9%85%D9%82%D8%A7%D9%86%D9%8A-mqane/id6477574946"
+                },
+                {
+                    "title": "تطبيق أندرويد",
+                    "link": "https://play.google.com/store/apps/details?id=com.nami.maqane"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "F": [
+                "إدارة جداول الرعاية بكفاءة",
+                "سجيل بيانات صحية لكل حلال"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/oasQ6NATs01724050274.webp"
+            ],
+            "PV": [
+                "https://nami-tec.com/storage/images/projectImage/kc70nR3ta81724676458.webp",
+                "https://nami-tec.com/storage/images/projectImage/3kY39Mh49g1724676459.webp",
+                "https://nami-tec.com/storage/images/projectImage/KmkJoA0Igp1724676457.webp",
+                "https://nami-tec.com/storage/images/projectImage/VcZqOFAF2i1724676458.webp",
+                "https://nami-tec.com/storage/images/projectImage/ocCMP1XaZt1724676456.webp",
+                "https://nami-tec.com/storage/images/projectImage/o9jSiVMABK1724676457.webp",
+                "https://nami-tec.com/storage/images/projectImage/LfYFLuDwWd1724676456.webp"
+            ]
+        }
+    },
+    "Aqarverse": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/SxMXDamCXHm6FhH0jFs7OX/Aqarverse?node-id=0-1&viewport=352%2C105%2C0.02&t=twx0F74cRPP2QY8b-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A51"
+            },
+            {
+                "title": "website",
+                "link": "https://www.aqarverse.com/"
+            },
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.app.aqaarverse"
+            },
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/us/app/aqar-verse/id6503445241"
+            }
+        ],
+        "PL": [
+            "PHP"
+        ],
+        "F": [
+            "Integration to maintenance systems.",
+            "Integration to financial systems.",
+            "Complete property record with engineering data.",
+            "Easy communication with brokers.",
+            "Enhances spatial decision making through analytics.",
+            "Smart city and smart home capabilities."
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/bQu8UY4aWK1724053406.webp"
+        ],
+        "ar": {
+            "name": "عقار فيرس",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/SxMXDamCXHm6FhH0jFs7OX/Aqarverse?node-id=0-1&viewport=352%2C105%2C0.02&t=twx0F74cRPP2QY8b-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A51"
+                },
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://www.aqarverse.com/"
+                },
+                {
+                    "title": "تطبيق أندرويد",
+                    "link": "https://play.google.com/store/apps/details?id=com.app.aqaarverse"
+                },
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/us/app/aqar-verse/id6503445241"
+                }
+            ],
+            "PL": [
+                "PHP"
+            ],
+            "F": [
+                "تكامل مع أنظمة الصيانة.",
+                "تكامل مع الأنظمة المالية.",
+                "سجل عقاري متكامل مع البيانات الهندسية.",
+                "تحديث حالة الوحدات ومتابعة التنفيذ.",
+                "تعزيز اتخاذ القرارات المكانية من خلال التحليلات.",
+                "قدرات المدن الذكية والمنازل الذكية."
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/bQu8UY4aWK1724053406.webp"
+            ]
+        }
+    },
+    "Lak Hadereen": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/9WTn2sc1Y0ukn1drn24Zct/%D8%AD%D8%A7%D8%B6%D8%B1%D9%8A%D9%86?node-id=0-1&t=89aKHgd2DG5FyqA4-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A101"
+            },
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/us/app/hadreen-%D8%AD%D8%A7%D8%B6%D8%B1%D9%8A%D9%86/id6470710514"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/5AGKRBpWC81724576338.webp"
+        ],
+        "PV": [
+            "https://nami-tec.com/storage/images/projectImage/HH065yGaTG1724580521.webp",
+            "https://nami-tec.com/storage/images/projectImage/xBwNRg71Gq1724580521.webp",
+            "https://nami-tec.com/storage/images/projectImage/uqBMLYJKX91724580521.webp",
+            "https://nami-tec.com/storage/images/projectImage/zgJ5gBtYXx1724580377.webp",
+            "https://nami-tec.com/storage/images/projectImage/MhBZpDezhY1724580378.webp",
+            "https://nami-tec.com/storage/images/projectImage/3h9UbAOgl51724580377.webp",
+            "https://nami-tec.com/storage/images/projectImage/JVGdSieXKs1724580377.webp"
+        ],
+        "ar": {
+            "name": "لك حاضرين",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/9WTn2sc1Y0ukn1drn24Zct/%D8%AD%D8%A7%D8%B6%D8%B1%D9%8A%D9%86?node-id=0-1&t=89aKHgd2DG5FyqA4-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A101"
+                },
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/us/app/hadreen-%D8%AD%D8%A7%D8%B6%D8%B1%D9%8A%D9%86/id6470710514"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/5AGKRBpWC81724576338.webp"
+            ],
+            "PV": [
+                "https://nami-tec.com/storage/images/projectImage/HH065yGaTG1724580521.webp",
+                "https://nami-tec.com/storage/images/projectImage/xBwNRg71Gq1724580521.webp",
+                "https://nami-tec.com/storage/images/projectImage/uqBMLYJKX91724580521.webp",
+                "https://nami-tec.com/storage/images/projectImage/zgJ5gBtYXx1724580377.webp",
+                "https://nami-tec.com/storage/images/projectImage/MhBZpDezhY1724580378.webp",
+                "https://nami-tec.com/storage/images/projectImage/3h9UbAOgl51724580377.webp",
+                "https://nami-tec.com/storage/images/projectImage/JVGdSieXKs1724580377.webp"
+            ]
+        }
+    },
+    "Kreaz": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Kreaz/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/YZ8mkhYGdO1726080537.webp"
+        ],
+        "ar": {
+            "name": "كريز",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Kreaz/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/YZ8mkhYGdO1726080537.webp"
+            ]
+        }
+    },
+    "Ditchit": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/Ditch-it/index.html"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/WdQ90Wtr5a1725349238.webp"
+        ],
+        "ar": {
+            "name": "Ditchit",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/Ditch-it/index.html"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/WdQ90Wtr5a1725349238.webp"
+            ]
+        }
+    },
+    "Jobs In Saudi": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://jobsinsaudi.me/"
+            },
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.app.jobsinsaudi"
+            },
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/eg/app/jobs-in-saudi/id6504855590"
+            },
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/fKNel12Mef0RGp5UTblsPY/Jobs-in-saudi?node-id=0-1&viewport=-1414%2C601%2C0.38&t=7wqDpWJGrIRlaZ0i-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A19"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Android",
+            "Switf"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/kIKg4fHn6U1724586429.webp",
+            "https://nami-tec.com/storage/images/projectImage/aZdDzvwBjS1724586453.webp"
+        ],
+        "PV": [
+            "https://nami-tec.com/storage/images/projectImage/J9RqgTgcUT1724586602.webp",
+            "https://nami-tec.com/storage/images/projectImage/B84jLbhKnE1724586603.webp",
+            "https://nami-tec.com/storage/images/projectImage/4RMTXIloAf1724586603.webp",
+            "https://nami-tec.com/storage/images/projectImage/xnyN00RwZo1724586601.webp",
+            "https://nami-tec.com/storage/images/projectImage/X0ZQnlFqVj1724586602.webp",
+            "https://nami-tec.com/storage/images/projectImage/GXqX2DtmC01724586602.webp"
+        ],
+        "ar": {
+            "name": "الوظائف في السعودية",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://jobsinsaudi.me/"
+                },
+                {
+                    "title": "تطبيق أندرويد",
+                    "link": "https://play.google.com/store/apps/details?id=com.app.jobsinsaudi"
+                },
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/eg/app/jobs-in-saudi/id6504855590"
+                },
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/fKNel12Mef0RGp5UTblsPY/Jobs-in-saudi?node-id=0-1&viewport=-1414%2C601%2C0.38&t=7wqDpWJGrIRlaZ0i-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A19"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Android",
+                "Switf"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/kIKg4fHn6U1724586429.webp",
+                "https://nami-tec.com/storage/images/projectImage/aZdDzvwBjS1724586453.webp"
+            ],
+            "PV": [
+                "https://nami-tec.com/storage/images/projectImage/J9RqgTgcUT1724586602.webp",
+                "https://nami-tec.com/storage/images/projectImage/B84jLbhKnE1724586603.webp",
+                "https://nami-tec.com/storage/images/projectImage/4RMTXIloAf1724586603.webp",
+                "https://nami-tec.com/storage/images/projectImage/xnyN00RwZo1724586601.webp",
+                "https://nami-tec.com/storage/images/projectImage/X0ZQnlFqVj1724586602.webp",
+                "https://nami-tec.com/storage/images/projectImage/GXqX2DtmC01724586602.webp"
+            ]
+        }
+    },
+    "Solo Q": {
+        "SB": [
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/us/app/solo-q/id6446649279"
+            },
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/yQlXLm2dXSsJc0Oc8Znbdx/Solo-Q?node-id=0-1&viewport=280%2C269%2C0.06&t=13TSj13lBhbAUGGu-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=68%3A650"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/ZIoIpej3061724655015.webp"
+        ],
+        "ar": {
+            "name": "Solo Q",
+            "SB": [
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/us/app/solo-q/id6446649279"
+                },
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/yQlXLm2dXSsJc0Oc8Znbdx/Solo-Q?node-id=0-1&viewport=280%2C269%2C0.06&t=13TSj13lBhbAUGGu-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=68%3A650"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/ZIoIpej3061724655015.webp"
+            ]
+        }
+    },
+    "Rmada": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/gd8uUrZ8z70mGLQYItKCOy/%D8%B1%D9%85%D8%A7%D8%AF%D8%A7?node-id=0-1&viewport=421%2C83%2C0.05&t=A576KDzSg1f5sh0T-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A478"
+            },
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.app.rmada"
+            },
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/us/app/rmada/id6482992671"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/ZLZSx2aXAg1724674747.webp"
+        ],
+        "ar": {
+            "name": "رمادا",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/gd8uUrZ8z70mGLQYItKCOy/%D8%B1%D9%85%D8%A7%D8%AF%D8%A7?node-id=0-1&viewport=421%2C83%2C0.05&t=A576KDzSg1f5sh0T-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A478"
+                },
+                {
+                    "title": "تطبيق أندرويد",
+                    "link": "https://play.google.com/store/apps/details?id=com.app.rmada"
+                },
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/us/app/rmada/id6482992671"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/ZLZSx2aXAg1724674747.webp"
+            ]
+        }
+    },
+    "Go Golf": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/Golf-Saudi/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/uyOk6PorCl1725345828.webp"
+        ],
+        "ar": {
+            "name": "Go Golf",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/Golf-Saudi/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/uyOk6PorCl1725345828.webp"
+            ]
+        }
+    },
+    "Romoz": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/Romoz-charitable-landing/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/P7b1FzKnht1725348098.webp"
+        ],
+        "ar": {
+            "name": "رموز",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/Romoz-charitable-landing/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/P7b1FzKnht1725348098.webp"
+            ]
+        }
+    },
+    "Cool Car": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/cool-car-v2/index.html"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/sxySfx0S1v1725348695.webp"
+        ],
+        "ar": {
+            "name": "Cool Car",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/cool-car-v2/index.html"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/sxySfx0S1v1725348695.webp"
+            ]
+        }
+    },
+    "Dieaya Plus": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/Dieaya-Plus/index.html"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/V5epdaHby21725349619.webp"
+        ],
+        "ar": {
+            "name": "دعايه بلس",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/Dieaya-Plus/index.html"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/V5epdaHby21725349619.webp"
+            ]
+        }
+    },
+    "Maqani": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://mqane.com/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/3LuxdCpaeL1725349860.webp"
+        ],
+        "ar": {
+            "name": "مقاني",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://mqane.com/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/3LuxdCpaeL1725349860.webp"
+            ]
+        }
+    },
+    "Ynjez": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://yengz.vercel.app/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/wvbOqckNxc1725350401.webp"
+        ],
+        "ar": {
+            "name": "ينجز",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://yengz.vercel.app/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/wvbOqckNxc1725350401.webp"
+            ]
+        }
+    },
+    "Donut land": {
+        "SB": [
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/us/app/%D8%AF%D9%88%D9%86%D8%A7%D8%AA-%D9%84%D8%A7%D9%86%D8%AF/id6449186941"
+            },
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/PBnpIfeLxzEDDf9vf3b8gK/donut-land?node-id=11-1198&p=f&t=PFjjuPRw0Na6LInD-0&scaling=scale-down&content-scaling=fixed&page-id=4%3A2&starting-point-node-id=11%3A1154"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Android",
+            "Switf"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/tzaIEOe6vB1725436010.webp"
+        ],
+        "ar": {
+            "name": "دونات لاند",
+            "SB": [
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/us/app/%D8%AF%D9%88%D9%86%D8%A7%D8%AA-%D9%84%D8%A7%D9%86%D8%AF/id6449186941"
+                },
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/PBnpIfeLxzEDDf9vf3b8gK/donut-land?node-id=11-1198&p=f&t=PFjjuPRw0Na6LInD-0&scaling=scale-down&content-scaling=fixed&page-id=4%3A2&starting-point-node-id=11%3A1154"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Android",
+                "Switf"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/tzaIEOe6vB1725436010.webp"
+            ]
+        }
+    },
+    "Sama": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/nIDn5Q0MyUOQD2rQyAoZpv/sama?node-id=0-2149&p=f&t=D9oFBloVYuqTRSU3-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=0%3A2149"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/Qc16Spijiy1725437717.webp"
+        ],
+        "ar": {
+            "name": "سما الخليج",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/nIDn5Q0MyUOQD2rQyAoZpv/sama?node-id=0-2149&p=f&t=D9oFBloVYuqTRSU3-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=0%3A2149"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/Qc16Spijiy1725437717.webp"
+            ]
+        }
+    },
+    "Cashier (Ragm)": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/QxNyFFpobDX3liodi6i5PW/cashier?node-id=1205-675&p=f&t=XHyLX32CRdOabP6t-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1205%3A664"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Android"
+        ],
+        "F": [
+            "Support working offline",
+            "Sync invoices and clients",
+            "Print invoice using sunmi and bluetooth"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/MIvnjg7vgX1725438567.webp"
+        ],
+        "ar": {
+            "name": "تطبيق (Ragm) كاشير",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/QxNyFFpobDX3liodi6i5PW/cashier?node-id=1205-675&p=f&t=XHyLX32CRdOabP6t-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1205%3A664"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Android"
+            ],
+            "F": [
+                "يدعم العمل بدون انترنت",
+                "مزامنة الفواتير و العملاء",
+                "طباعة الفاتورة ب سانومي و بلوتوث"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/MIvnjg7vgX1725438567.webp"
+            ]
+        }
+    },
+    "Sportofy": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/Qcz7tvW0sSXFEAAdvMzL91/sportofy?node-id=0-1&p=f&viewport=740%2C235%2C0.06&t=hUQssBiPZemEQAHF-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=18%3A193"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "F": [
+            "Forming teams",
+            "Online payments",
+            "Buying and selling sports products",
+            "Following sports news"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/TyNzZ1Mkxo1725440755.webp"
+        ],
+        "ar": {
+            "name": "تطبيق سبورتفاي",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/Qcz7tvW0sSXFEAAdvMzL91/sportofy?node-id=0-1&p=f&viewport=740%2C235%2C0.06&t=hUQssBiPZemEQAHF-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=18%3A193"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "F": [
+                "تكوين فريق",
+                "دفع اونلاين",
+                "بيع و شراء منتجات رياضية",
+                "متابعة الاخبار الرياضية"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/TyNzZ1Mkxo1725440755.webp"
+            ]
+        }
+    },
+    "Albayt": {
+        "SB": [
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/us/app/albayt-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA/id6443836336"
+            },
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/ttOznBVTFmjBBxrDRChpCT/Albayt?node-id=0-1&node-type=canvas&viewport=-1512%2C-1266%2C0.13&t=q1vS11lcZnmlrW6l-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=413%3A3"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Android"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/2D9Wwafa3G1725442137.webp"
+        ],
+        "ar": {
+            "name": "البيت",
+            "SB": [
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/us/app/albayt-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA/id6443836336"
+                },
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/ttOznBVTFmjBBxrDRChpCT/Albayt?node-id=0-1&node-type=canvas&viewport=-1512%2C-1266%2C0.13&t=q1vS11lcZnmlrW6l-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=413%3A3"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Android"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/2D9Wwafa3G1725442137.webp"
+            ]
+        }
+    },
+    "Al Ftoon": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/9O7zitSlvL9tltPzlebnJ8/alftoon?node-id=4-59&p=f&t=6181xD3lrDcStWzP-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A142"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/7kTK42eikO1725442717.webp"
+        ],
+        "ar": {
+            "name": "الفوتون",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/9O7zitSlvL9tltPzlebnJ8/alftoon?node-id=4-59&p=f&t=6181xD3lrDcStWzP-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A142"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/7kTK42eikO1725442717.webp"
+            ]
+        }
+    },
+    "WKB": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/wkb/index.html"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/p4uYptanrs1725444585.webp"
+        ],
+        "ar": {
+            "name": "WKB",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/wkb/index.html"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/p4uYptanrs1725444585.webp"
+            ]
+        }
+    },
+    "Shipment": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/shipment-landing/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/wutBj4bOUZ1726140784.webp"
+        ],
+        "ar": {
+            "name": "Shipment",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/shipment-landing/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/wutBj4bOUZ1726140784.webp"
+            ]
+        }
+    },
+    "Wasf Al-Ibtikar Technology": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/W-Technology/index.html"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/IK1w8a69EM1725445037.webp"
+        ],
+        "ar": {
+            "name": "وصف الابتكار Technology",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/W-Technology/index.html"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/IK1w8a69EM1725445037.webp"
+            ]
+        }
+    },
+    "Kabbut": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Kabbut-landingpage/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/LkbY8pOTD11726037478.webp"
+        ],
+        "ar": {
+            "name": "كبوت",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Kabbut-landingpage/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/LkbY8pOTD11726037478.webp"
+            ]
+        }
+    },
+    "Msahat absher": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/951Wtf4an1G11bJ7SyuijK/msahat-absher?node-id=901-824&p=f&t=g6xfk2wpXQ3UQoWI-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=901%3A824"
+            },
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/us/app/%D9%85%D8%B3%D8%A7%D8%AD%D8%A7%D8%AA-%D8%A3%D8%A8%D8%B4%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A/id1665470269"
+            },
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.msahat.absher"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "F": [
+            "Manage all properties and real estate, and display expenses, revenues, and profits."
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/UTeiYjuLyK1725447558.webp"
+        ],
+        "ar": {
+            "name": "مساحات أبشر",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/951Wtf4an1G11bJ7SyuijK/msahat-absher?node-id=901-824&p=f&t=g6xfk2wpXQ3UQoWI-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=901%3A824"
+                },
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/us/app/%D9%85%D8%B3%D8%A7%D8%AD%D8%A7%D8%AA-%D8%A3%D8%A8%D8%B4%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A/id1665470269"
+                },
+                {
+                    "title": "تطبيق أندرويد",
+                    "link": "https://play.google.com/store/apps/details?id=com.msahat.absher"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "F": [
+                "ادارة جميع الاملاك و العقارات و عرض المصروفات و الايرادات و الارباح"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/UTeiYjuLyK1725447558.webp"
+            ]
+        }
+    },
+    "Spare IN": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/SpareIn-landing/"
+            },
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/design/ULHP60BDuczOQ28aQYxqSk/Spare-IN?t=F2rJxYrLxIdooS9X-0"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "F": [
+            "Provides all types of auto parts in all varieties."
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/TitPtU3jeM1725448715.webp"
+        ],
+        "ar": {
+            "name": "سبير إن",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/SpareIn-landing/"
+                },
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/design/ULHP60BDuczOQ28aQYxqSk/Spare-IN?t=F2rJxYrLxIdooS9X-0"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "F": [
+                "يوفر جميع انواع قطع غيار السيارات بجميع انواعها"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/TitPtU3jeM1725448715.webp"
+            ]
+        }
+    },
+    "Home master plan": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/L7sIyKbqes5A4NJLDCFsKy/home-masterplan?node-id=300-7692&p=f&t=4bDG9wO0ySgDRby3-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=300%3A2671"
+            }
+        ],
+        "PL": [
+            "Figma"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/8qlKSTpy9T1725449172.webp"
+        ],
+        "PV": [
+            "https://nami-tec.com/storage/images/projectImage/e1hviiKbvW1731150019.webp",
+            "https://nami-tec.com/storage/images/projectImage/XlvC56MzN11731150020.webp",
+            "https://nami-tec.com/storage/images/projectImage/AwN1gnXKgX1731150020.webp",
+            "https://nami-tec.com/storage/images/projectImage/Rt5gDZWSlJ1731150020.webp",
+            "https://nami-tec.com/storage/images/projectImage/hxhDnv2DLY1731150020.webp",
+            "https://nami-tec.com/storage/images/projectImage/JiO80T7HbE1731150017.webp",
+            "https://nami-tec.com/storage/images/projectImage/peAVjOAdGA1731150019.webp",
+            "https://nami-tec.com/storage/images/projectImage/TmZrUnpXtz1731150019.webp",
+            "https://nami-tec.com/storage/images/projectImage/upSQzoeYtU1731150015.webp"
+        ],
+        "ar": {
+            "name": "Home master plan",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/L7sIyKbqes5A4NJLDCFsKy/home-masterplan?node-id=300-7692&p=f&t=4bDG9wO0ySgDRby3-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=300%3A2671"
+                }
+            ],
+            "PL": [
+                "Figma"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/8qlKSTpy9T1725449172.webp"
+            ],
+            "PV": [
+                "https://nami-tec.com/storage/images/projectImage/e1hviiKbvW1731150019.webp",
+                "https://nami-tec.com/storage/images/projectImage/XlvC56MzN11731150020.webp",
+                "https://nami-tec.com/storage/images/projectImage/AwN1gnXKgX1731150020.webp",
+                "https://nami-tec.com/storage/images/projectImage/Rt5gDZWSlJ1731150020.webp",
+                "https://nami-tec.com/storage/images/projectImage/hxhDnv2DLY1731150020.webp",
+                "https://nami-tec.com/storage/images/projectImage/JiO80T7HbE1731150017.webp",
+                "https://nami-tec.com/storage/images/projectImage/peAVjOAdGA1731150019.webp",
+                "https://nami-tec.com/storage/images/projectImage/TmZrUnpXtz1731150019.webp",
+                "https://nami-tec.com/storage/images/projectImage/upSQzoeYtU1731150015.webp"
+            ]
+        }
+    },
+    "Sada": {
+        "SB": [
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.application.sada"
+            },
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/landing-camEyes/"
+            },
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/Qdonqshxe6UTefSnMDKSZd/cam-eyes?node-id=101-2586&p=f&t=aOeQiO7nhY9d3nZX-0&scaling=scale-down&content-scaling=fixed&page-id=101%3A2323&starting-point-node-id=101%3A4428"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/St9KZxciWC1725450241.webp"
+        ],
+        "ar": {
+            "name": "صدى تيليكوم",
+            "SB": [
+                {
+                    "title": "تطبيق أندرويد",
+                    "link": "https://play.google.com/store/apps/details?id=com.application.sada"
+                },
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/landing-camEyes/"
+                },
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/Qdonqshxe6UTefSnMDKSZd/cam-eyes?node-id=101-2586&p=f&t=aOeQiO7nhY9d3nZX-0&scaling=scale-down&content-scaling=fixed&page-id=101%3A2323&starting-point-node-id=101%3A4428"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/St9KZxciWC1725450241.webp"
+            ]
+        }
+    },
+    "Dr Car": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/fpc2BJku4Ob9XTFpA0mniL/DR-Car?node-id=1-383&p=f&t=uDd4zVcE8AfYh2ZI-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1734"
+            },
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/us/app/dr-car/id6476827837"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/uznwicSsOA1725451004.webp"
+        ],
+        "ar": {
+            "name": "دكتور كار (Dr Car)",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/fpc2BJku4Ob9XTFpA0mniL/DR-Car?node-id=1-383&p=f&t=uDd4zVcE8AfYh2ZI-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1734"
+                },
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/us/app/dr-car/id6476827837"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/uznwicSsOA1725451004.webp"
+            ]
+        }
+    },
+    "Extend": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/extend/index.html"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/wP3jWwyGJ31725454749.webp"
+        ],
+        "ar": {
+            "name": "اكستند",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/extend/index.html"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/wP3jWwyGJ31725454749.webp"
+            ]
+        }
+    },
+    "Infinity": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Infinity/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/nxNpNe93151726084439.webp"
+        ],
+        "ar": {
+            "name": "Infinity",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Infinity/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/nxNpNe93151726084439.webp"
+            ]
+        }
+    },
+    "Extend Academy": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/Extend-Academy/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/I9IhWfLdXc1725878188.webp"
+        ],
+        "ar": {
+            "name": "اكستند الاكديميه",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/Extend-Academy/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/I9IhWfLdXc1725878188.webp"
+            ]
+        }
+    },
+    "Zeroonez": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/zerooneZ/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/Pd7d7VfaD51725878544.webp"
+        ],
+        "ar": {
+            "name": "Zeroonez",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/zerooneZ/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/Pd7d7VfaD51725878544.webp"
+            ]
+        }
+    },
+    "Masader": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/masader/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/NpH5otc4NW1725878992.webp"
+        ],
+        "ar": {
+            "name": "مصادر",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/masader/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/NpH5otc4NW1725878992.webp"
+            ]
+        }
+    },
+    "Rawaef Business": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/Rwafed-business/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/5tW4x6jeKG1725879640.webp"
+        ],
+        "ar": {
+            "name": "روافد الاعمال",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/Rwafed-business/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/5tW4x6jeKG1725879640.webp"
+            ]
+        }
+    },
+    "Tmulty": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/Tmulty/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/wVD3SLZ7xB1725880004.webp"
+        ],
+        "ar": {
+            "name": "Tmulty",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/Tmulty/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/wVD3SLZ7xB1725880004.webp"
+            ]
+        }
+    },
+    "Ride-Scanner": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/ride-scanner-landingpage/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/CAbqtSBcWw1725880290.webp"
+        ],
+        "ar": {
+            "name": "Ride-Scanner",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/ride-scanner-landingpage/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/CAbqtSBcWw1725880290.webp"
+            ]
+        }
+    },
+    "Spare In": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/SpareIn-landing/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/dWpWQqaHJX1725880561.webp"
+        ],
+        "ar": {
+            "name": "سبير ان",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/SpareIn-landing/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/dWpWQqaHJX1725880561.webp"
+            ]
+        }
+    },
+    "Tatawer": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/tatweer/index.html"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/ijfXq8YWP51725883850.webp"
+        ],
+        "ar": {
+            "name": "تطوير",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/tatweer/index.html"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/ijfXq8YWP51725883850.webp"
+            ]
+        }
+    },
+    "Qanoni": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/Tarafue/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/HmQ3CjSW1z1725884301.webp"
+        ],
+        "ar": {
+            "name": "قانوني",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/Tarafue/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/HmQ3CjSW1z1725884301.webp"
+            ]
+        }
+    },
+    "Sama Al-Khaleej Real Estate": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Sama-landingpage/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/YXAQF1PbGc1725884550.webp"
+        ],
+        "ar": {
+            "name": "سما الخليج للعقارات",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Sama-landingpage/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/YXAQF1PbGc1725884550.webp"
+            ]
+        }
+    },
+    "Council of NGOs": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/council-of-ngos/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/I3vYvnbtaD1725961996.webp"
+        ],
+        "ar": {
+            "name": "مجلس الجمعيات الاهليه",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/council-of-ngos/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/I3vYvnbtaD1725961996.webp"
+            ]
+        }
+    },
+    "Datax": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Datax/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/JLoFA30BoV1725962304.webp"
+        ],
+        "ar": {
+            "name": "Datax",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Datax/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/JLoFA30BoV1725962304.webp"
+            ]
+        }
+    },
+    "Balaconah": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/Balaconah"
+            }
+        ],
+        "PL": [
+            "Laravel",
+            "PHP",
+            "HTML5"
+        ],
+        "F": [
+            "A modern and attractive design that makes navigation easy and provides a comfortable user experience.",
+            "A clear and organized interface that presents content in a sleek and simple way."
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/LjnkFrJ4qp1725962712.webp"
+        ],
+        "ar": {
+            "name": "بلكونه",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/Balaconah"
+                }
+            ],
+            "PL": [
+                "Laravel",
+                "PHP",
+                "HTML5"
+            ],
+            "F": [
+                "واجهة واضحة ومنظمة تعرض المحتوى بشكل أنيق وبسيط.",
+                "تصميم عصري وجذاب يسهّل التصفح ويوفر تجربة مستخدم مريحة."
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/LjnkFrJ4qp1725962712.webp"
+            ]
+        }
+    },
+    "3M": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/3M"
+            }
+        ],
+        "PL": [
+            "Laravel",
+            "PHP",
+            "CSS3"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/hY8AlJO0DM1725963212.webp"
+        ],
+        "ar": {
+            "name": "3M",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/3M"
+                }
+            ],
+            "PL": [
+                "Laravel",
+                "PHP",
+                "CSS3"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/hY8AlJO0DM1725963212.webp"
+            ]
+        }
+    },
+    "Silicon": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/new-landingPage/index.html"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/WCMy0oyzMf1725963537.webp"
+        ],
+        "ar": {
+            "name": "سيليكون",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/new-landingPage/index.html"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/WCMy0oyzMf1725963537.webp"
+            ]
+        }
+    },
+    "Asus Al Injaz": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://ussusalenjaz.sa/ar"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "F": [
+            "Simple and professional design that facilitates navigation.",
+            "Clear and detailed display of available labor with comprehensive information.",
+            "User interface supports quick browsing and time-saving."
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/kyIioZD6Zd1725969858.webp"
+        ],
+        "ar": {
+            "name": "اسس لانجاز للاستقدام",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://ussusalenjaz.sa/ar"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "F": [
+                "تصميم بسيط واحترافي يسهل التنقل بين الأقسام.",
+                "عرض واضح ومفصل للعمالة المتاحة مع معلومات شاملة.",
+                "واجهة مستخدم تدعم التصفح السريع وتوفير الوقت."
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/kyIioZD6Zd1725969858.webp"
+            ]
+        }
+    },
+    "Siulah": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/Siulah-store/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "F": [
+            "Simple and easy-to-navigate design for a comfortable user experience.",
+            "Well-organized product displays with clear images make shopping easier."
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/KlcfFxc74R1725970421.webp"
+        ],
+        "ar": {
+            "name": "سيوله",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/Siulah-store/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "F": [
+                "تصميم بسيط وسهل التصفح يوفر تجربة مريحة للمستخدم.",
+                "عرض المنتجات منظم مع صور واضحة تجعل التسوق أسهل."
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/KlcfFxc74R1725970421.webp"
+            ]
+        }
+    },
+    "Car finder": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Car-finder/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/cDOBUIhqaW1725970665.webp"
+        ],
+        "ar": {
+            "name": "Car finder",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Car-finder/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/cDOBUIhqaW1725970665.webp"
+            ]
+        }
+    },
+    "Al-Nahdi Family Office": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://alnahdi-office.com/"
+            }
+        ],
+        "PL": [
+            "Laravel",
+            "PHP",
+            "JavaScript"
+        ],
+        "F": [
+            "A sleek informational site reflecting the history and values of the Al Nahdi family.",
+            "Highlights the family's investments in healthcare, education, and clean energy."
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/2hSWyru3XG1725972135.webp"
+        ],
+        "ar": {
+            "name": "مكتب عائله النهدي",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://alnahdi-office.com/"
+                }
+            ],
+            "PL": [
+                "Laravel",
+                "PHP",
+                "JavaScript"
+            ],
+            "F": [
+                "موقع تعريفي أنيق يعكس تاريخ وقيم عائلة النهدي.",
+                "يُبرز استثمارات العائلة في مجالات الصحة والتعليم والطاقة النظيفة."
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/2hSWyru3XG1725972135.webp"
+            ]
+        }
+    },
+    "Prainsa": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "http://www.prainsa.com.sa/"
+            }
+        ],
+        "PL": [
+            "Laravel",
+            "PHP",
+            "HTML5",
+            "JavaScript"
+        ],
+        "F": [
+            "The site offers an easy-to-use experience and rich content in both Arabic and English.",
+            "It highlights services and projects with clarity and quality.",
+            "It reflects the company's commitment to Vision 2030 and excellence in construction."
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/TvtQK5AmKS1725972468.webp"
+        ],
+        "ar": {
+            "name": "برينسا",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "http://www.prainsa.com.sa/"
+                }
+            ],
+            "PL": [
+                "Laravel",
+                "PHP",
+                "HTML5",
+                "JavaScript"
+            ],
+            "F": [
+                "يقدم الموقع تجربة سهلة ومحتوى غني باللغتين العربية والإنجليزية.",
+                "يعرض الخدمات والمشاريع بجودة ووضوح.",
+                "يجسد التزام الشركة برؤية 2030 وجودة البناء."
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/TvtQK5AmKS1725972468.webp"
+            ]
+        }
+    },
+    "ICIT": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/ICIT/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/VSuGfwxYAy1725973123.webp"
+        ],
+        "ar": {
+            "name": "ICIT",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/ICIT/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/VSuGfwxYAy1725973123.webp"
+            ]
+        }
+    },
+    "Kafa'at Al-Omran": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Urban-efficiency/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/pPNN93b79N1725973498.webp"
+        ],
+        "ar": {
+            "name": "كفاءه العمران",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Urban-efficiency/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/pPNN93b79N1725973498.webp"
+            ]
+        }
+    },
+    "Khedmaty": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/khedmaty/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/BrOX44I5CQ1726036552.webp"
+        ],
+        "ar": {
+            "name": "خدمتي",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/khedmaty/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/BrOX44I5CQ1726036552.webp"
+            ]
+        }
+    },
+    "Zelz": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/zelz/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/CGDCC2Meh41726036787.webp"
+        ],
+        "ar": {
+            "name": "Zelz",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/zelz/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/CGDCC2Meh41726036787.webp"
+            ]
+        }
+    },
+    "Almutlak Filters": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/almutlak/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/HmMtiu19hm1726037269.webp"
+        ],
+        "ar": {
+            "name": "فلاتر المطلق",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/almutlak/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/HmMtiu19hm1726037269.webp"
+            ]
+        }
+    },
+    "15s meals": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://15smeals.com/ar"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/o2zxxaKhrx1726037683.webp"
+        ],
+        "ar": {
+            "name": "15s meals",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://15smeals.com/ar"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/o2zxxaKhrx1726037683.webp"
+            ]
+        }
+    },
+    "Albarah market": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Albarahmarket-landing/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/HAmcNVnXQ01726037936.webp"
+        ],
+        "ar": {
+            "name": "سوق البراح",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Albarahmarket-landing/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/HAmcNVnXQ01726037936.webp"
+            ]
+        }
+    },
+    "Hadreen": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/hadreen-landing-page/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/wBkW0V2VK81726050275.webp"
+        ],
+        "ar": {
+            "name": "حاضرين",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/hadreen-landing-page/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/wBkW0V2VK81726050275.webp"
+            ]
+        }
+    },
+    "Sales Men": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/SalesMen-landingpage/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/KgYUsWvIl81726051066.webp"
+        ],
+        "ar": {
+            "name": "Sales Men",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/SalesMen-landingpage/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/KgYUsWvIl81726051066.webp"
+            ]
+        }
+    },
+    "Tips N touch": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/TipNtouch-landingpage-/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/4zbNqEjUw61726051567.webp"
+        ],
+        "ar": {
+            "name": "Tips N touch",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/TipNtouch-landingpage-/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/4zbNqEjUw61726051567.webp"
+            ]
+        }
+    },
+    "Mishwar": {
+        "SB": [
+            {
+                "title": "Graphic design",
+                "link": "https://nami-tec.com/en/portfolio/11#!"
+            }
+        ],
+        "PL": [
+            "Adobe Photoshop",
+            "Adobe Illustrator"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/IQxX8nHQqo1731145862.webp.svg",
+            "https://nami-tec.com/storage/images/projectImage/tOKlY0cVaa1731145926.webp",
+            "https://nami-tec.com/storage/images/projectImage/nVWNxjiz8G1731145926.webp.svg",
+            "https://nami-tec.com/storage/images/projectImage/jz3hashaEl1731145926.webp.svg"
+        ],
+        "ar": {
+            "name": "مشوار",
+            "SB": [
+                {
+                    "title": "جرافيك دزاين",
+                    "link": "https://nami-tec.com/en/portfolio/11#!"
+                }
+            ],
+            "PL": [
+                "Adobe Photoshop",
+                "Adobe Illustrator"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/IQxX8nHQqo1731145862.webp.svg",
+                "https://nami-tec.com/storage/images/projectImage/tOKlY0cVaa1731145926.webp",
+                "https://nami-tec.com/storage/images/projectImage/nVWNxjiz8G1731145926.webp.svg",
+                "https://nami-tec.com/storage/images/projectImage/jz3hashaEl1731145926.webp.svg"
+            ]
+        }
+    },
+    "JAY": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/JAY-Landingpage/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/27LP2OKYk01726052518.webp"
+        ],
+        "ar": {
+            "name": "جاي",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/JAY-Landingpage/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/27LP2OKYk01726052518.webp"
+            ]
+        }
+    },
+    "Amalaki": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Romoz-landing/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/eYDqmUnTdc1726053848.webp"
+        ],
+        "ar": {
+            "name": "املاكي",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Romoz-landing/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/eYDqmUnTdc1726053848.webp"
+            ]
+        }
+    },
+    "Circle": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://apps.apple.com/us/app/circle-mart/id6471109804"
+            },
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/Qq9XRmWMKmXolqMyocgwIG/Circle?node-id=0-1&p=f&viewport=758%2C246%2C0.11&t=LAVkWzo7zby95kcV-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A211"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/fe3m38EgWH1747648970.webp"
+        ],
+        "ar": {
+            "name": "Circle",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://apps.apple.com/us/app/circle-mart/id6471109804"
+                },
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/Qq9XRmWMKmXolqMyocgwIG/Circle?node-id=0-1&p=f&viewport=758%2C246%2C0.11&t=LAVkWzo7zby95kcV-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A211"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/fe3m38EgWH1747648970.webp"
+            ]
+        }
+    },
+    "My Gift": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/My-Gift/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/S5bw3VIXsZ1726055061.webp"
+        ],
+        "ar": {
+            "name": "My Gift",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/My-Gift/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/S5bw3VIXsZ1726055061.webp"
+            ]
+        }
+    },
+    "Home Master plan": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Home-Masterplan-landingPage/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/vcSXxcgFW61726056087.webp"
+        ],
+        "ar": {
+            "name": "Home Master plan",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Home-Masterplan-landingPage/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/vcSXxcgFW61726056087.webp"
+            ]
+        }
+    },
+    "Lend Me": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/lendme-landingpage/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/VH08YZigs41726056306.webp"
+        ],
+        "ar": {
+            "name": "Lend Me",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/lendme-landingpage/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/VH08YZigs41726056306.webp"
+            ]
+        }
+    },
+    "Gymat": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Gymat/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/HRgLwpug2Y1726056965.webp"
+        ],
+        "ar": {
+            "name": "Gymat",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Gymat/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/HRgLwpug2Y1726056965.webp"
+            ]
+        }
+    },
+    "One Sale": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/one-sale/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/IIx5N3qBae1726080275.webp"
+        ],
+        "ar": {
+            "name": "One Sale",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/one-sale/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/IIx5N3qBae1726080275.webp"
+            ]
+        }
+    },
+    "Investor": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/investor/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/qJVK6e1KnN1726083665.webp"
+        ],
+        "ar": {
+            "name": "انفستور",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/investor/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/qJVK6e1KnN1726083665.webp"
+            ]
+        }
+    },
+    "Order China": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/order-china/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "F": [
+            "Modern, responsive design for user comfort.",
+            "Clear product displays with detailed specs.",
+            "Advanced filtering options for easy search."
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/F1A3kxgOC61726084023.webp"
+        ],
+        "ar": {
+            "name": "Order china",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/order-china/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "F": [
+                "تصميم عصري ومتجاوب لراحة المستخدم.",
+                "عرض منتجات واضح مع تفاصيل دقيقة.",
+                "خيارات تصفية متقدمة لتسهيل البحث."
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/F1A3kxgOC61726084023.webp"
+            ]
+        }
+    },
+    "Aalam Al-Istiqdam": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Recruitment-world/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/2exHIFYN8N1726084646.webp"
+        ],
+        "ar": {
+            "name": "عالم الاستقدام",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Recruitment-world/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/2exHIFYN8N1726084646.webp"
+            ]
+        }
+    },
+    "Sawn": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/sawn/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/eVxRTKbYxw1726084926.webp"
+        ],
+        "ar": {
+            "name": "صون",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/sawn/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/eVxRTKbYxw1726084926.webp"
+            ]
+        }
+    },
+    "Athath": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/athath/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/MM9AyTGsoh1726085334.webp"
+        ],
+        "ar": {
+            "name": "اثاث",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/athath/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/MM9AyTGsoh1726085334.webp"
+            ]
+        }
+    },
+    "Zal": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/landing-zal/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/z6OYjKLXkJ1726139966.webp"
+        ],
+        "ar": {
+            "name": "زل",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/landing-zal/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/z6OYjKLXkJ1726139966.webp"
+            ]
+        }
+    },
+    "Cam Eyes": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/landing-camEyes/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/LQMWEiKhI31726140204.webp"
+        ],
+        "ar": {
+            "name": "Cam Eyes",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/landing-camEyes/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/LQMWEiKhI31726140204.webp"
+            ]
+        }
+    },
+    "Shanab": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/Shanab/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/HPIIwEXhRX1726140360.webp"
+        ],
+        "ar": {
+            "name": "شنب",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/Shanab/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/HPIIwEXhRX1726140360.webp"
+            ]
+        }
+    },
+    "Tahi": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/tahi-landing-page/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/4UUuCDjirU1726140499.webp"
+        ],
+        "ar": {
+            "name": "طاهي",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/tahi-landing-page/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/4UUuCDjirU1726140499.webp"
+            ]
+        }
+    },
+    "Matrash": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/matrash-landing/"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/pCR2CNTTxQ1726140644.webp"
+        ],
+        "ar": {
+            "name": "متراش",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/matrash-landing/"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/pCR2CNTTxQ1726140644.webp"
+            ]
+        }
+    },
+    "Alammah": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/alammah"
+            }
+        ],
+        "PL": [
+            "Laravel"
+        ],
+        "F": [
+            "The website design reflects the company’s professionalism in providing advanced communication solutions.",
+            "A simple interface that makes it easy for visitors to access product and service information."
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/UzUAeaOzAm1726144230.webp"
+        ],
+        "ar": {
+            "name": "العامة",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/alammah"
+                }
+            ],
+            "PL": [
+                "Laravel"
+            ],
+            "F": [
+                "تصميم الموقع يعكس احترافية الشركة في تقديم حلول الاتصال المتطورة.",
+                "واجهة بسيطة تسهّل على الزوار الوصول إلى معلومات المنتجات والخدمات بسهولة."
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/UzUAeaOzAm1726144230.webp"
+            ]
+        }
+    },
+    "Arab space": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/arab-space/"
+            }
+        ],
+        "PL": [
+            "Laravel",
+            "PHP",
+            "JavaScript"
+        ],
+        "F": [
+            "Innovative design that offers an easy and effective browsing experience.",
+            "Focuses on providing tailored software solutions for business needs."
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/xgqiBleXfm1726144455.webp"
+        ],
+        "ar": {
+            "name": "عرب الفضاء",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/arab-space/"
+                }
+            ],
+            "PL": [
+                "Laravel",
+                "PHP",
+                "JavaScript"
+            ],
+            "F": [
+                "تصميم مبتكر يتيح تجربة تصفح سهلة وفعالة.",
+                "يركز على تقديم حلول برمجية مخصصة لاحتياجات الأعمال."
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/xgqiBleXfm1726144455.webp"
+            ]
+        }
+    },
+    "Beauti": {
+        "SB": [
+            {
+                "title": "Graphic design",
+                "link": "https://nami-tec.com/en/portfolio/11#!"
+            }
+        ],
+        "PL": [
+            "Adobe Photoshop",
+            "Adobe Illustrator"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/FQXPu0TxX51731144477.webp",
+            "https://nami-tec.com/storage/images/projectImage/sHsVQPh2g01731144517.webp",
+            "https://nami-tec.com/storage/images/projectImage/DMZ5tiGr4a1731144516.webp",
+            "https://nami-tec.com/storage/images/projectImage/qC2EXUd85o1731144515.webp",
+            "https://nami-tec.com/storage/images/projectImage/hoIODy2RYS1731144514.webp"
+        ],
+        "ar": {
+            "name": "بيوتي",
+            "SB": [
+                {
+                    "title": "جرافيك دزاين",
+                    "link": "https://nami-tec.com/en/portfolio/11#!"
+                }
+            ],
+            "PL": [
+                "Adobe Photoshop",
+                "Adobe Illustrator"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/FQXPu0TxX51731144477.webp",
+                "https://nami-tec.com/storage/images/projectImage/sHsVQPh2g01731144517.webp",
+                "https://nami-tec.com/storage/images/projectImage/DMZ5tiGr4a1731144516.webp",
+                "https://nami-tec.com/storage/images/projectImage/qC2EXUd85o1731144515.webp",
+                "https://nami-tec.com/storage/images/projectImage/hoIODy2RYS1731144514.webp"
+            ]
+        }
+    },
+    "Exzt": {
+        "SB": [
+            {
+                "title": "Graphic design",
+                "link": "https://nami-tec.com/en/portfolio/11#!"
+            }
+        ],
+        "PL": [
+            "Adobe Photoshop",
+            "Adobe Illustrator"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/ONBAs7SbvI1731145567.webp",
+            "https://nami-tec.com/storage/images/projectImage/ipYo1ovGKm1731145550.webp",
+            "https://nami-tec.com/storage/images/projectImage/3KgyyoQJdL1731145543.webp",
+            "https://nami-tec.com/storage/images/projectImage/1GSuWKcqEJ1731145539.webp",
+            "https://nami-tec.com/storage/images/projectImage/WZ7P9DBH121731145535.webp",
+            "https://nami-tec.com/storage/images/projectImage/sZyZpF2Xx81731145531.webp",
+            "https://nami-tec.com/storage/images/projectImage/f6xGTN0GIs1731145527.webp",
+            "https://nami-tec.com/storage/images/projectImage/4NXrbIVUsN1731145522.webp",
+            "https://nami-tec.com/storage/images/projectImage/9fnZ2qkayH1731145517.webp",
+            "https://nami-tec.com/storage/images/projectImage/UhZsJUEeLg1731145512.webp",
+            "https://nami-tec.com/storage/images/projectImage/D41KlEFsQ61731145508.webp",
+            "https://nami-tec.com/storage/images/projectImage/uFiwddhFBk1731145503.webp",
+            "https://nami-tec.com/storage/images/projectImage/aT4AAccqHs1731145498.webp"
+        ],
+        "ar": {
+            "name": "Exzt",
+            "SB": [
+                {
+                    "title": "جرافيك دزاين",
+                    "link": "https://nami-tec.com/en/portfolio/11#!"
+                }
+            ],
+            "PL": [
+                "Adobe Photoshop",
+                "Adobe Illustrator"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/ONBAs7SbvI1731145567.webp",
+                "https://nami-tec.com/storage/images/projectImage/ipYo1ovGKm1731145550.webp",
+                "https://nami-tec.com/storage/images/projectImage/3KgyyoQJdL1731145543.webp",
+                "https://nami-tec.com/storage/images/projectImage/1GSuWKcqEJ1731145539.webp",
+                "https://nami-tec.com/storage/images/projectImage/WZ7P9DBH121731145535.webp",
+                "https://nami-tec.com/storage/images/projectImage/sZyZpF2Xx81731145531.webp",
+                "https://nami-tec.com/storage/images/projectImage/f6xGTN0GIs1731145527.webp",
+                "https://nami-tec.com/storage/images/projectImage/4NXrbIVUsN1731145522.webp",
+                "https://nami-tec.com/storage/images/projectImage/9fnZ2qkayH1731145517.webp",
+                "https://nami-tec.com/storage/images/projectImage/UhZsJUEeLg1731145512.webp",
+                "https://nami-tec.com/storage/images/projectImage/D41KlEFsQ61731145508.webp",
+                "https://nami-tec.com/storage/images/projectImage/uFiwddhFBk1731145503.webp",
+                "https://nami-tec.com/storage/images/projectImage/aT4AAccqHs1731145498.webp"
+            ]
+        }
+    },
+    "SOLO Q": {
+        "SB": [
+            {
+                "title": "Graphic design",
+                "link": "https://nami-tec.com/en/portfolio/11#!"
+            }
+        ],
+        "PL": [
+            "Adobe Photoshop",
+            "Adobe Illustrator"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/SbcgL5Avkg1731146122.webp",
+            "https://nami-tec.com/storage/images/projectImage/cFJakXR7Xd1731146217.webp",
+            "https://nami-tec.com/storage/images/projectImage/w953FtGyRg1731146216.webp",
+            "https://nami-tec.com/storage/images/projectImage/wYXOIycGAt1731146217.webp",
+            "https://nami-tec.com/storage/images/projectImage/csTEJa28251731146217.webp",
+            "https://nami-tec.com/storage/images/projectImage/W8g9E8FPdc1731146214.webp",
+            "https://nami-tec.com/storage/images/projectImage/BsTrhTuWqC1731146210.webp",
+            "https://nami-tec.com/storage/images/projectImage/eN0NtL2Nr61731146208.webp",
+            "https://nami-tec.com/storage/images/projectImage/tC3kut8wfg1731146207.webp",
+            "https://nami-tec.com/storage/images/projectImage/s9yxpLcNwS1731146205.webp",
+            "https://nami-tec.com/storage/images/projectImage/tzQgifKao51731146203.webp",
+            "https://nami-tec.com/storage/images/projectImage/Ihb3LTtr7e1731146201.webp",
+            "https://nami-tec.com/storage/images/projectImage/Tyg19afZbg1731146200.webp",
+            "https://nami-tec.com/storage/images/projectImage/qOeaJcZ1GY1731146199.webp",
+            "https://nami-tec.com/storage/images/projectImage/FiCG6xXhK11731146191.webp"
+        ],
+        "ar": {
+            "name": "SOLO Q",
+            "SB": [
+                {
+                    "title": "جرافيك دزاين",
+                    "link": "https://nami-tec.com/en/portfolio/11#!"
+                }
+            ],
+            "PL": [
+                "Adobe Photoshop",
+                "Adobe Illustrator"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/SbcgL5Avkg1731146122.webp",
+                "https://nami-tec.com/storage/images/projectImage/cFJakXR7Xd1731146217.webp",
+                "https://nami-tec.com/storage/images/projectImage/w953FtGyRg1731146216.webp",
+                "https://nami-tec.com/storage/images/projectImage/wYXOIycGAt1731146217.webp",
+                "https://nami-tec.com/storage/images/projectImage/csTEJa28251731146217.webp",
+                "https://nami-tec.com/storage/images/projectImage/W8g9E8FPdc1731146214.webp",
+                "https://nami-tec.com/storage/images/projectImage/BsTrhTuWqC1731146210.webp",
+                "https://nami-tec.com/storage/images/projectImage/eN0NtL2Nr61731146208.webp",
+                "https://nami-tec.com/storage/images/projectImage/tC3kut8wfg1731146207.webp",
+                "https://nami-tec.com/storage/images/projectImage/s9yxpLcNwS1731146205.webp",
+                "https://nami-tec.com/storage/images/projectImage/tzQgifKao51731146203.webp",
+                "https://nami-tec.com/storage/images/projectImage/Ihb3LTtr7e1731146201.webp",
+                "https://nami-tec.com/storage/images/projectImage/Tyg19afZbg1731146200.webp",
+                "https://nami-tec.com/storage/images/projectImage/qOeaJcZ1GY1731146199.webp",
+                "https://nami-tec.com/storage/images/projectImage/FiCG6xXhK11731146191.webp"
+            ]
+        }
+    },
+    "Tarafo": {
+        "SB": [
+            {
+                "title": "Graphic design",
+                "link": "https://nami-tec.com/en/portfolio/11#!"
+            }
+        ],
+        "PL": [
+            "Adobe Photoshop",
+            "Adobe Illustrator"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/xqsbBCYBEw1731146524.webp",
+            "https://nami-tec.com/storage/images/projectImage/aQtgHuyGuc1731146534.webp"
+        ],
+        "ar": {
+            "name": "ترافع",
+            "SB": [
+                {
+                    "title": "جرافيك دزاين",
+                    "link": "https://nami-tec.com/en/portfolio/11#!"
+                }
+            ],
+            "PL": [
+                "Adobe Photoshop",
+                "Adobe Illustrator"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/xqsbBCYBEw1731146524.webp",
+                "https://nami-tec.com/storage/images/projectImage/aQtgHuyGuc1731146534.webp"
+            ]
+        }
+    },
+    "Al Raya Al Naqi": {
+        "SB": [
+            {
+                "title": "Graphic design",
+                "link": "https://nami-tec.com/en/portfolio/11#!"
+            }
+        ],
+        "PL": [
+            "Adobe Photoshop",
+            "Adobe Illustrator"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/7N677bnXk91731147563.webp",
+            "https://nami-tec.com/storage/images/projectImage/SYWEE9IGUh1731147698.webp",
+            "https://nami-tec.com/storage/images/projectImage/YbhKyUH5By1731147680.webp"
+        ],
+        "ar": {
+            "name": "الريع النقي",
+            "SB": [
+                {
+                    "title": "جرافيك دزاين",
+                    "link": "https://nami-tec.com/en/portfolio/11#!"
+                }
+            ],
+            "PL": [
+                "Adobe Photoshop",
+                "Adobe Illustrator"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/7N677bnXk91731147563.webp",
+                "https://nami-tec.com/storage/images/projectImage/SYWEE9IGUh1731147698.webp",
+                "https://nami-tec.com/storage/images/projectImage/YbhKyUH5By1731147680.webp"
+            ]
+        }
+    },
+    "Husun": {
+        "SB": [
+            {
+                "title": "Graphic design",
+                "link": "https://nami-tec.com/en/portfolio/11#!"
+            }
+        ],
+        "PL": [
+            "Adobe Photoshop",
+            "Adobe Illustrator"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/t0gmNin06q1731147836.webp",
+            "https://nami-tec.com/storage/images/projectImage/XHpFnvDLDW1731147861.webp",
+            "https://nami-tec.com/storage/images/projectImage/S2C0YBusn91731147860.webp",
+            "https://nami-tec.com/storage/images/projectImage/Yk4JH4H8qB1731147859.webp"
+        ],
+        "ar": {
+            "name": "حصون",
+            "SB": [
+                {
+                    "title": "جرافيك دزاين",
+                    "link": "https://nami-tec.com/en/portfolio/11#!"
+                }
+            ],
+            "PL": [
+                "Adobe Photoshop",
+                "Adobe Illustrator"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/t0gmNin06q1731147836.webp",
+                "https://nami-tec.com/storage/images/projectImage/XHpFnvDLDW1731147861.webp",
+                "https://nami-tec.com/storage/images/projectImage/S2C0YBusn91731147860.webp",
+                "https://nami-tec.com/storage/images/projectImage/Yk4JH4H8qB1731147859.webp"
+            ]
+        }
+    },
+    "Sahl Sand": {
+        "SB": [
+            {
+                "title": "Graphic design",
+                "link": "https://nami-tec.com/en/portfolio/11#!"
+            }
+        ],
+        "PL": [
+            "Adobe Photoshop",
+            "Adobe Illustrator"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/UrcllExWeF1731147978.webp",
+            "https://nami-tec.com/storage/images/projectImage/FOhttS87HR1731147992.webp",
+            "https://nami-tec.com/storage/images/projectImage/oUbczvm95K1731147991.webp"
+        ],
+        "ar": {
+            "name": "سهل ساند",
+            "SB": [
+                {
+                    "title": "جرافيك دزاين",
+                    "link": "https://nami-tec.com/en/portfolio/11#!"
+                }
+            ],
+            "PL": [
+                "Adobe Photoshop",
+                "Adobe Illustrator"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/UrcllExWeF1731147978.webp",
+                "https://nami-tec.com/storage/images/projectImage/FOhttS87HR1731147992.webp",
+                "https://nami-tec.com/storage/images/projectImage/oUbczvm95K1731147991.webp"
+            ]
+        }
+    },
+    "munasaba": {
+        "SB": [
+            {
+                "title": "Graphic design",
+                "link": "https://nami-tec.com/en/portfolio/11#!"
+            }
+        ],
+        "PL": [
+            "Adobe Photoshop",
+            "Adobe Illustrator"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/KpeQ9nk7IZ1731148235.webp",
+            "https://nami-tec.com/storage/images/projectImage/GIcUEmtckD1731148254.webp",
+            "https://nami-tec.com/storage/images/projectImage/L6cdqqh7Gv1731148252.webp",
+            "https://nami-tec.com/storage/images/projectImage/xJF3NLB9zZ1731148251.webp",
+            "https://nami-tec.com/storage/images/projectImage/absKkXq6WX1731148250.webp"
+        ],
+        "ar": {
+            "name": "مناسبة",
+            "SB": [
+                {
+                    "title": "جرافيك دزاين",
+                    "link": "https://nami-tec.com/en/portfolio/11#!"
+                }
+            ],
+            "PL": [
+                "Adobe Photoshop",
+                "Adobe Illustrator"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/KpeQ9nk7IZ1731148235.webp",
+                "https://nami-tec.com/storage/images/projectImage/GIcUEmtckD1731148254.webp",
+                "https://nami-tec.com/storage/images/projectImage/L6cdqqh7Gv1731148252.webp",
+                "https://nami-tec.com/storage/images/projectImage/xJF3NLB9zZ1731148251.webp",
+                "https://nami-tec.com/storage/images/projectImage/absKkXq6WX1731148250.webp"
+            ]
+        }
+    },
+    "Jobs in saudi": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/fKNel12Mef0RGp5UTblsPY/Jobs-in-saudi?node-id=0-1&node-type=canvas&viewport=256%2C465%2C0.16&t=ABMaYWiCCgBY47P1-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A19"
+            }
+        ],
+        "PL": [
+            "Figma"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/3mtg9tryj91731149748.webp"
+        ],
+        "PV": [
+            "https://nami-tec.com/storage/images/projectImage/iBpCHAXqOA1731149774.webp",
+            "https://nami-tec.com/storage/images/projectImage/AWefnDUdRl1731149773.webp",
+            "https://nami-tec.com/storage/images/projectImage/OmPWHxjS9u1731149774.webp",
+            "https://nami-tec.com/storage/images/projectImage/159IRHfIWV1731149774.webp",
+            "https://nami-tec.com/storage/images/projectImage/x9hsLtvQfk1731149772.webp",
+            "https://nami-tec.com/storage/images/projectImage/buFhcr4OTY1731149773.webp",
+            "https://nami-tec.com/storage/images/projectImage/yHdZZZjaS61731149773.webp",
+            "https://nami-tec.com/storage/images/projectImage/LC0coEQAL11731149773.webp",
+            "https://nami-tec.com/storage/images/projectImage/CkvR5l8mU91731149772.webp"
+        ],
+        "ar": {
+            "name": "وظائف السعودية",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/fKNel12Mef0RGp5UTblsPY/Jobs-in-saudi?node-id=0-1&node-type=canvas&viewport=256%2C465%2C0.16&t=ABMaYWiCCgBY47P1-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A19"
+                }
+            ],
+            "PL": [
+                "Figma"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/3mtg9tryj91731149748.webp"
+            ],
+            "PV": [
+                "https://nami-tec.com/storage/images/projectImage/iBpCHAXqOA1731149774.webp",
+                "https://nami-tec.com/storage/images/projectImage/AWefnDUdRl1731149773.webp",
+                "https://nami-tec.com/storage/images/projectImage/OmPWHxjS9u1731149774.webp",
+                "https://nami-tec.com/storage/images/projectImage/159IRHfIWV1731149774.webp",
+                "https://nami-tec.com/storage/images/projectImage/x9hsLtvQfk1731149772.webp",
+                "https://nami-tec.com/storage/images/projectImage/buFhcr4OTY1731149773.webp",
+                "https://nami-tec.com/storage/images/projectImage/yHdZZZjaS61731149773.webp",
+                "https://nami-tec.com/storage/images/projectImage/LC0coEQAL11731149773.webp",
+                "https://nami-tec.com/storage/images/projectImage/CkvR5l8mU91731149772.webp"
+            ]
+        }
+    },
+    "Nuaris": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://www.figma.com/proto/SrdDizCzOEldny3fxbxoxF/Nuaris?node-id=295-878&p=f&viewport=354%2C-22%2C0.02&t=5R3MCrpnsDTG488H-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=295%3A894"
+            },
+            {
+                "title": "website",
+                "link": "https://www.figma.com/proto/SrdDizCzOEldny3fxbxoxF/Nuaris?node-id=0-1&p=f&viewport=133%2C376%2C0.03&t=5R3MCrpnsDTG488H-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=3%3A18670"
+            }
+        ],
+        "PL": [
+            "Figma"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/4LRXahNjAP1731150488.webp",
+            "https://nami-tec.com/storage/images/projectImage/GP3MRhMITl1731150672.webp",
+            "https://nami-tec.com/storage/images/projectImage/bYJeUqaiEK1731150673.webp",
+            "https://nami-tec.com/storage/images/projectImage/wHn7CmWn4q1731150671.webp",
+            "https://nami-tec.com/storage/images/projectImage/N7nxC8yf8g1731150670.webp",
+            "https://nami-tec.com/storage/images/projectImage/GfWhUYyRn11731150669.webp",
+            "https://nami-tec.com/storage/images/projectImage/kTLaHFvrWJ1731150668.webp",
+            "https://nami-tec.com/storage/images/projectImage/VpO3t63HUS1731150667.webp",
+            "https://nami-tec.com/storage/images/projectImage/rZ4WURIOmf1731150666.webp",
+            "https://nami-tec.com/storage/images/projectImage/MPCPm14xbz1731150665.webp",
+            "https://nami-tec.com/storage/images/projectImage/IoP7q9wvyj1731150664.webp"
+        ],
+        "ar": {
+            "name": "نوارس",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://www.figma.com/proto/SrdDizCzOEldny3fxbxoxF/Nuaris?node-id=295-878&p=f&viewport=354%2C-22%2C0.02&t=5R3MCrpnsDTG488H-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=295%3A894"
+                },
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://www.figma.com/proto/SrdDizCzOEldny3fxbxoxF/Nuaris?node-id=0-1&p=f&viewport=133%2C376%2C0.03&t=5R3MCrpnsDTG488H-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=3%3A18670"
+                }
+            ],
+            "PL": [
+                "Figma"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/4LRXahNjAP1731150488.webp",
+                "https://nami-tec.com/storage/images/projectImage/GP3MRhMITl1731150672.webp",
+                "https://nami-tec.com/storage/images/projectImage/bYJeUqaiEK1731150673.webp",
+                "https://nami-tec.com/storage/images/projectImage/wHn7CmWn4q1731150671.webp",
+                "https://nami-tec.com/storage/images/projectImage/N7nxC8yf8g1731150670.webp",
+                "https://nami-tec.com/storage/images/projectImage/GfWhUYyRn11731150669.webp",
+                "https://nami-tec.com/storage/images/projectImage/kTLaHFvrWJ1731150668.webp",
+                "https://nami-tec.com/storage/images/projectImage/VpO3t63HUS1731150667.webp",
+                "https://nami-tec.com/storage/images/projectImage/rZ4WURIOmf1731150666.webp",
+                "https://nami-tec.com/storage/images/projectImage/MPCPm14xbz1731150665.webp",
+                "https://nami-tec.com/storage/images/projectImage/IoP7q9wvyj1731150664.webp"
+            ]
+        }
+    },
+    "Home Fix": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/JZu6N31VZB71V4TKN3reoV/Home-Fix?node-id=0-1&p=f&viewport=-1172%2C246%2C0.74&t=nwP2v7u9kXAW3Tri-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A1925"
+            },
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.apps.homefix"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/M58H2awCkb1747640101.webp"
+        ],
+        "ar": {
+            "name": "Home Fix",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/JZu6N31VZB71V4TKN3reoV/Home-Fix?node-id=0-1&p=f&viewport=-1172%2C246%2C0.74&t=nwP2v7u9kXAW3Tri-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A1925"
+                },
+                {
+                    "title": "تطبيق أندرويد",
+                    "link": "https://play.google.com/store/apps/details?id=com.apps.homefix"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/M58H2awCkb1747640101.webp"
+            ]
+        }
+    },
+    "Adhmn": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/gceRf6K0pFQNuJWUOhb02e/adhmn?node-id=0-1&p=f&viewport=565%2C290%2C0.1&t=D1yZfK8gHMj1wtre-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A196"
+            },
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.adhmn"
+            },
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/eg/app/%D8%A7%D8%B6%D9%85%D9%86/id1346635159"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/rlNMcYphRw1747640612.webp"
+        ],
+        "ar": {
+            "name": "اضمن",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/gceRf6K0pFQNuJWUOhb02e/adhmn?node-id=0-1&p=f&viewport=565%2C290%2C0.1&t=D1yZfK8gHMj1wtre-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A196"
+                },
+                {
+                    "title": "تطبيق أندرويد",
+                    "link": "https://play.google.com/store/apps/details?id=com.adhmn"
+                },
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/eg/app/%D8%A7%D8%B6%D9%85%D9%86/id1346635159"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/rlNMcYphRw1747640612.webp"
+            ]
+        }
+    },
+    "Elragy": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://alrajycompany.com/"
+            },
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/eg/app/%D8%A7%D9%84%D8%B1%D8%A7%D8%AC%D9%8A/id6738651008"
+            },
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.apps.elragy&pcampaignid=web_share"
+            },
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/JXw15Ctpj2LthMwFbVbluK/Elragy?node-id=0-1&p=f&viewport=493%2C280%2C0.06&t=MBmwwOVMNsG2dw8z-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=30%3A2853"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/N0wIExwkrW1747641005.webp"
+        ],
+        "ar": {
+            "name": "جاى",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/0nMS3sZJV0Hxd3w7WmkZeT/Jay?node-id=0-1&p=f&viewport=1274%2C-1202%2C0.38&t=U31DtiHATKGlhfUy-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=103%3A8226"
+                },
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/JAY-Landingpage/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/wIP6nCYKgA1747641554.webp"
+            ]
+        }
+    },
+    "Jay": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/0nMS3sZJV0Hxd3w7WmkZeT/Jay?node-id=0-1&p=f&viewport=1274%2C-1202%2C0.38&t=U31DtiHATKGlhfUy-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=103%3A8226"
+            },
+            {
+                "title": "website",
+                "link": "https://nami-design-new.github.io/JAY-Landingpage/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/wIP6nCYKgA1747641554.webp"
+        ],
+        "ar": {
+            "name": "جاى",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/0nMS3sZJV0Hxd3w7WmkZeT/Jay?node-id=0-1&p=f&viewport=1274%2C-1202%2C0.38&t=U31DtiHATKGlhfUy-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=103%3A8226"
+                },
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://nami-design-new.github.io/JAY-Landingpage/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/wIP6nCYKgA1747641554.webp"
+            ]
+        }
+    },
+    "Pharma Tech": {
+        "SB": [
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.app.pharma_tech"
+            },
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/olJdZv3Wm95xOsaxjdcWu0/Pharma-tech?node-id=0-1&p=f&viewport=392%2C273%2C0.09&t=E08S439nycRHJ7AA-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A134"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/2Yp2aE0yCn1747648158.webp"
+        ],
+        "ar": {
+            "name": "فارما تك",
+            "SB": [
+                {
+                    "title": "تطبيق أندرويد",
+                    "link": "https://play.google.com/store/apps/details?id=com.app.pharma_tech"
+                },
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/olJdZv3Wm95xOsaxjdcWu0/Pharma-tech?node-id=0-1&p=f&viewport=392%2C273%2C0.09&t=E08S439nycRHJ7AA-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A134"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/2Yp2aE0yCn1747648158.webp"
+            ]
+        }
+    },
+    "Star Reach": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/na4p7mwgqnOvU2mplAlKEa/StarReach?node-id=0-1&p=f&viewport=540%2C279%2C0.21&t=imK92ZhnKCdznvzX-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=3%3A14"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/aXTRDXz8lM1747649357.webp"
+        ],
+        "ar": {
+            "name": "Star Reach",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/na4p7mwgqnOvU2mplAlKEa/StarReach?node-id=0-1&p=f&viewport=540%2C279%2C0.21&t=imK92ZhnKCdznvzX-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=3%3A14"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/aXTRDXz8lM1747649357.webp"
+            ]
+        }
+    },
+    "EXZT": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/O8RkAJKaGPEAd5OBfa0MHC/EXZT?node-id=0-1&p=f&viewport=441%2C369%2C0.04&t=isCByenJb9H52Sp5-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A1978"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/2U3niFGkgW1747650041.webp"
+        ],
+        "ar": {
+            "name": "EXZT",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/O8RkAJKaGPEAd5OBfa0MHC/EXZT?node-id=0-1&p=f&viewport=441%2C369%2C0.04&t=isCByenJb9H52Sp5-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A1978"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/2U3niFGkgW1747650041.webp"
+            ]
+        }
+    },
+    "Eagle POS": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/5tfQ9NiPfE28EYo1AOY4AN/Eagle-POS?node-id=0-1&p=f&viewport=663%2C381%2C0.11&t=veSe9IMNKR3cg04C-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/SmhlWrOWoe1747650388.webp"
+        ],
+        "ar": {
+            "name": "Eagle POS",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/5tfQ9NiPfE28EYo1AOY4AN/Eagle-POS?node-id=0-1&p=f&viewport=663%2C381%2C0.11&t=veSe9IMNKR3cg04C-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/SmhlWrOWoe1747650388.webp"
+            ]
+        }
+    },
+    "Elfiltar": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/TyP69y31oi0C9L9FEbl2mM/El-filtar?node-id=0-1&p=f&viewport=662%2C210%2C0.1&t=tlZAJlQrqBDlHVtj-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=166%3A2957"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/XjkfNLCnWd1747650874.webp"
+        ],
+        "ar": {
+            "name": "الفلتر",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/TyP69y31oi0C9L9FEbl2mM/El-filtar?node-id=0-1&p=f&viewport=662%2C210%2C0.1&t=tlZAJlQrqBDlHVtj-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=166%3A2957"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/XjkfNLCnWd1747650874.webp"
+            ]
+        }
+    },
+    "Liv": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/SybGGWQhn1WNPGzgaNGpFR/liv?node-id=0-1&p=f&viewport=381%2C324%2C0.09&t=SZYS0T0CbgJmKDcl-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A210&show-proto-sidebar=1"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/84tm4EiRF81747651836.webp"
+        ],
+        "ar": {
+            "name": "Liv",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/SybGGWQhn1WNPGzgaNGpFR/liv?node-id=0-1&p=f&viewport=381%2C324%2C0.09&t=SZYS0T0CbgJmKDcl-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A210&show-proto-sidebar=1"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/84tm4EiRF81747651836.webp"
+            ]
+        }
+    },
+    "Maison Care": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/re7DLx55ghy40yWFe01NFW/Maison-care?node-id=0-1&p=f&viewport=3377%2C544%2C0.62&t=GH2Feb41nBedsygB-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=4%3A141"
+            },
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.qutell.maison_care"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/8ucLfu46K41747652201.webp"
+        ],
+        "ar": {
+            "name": "Maison Care",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/re7DLx55ghy40yWFe01NFW/Maison-care?node-id=0-1&p=f&viewport=3377%2C544%2C0.62&t=GH2Feb41nBedsygB-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=4%3A141"
+                },
+                {
+                    "title": "تطبيق أندرويد",
+                    "link": "https://play.google.com/store/apps/details?id=com.qutell.maison_care"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/8ucLfu46K41747652201.webp"
+            ]
+        }
+    },
+    "Weekly Test": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/CRx2DD2VW8bki8slP41uHE/Weekly?node-id=0-1&p=f&viewport=277%2C219%2C0.11&t=9FPBmmbdP1Fp3CIb-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=6%3A1816"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/BLXfT5JhlL1747652524.webp"
+        ],
+        "ar": {
+            "name": "Weekly Test",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/CRx2DD2VW8bki8slP41uHE/Weekly?node-id=0-1&p=f&viewport=277%2C219%2C0.11&t=9FPBmmbdP1Fp3CIb-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=6%3A1816"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/BLXfT5JhlL1747652524.webp"
+            ]
+        }
+    },
+    "Wateen": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/TFE4idHRdUlYYUXW5J7OJO/Wateen?node-id=0-1&p=f&viewport=69%2C468%2C0.11&t=wCaqq5xcTT1EeuVd-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=921%3A1135"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/Y6Rd7gmwq91747653538.webp"
+        ],
+        "ar": {
+            "name": "Wateen",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/TFE4idHRdUlYYUXW5J7OJO/Wateen?node-id=0-1&p=f&viewport=69%2C468%2C0.11&t=wCaqq5xcTT1EeuVd-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=921%3A1135"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/Y6Rd7gmwq91747653538.webp"
+            ]
+        }
+    },
+    "Usos Elengaz": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/o9KYjwQUi49ulxiwd92FRy/%D8%A7%D8%B3%D8%B3-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D8%A7%D8%B2?node-id=0-1&p=f&viewport=425%2C478%2C0.09&t=Brm1nz0sR63JOOf4-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2%3A1472"
+            },
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.nami.ososElEngaz"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/XCsttVngdW1747653807.webp"
+        ],
+        "ar": {
+            "name": "اسس الانجاز للاستقدام",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/o9KYjwQUi49ulxiwd92FRy/%D8%A7%D8%B3%D8%B3-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D8%A7%D8%B2?node-id=0-1&p=f&viewport=425%2C478%2C0.09&t=Brm1nz0sR63JOOf4-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2%3A1472"
+                },
+                {
+                    "title": "تطبيق أندرويد",
+                    "link": "https://play.google.com/store/apps/details?id=com.nami.ososElEngaz"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/XCsttVngdW1747653807.webp"
+            ]
+        }
+    },
+    "Syantko": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/BaB32lOqw5TADjhhAqpnHj/%D8%B5%D9%8A%D8%A7%D9%86%D8%AA%D9%83%D9%88?node-id=0-1&p=f&viewport=6704%2C8442%2C0.09&t=nrORxCZcx1APQ5GR-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=27%3A3262"
+            },
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/kw/app/%D8%B5%D9%8A%D8%A7%D9%86%D8%AA%D9%83%D9%88/id6503194220"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/zyJ6IApUD01747654313.webp"
+        ],
+        "ar": {
+            "name": "صيانتكو",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/BaB32lOqw5TADjhhAqpnHj/%D8%B5%D9%8A%D8%A7%D9%86%D8%AA%D9%83%D9%88?node-id=0-1&p=f&viewport=6704%2C8442%2C0.09&t=nrORxCZcx1APQ5GR-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=27%3A3262"
+                },
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/kw/app/%D8%B5%D9%8A%D8%A7%D9%86%D8%AA%D9%83%D9%88/id6503194220"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/zyJ6IApUD01747654313.webp"
+            ]
+        }
+    },
+    "Ride Scanner": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/EvcvaPSIKBeMLYKQJUGjr5/Ride-Scanner?node-id=0-1&p=f&viewport=365%2C57%2C0.04&t=NDWchmNao0Sdzilm-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=726%3A13976"
+            },
+            {
+                "title": "Android application",
+                "link": "https://play.google.com/store/apps/details?id=com.apps.ridescanner"
+            },
+            {
+                "title": "iOS app",
+                "link": "https://apps.apple.com/us/app/ride-scanner/id6473918094"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/MxHi0OH38p1747655940.webp"
+        ],
+        "ar": {
+            "name": "Ride Scanner",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/EvcvaPSIKBeMLYKQJUGjr5/Ride-Scanner?node-id=0-1&p=f&viewport=365%2C57%2C0.04&t=NDWchmNao0Sdzilm-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=726%3A13976"
+                },
+                {
+                    "title": "تطبيق أندرويد",
+                    "link": "https://play.google.com/store/apps/details?id=com.apps.ridescanner"
+                },
+                {
+                    "title": "تطبيق iOS",
+                    "link": "https://apps.apple.com/us/app/ride-scanner/id6473918094"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/MxHi0OH38p1747655940.webp"
+            ]
+        }
+    },
+    "Khedmty": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/proto/DTKttm3h8SIgOGsyi8GOhF/%D8%AE%D8%AF%D9%85%D8%AA%D9%8A?node-id=0-1&p=f&viewport=137%2C-65%2C0.08&t=4gmjF5tN25nCLqAl-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=3%3A158"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/rZjClYwL8D1747656236.webp"
+        ],
+        "ar": {
+            "name": "خدمتى",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/proto/DTKttm3h8SIgOGsyi8GOhF/%D8%AE%D8%AF%D9%85%D8%AA%D9%8A?node-id=0-1&p=f&viewport=137%2C-65%2C0.08&t=4gmjF5tN25nCLqAl-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=3%3A158"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/rZjClYwL8D1747656236.webp"
+            ]
+        }
+    },
+    "عشير": {
+        "SB": [
+            {
+                "title": "Application design",
+                "link": "https://www.figma.com/design/sFe5KlwIRvPtG7lGN3YIZk/%D8%B9%D8%B4%D9%8A%D8%B1?node-id=2002-79&t=Y6S82daplDwHMUzZ-1"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel",
+            "Flutter"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/qeUaq1d8hv1747656644.webp"
+        ],
+        "ar": {
+            "name": "عشير",
+            "SB": [
+                {
+                    "title": "تصميم التطبيق",
+                    "link": "https://www.figma.com/design/sFe5KlwIRvPtG7lGN3YIZk/%D8%B9%D8%B4%D9%8A%D8%B1?node-id=2002-79&t=Y6S82daplDwHMUzZ-1"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel",
+                "Flutter"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/qeUaq1d8hv1747656644.webp"
+            ]
+        }
+    },
+    "Steel Beams": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/steel-beams/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/3jnlvwLX1v1747657869.webp"
+        ],
+        "ar": {
+            "name": "الجسور الحديدية",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/steel-beams/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/3jnlvwLX1v1747657869.webp"
+            ]
+        }
+    },
+    "Shroog": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/shroog/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/E4H2Q0PEBO1747658166.webp"
+        ],
+        "ar": {
+            "name": "Shroog",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/shroog/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/E4H2Q0PEBO1747658166.webp"
+            ]
+        }
+    },
+    "7aser": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/7aser/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/Fzxir3krkH1747658315.webp"
+        ],
+        "ar": {
+            "name": "حصير",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/7aser/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/Fzxir3krkH1747658315.webp"
+            ]
+        }
+    },
+    "Nawat Medical": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/nawat-medical/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/9YTR0bXhvY1747658455.webp"
+        ],
+        "ar": {
+            "name": "نواة الطب",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/nawat-medical/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/9YTR0bXhvY1747658455.webp"
+            ]
+        }
+    },
+    "Almajed": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://almajedrec.com/ar#"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/RAjrZ7EEBH1747658691.webp"
+        ],
+        "ar": {
+            "name": "الماجد للاستقدام",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://almajedrec.com/ar#"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/RAjrZ7EEBH1747658691.webp"
+            ]
+        }
+    },
+    "Muhyt": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://muhyt.com/ar"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/d3dngp23yP1747658931.webp"
+        ],
+        "ar": {
+            "name": "المحيط للاستقدام",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://muhyt.com/ar"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/d3dngp23yP1747658931.webp"
+            ]
+        }
+    },
+    "Platinum": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/platinum/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/ryhhbiBqo91747659163.webp"
+        ],
+        "ar": {
+            "name": "بلاتنيوم الشرقية للاستقدام",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/platinum/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/ryhhbiBqo91747659163.webp"
+            ]
+        }
+    },
+    "Mawtin": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/mawtin/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/VtduvP0KVY1747659364.webp"
+        ],
+        "ar": {
+            "name": "موطن للاستقدام",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/mawtin/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/VtduvP0KVY1747659364.webp"
+            ]
+        }
+    },
+    "Aljawhara": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/aljawhara/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/9awjCgL8eP1747659517.webp"
+        ],
+        "ar": {
+            "name": "الجوهرة الأولى للاستقدام",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/aljawhara/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/9awjCgL8eP1747659517.webp"
+            ]
+        }
+    },
+    "عبر الشرق للاستقدام": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/3abr-el4r2/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/UQJ5HwI24q1747659662.webp"
+        ],
+        "ar": {
+            "name": "عبر الشرق للاستقدام",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/3abr-el4r2/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/UQJ5HwI24q1747659662.webp"
+            ]
+        }
+    },
+    "Taraf": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/taraf/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/O9WSfs5Wf91747659906.webp"
+        ],
+        "ar": {
+            "name": "ترف الأعمال للاستقدام",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/taraf/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/O9WSfs5Wf91747659906.webp"
+            ]
+        }
+    },
+    "Rawafed": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/rawafed/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/Hma36ZobxS1747660026.webp"
+        ],
+        "ar": {
+            "name": "روافد نجد للاستقدام",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/rawafed/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/Hma36ZobxS1747660026.webp"
+            ]
+        }
+    },
+    "Somu": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://somutraining.com/en"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/LivEBDUPOj1747660227.webp"
+        ],
+        "ar": {
+            "name": "سمو",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://somutraining.com/en"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/LivEBDUPOj1747660227.webp"
+            ]
+        }
+    },
+    "Ebhar": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/ebhar/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/TNyjf8ukp21747660417.webp"
+        ],
+        "ar": {
+            "name": "ابهار",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/ebhar/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/TNyjf8ukp21747660417.webp"
+            ]
+        }
+    },
+    "Tameem Law": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://designforge-ui.com/tamem/"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/3GZLwB4HI61747660587.webp"
+        ],
+        "ar": {
+            "name": "Tameem Law",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://designforge-ui.com/tamem/"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/3GZLwB4HI61747660587.webp"
+            ]
+        }
+    },
+    "Dar Dalil": {
+        "SB": [
+            {
+                "title": "website",
+                "link": "https://dardalil.info/ar"
+            }
+        ],
+        "PL": [
+            "PHP",
+            "Laravel"
+        ],
+        "G": [
+            "https://nami-tec.com/storage/images/project/8hJlur1U1V1755434941.webp"
+        ],
+        "ar": {
+            "name": "دار دليل",
+            "SB": [
+                {
+                    "title": "الموقع الإلكتروني",
+                    "link": "https://dardalil.info/ar"
+                }
+            ],
+            "PL": [
+                "PHP",
+                "Laravel"
+            ],
+            "G": [
+                "https://nami-tec.com/storage/images/project/8hJlur1U1V1755434941.webp"
+            ]
+        }
+    }
+}

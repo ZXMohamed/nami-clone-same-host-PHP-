@@ -3,8 +3,8 @@
 //$connect db
 
     $servername = "localhost";
-    $username = "hopeadmin";
-    $password = "12345";
+    $username = "root";
+    $password = "";
     $database = "nami-db";
 
     //*DB connection

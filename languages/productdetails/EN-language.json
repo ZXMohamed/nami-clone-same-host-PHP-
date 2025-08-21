@@ -1,0 +1,32 @@
+{
+    "objectivesList":{
+        "title":"System objectives"
+    },
+    "featuresList":{
+        "title":"System features"
+    },
+    "programmingLanguagesList":{
+        "title":"Programming languages used"
+    },
+    "buttons":{
+        "orderProduct":"Request a trial version",
+        "downloadSystemFile":"Download the system file"
+    },
+    "orderProduct":{
+        "form":{
+            "title":"",
+            "inputs":{
+                "name":"Name",
+                "email":"Email",
+                "phone":"Phone",
+                "product":"Product"
+            },
+            "alert":{
+                "success":"Order Sent successfully.",
+                "error":"Order failed.",
+                "reCaptcha":"Please verify that you're not a robot."
+            },
+            "submit":"Send"
+        }
+    }
+}

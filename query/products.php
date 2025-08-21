@@ -52,24 +52,31 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
         
         $products = getproducts($id);
         $images = getproductsimage($id);
+        $docs = getproductsdoc($id);
 
         $output = [];
 
         foreach($products as $product){
 
             $productservicebadges = json_decode($product['serviceBadges'],true);
-
             $newproductservicebadges=[];
-
             foreach($productservicebadges as $psb){
                 $servicesbadgeimages = getservicesbadgeimage($psb['id']);
                 $newpsb = [array_merge($psb,$servicesbadgeimages['id-' . $psb['id']])];
                 $newproductservicebadges = array_merge($newproductservicebadges,$newpsb);
             }
-
             $product['serviceBadges'] = $newproductservicebadges;
+
+            $productfeatures = json_decode($product['features'],true);
+            $product['features'] = $productfeatures;
+
+            $productobjectives = json_decode($product['objectives'],true);
+            $product['objectives'] = $productobjectives;
+
+            $productprogramminglanguages = json_decode($product['programmingLanguages'],true);
+            $product['programmingLanguages'] = $productprogramminglanguages;
             
-            $new = ["id-" . $product['id'] => array_merge($product,$images['id-' . $product['id']])];
+            $new = ["id-" . $product['id'] => array_merge($product, $images['id-' . $product['id']], $docs['id-' . $product['id']])];
             
             $output=array_merge($output,$new);
             

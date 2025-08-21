@@ -2,8 +2,8 @@
 include ("../scripts/dbcontroll.php");
 include ("../scripts/storagecontroll.php");
 
-header("Access-Control-Allow-Origin: *");
-// header("Access-Control-Allow-Origin: ". $_SERVER['HTTP_ORIGIN']);
+// header("Access-Control-Allow-Origin: *");
+header("Access-Control-Allow-Origin: ". $_SERVER['HTTP_ORIGIN']);//echo $_SERVER['REMOTE_ADDR'];
 header('Content-Type: application/json; charset=utf-8');
 header("Access-Control-Allow-Credentials: true");
 header("Access-Control-Allow-Methods: GET, POST, OPTIONS");
@@ -18,7 +18,7 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
 
         $id = htmlspecialchars($_GET['id']);
 
-        $projects = getprojects($id);
+        // $projects = getprojects($id);
         // $images = getprojectsimage($id);
 
         $output = [];
@@ -36,13 +36,14 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
 
         
         $projects = getprojectsbycat($cat,$count);
-        // $images = getprojectsimage($cat,$count);
-
+        
         $output = [];
-
+        
         foreach($projects as $project){
             
-            $new = ["id-" . $project['id'] => array_merge($project)];//,$images['id-' . $project['id']]
+            $images = getprojectsimage($project["id"]);
+            
+            $new = ["id-" . $project['id'] => array_merge($project,$images['id-' . $project['id']])];
             
             $output=array_merge($output,$new);
             

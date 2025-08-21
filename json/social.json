@@ -3,35 +3,35 @@
         "title":"facebook",
         "link":"https://www.facebook.com/namitecgroup/",
         "icon":{ 
-            "fill" : "http://localhost/nami-clone-data-api/storage/social/images/facebook.svg"
+            "fill" : "https://192.168.1.100:443/nami-clone-data-api/storage/social/images/facebook.svg"
         }
     },
     "linkedin":{
         "title":"linkedin",
         "link":"https://www.linkedin.com/company/namitec/?viewAsMember=true",
         "icon":{
-            "fill":"http://localhost/nami-clone-data-api/storage/social/images/linkedin.svg"
+            "fill":"https://192.168.1.100:443/nami-clone-data-api/storage/social/images/linkedin.svg"
         }
     },
     "x":{
         "title":"x",
         "link":"https://www.x.com/nami_software",
         "icon":{
-            "fill":"http://localhost/nami-clone-data-api/storage/social/images/x.svg"
+            "fill":"https://192.168.1.100:443/nami-clone-data-api/storage/social/images/x.svg"
         }
     },
     "instagram":{
         "title":"instagram",
         "link":"https://www.instagram.com/nami_software",
         "icon":{
-            "fill":"http://localhost/nami-clone-data-api/storage/social/images/instagram.svg"
+            "fill":"https://192.168.1.100:443/nami-clone-data-api/storage/social/images/instagram.svg"
         }
     },
     "snapchat":{
         "title":"snapchat",
         "link":"https://www.snapchat.com/add/namifortech?share_id=NkdTI5a2Ro0&locale=ar-EG",
         "icon":{
-            "fill":"http://localhost/nami-clone-data-api/storage/social/images/snapchat.svg"
+            "fill":"https://192.168.1.100:443/nami-clone-data-api/storage/social/images/snapchat.svg"
         }
     },
     "whatsapp":{
@@ -39,7 +39,7 @@
         "number":"+201099347981",
         "link":"https://Wa.me/+201099347981",
         "icon":{
-            "image":"http://localhost/nami-clone-data-api/storage/social/images/whatsapp.svg"
+            "image":"https://192.168.1.100:443/nami-clone-data-api/storage/social/images/whatsapp.svg"
         }
     },
     "phone":{
@@ -47,8 +47,8 @@
         "number":"+201099347981",
         "link":"tel:+201099347981",
         "icon":{
-            "image":"http://localhost/nami-clone-data-api/storage/social/images/phone.svg",
-            "outline":"http://localhost/nami-clone-data-api/storage/social/images/call.svg"
+            "image":"https://192.168.1.100:443/nami-clone-data-api/storage/social/images/phone.svg",
+            "outline":"https://192.168.1.100:443/nami-clone-data-api/storage/social/images/call.svg"
         }
     },
     "email":{
@@ -59,7 +59,7 @@
             "email":"info@nami-tec.com",
             "link":"mailto:info@nami-tec.com",
             "icon":{
-                "outline":"http://localhost/nami-clone-data-api/storage/social/images/mail.svg"
+                "outline":"https://192.168.1.100:443/nami-clone-data-api/storage/social/images/mail.svg"
             }
         },
         "humanResources":{

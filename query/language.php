@@ -1,17 +1,27 @@
 <?php
+
+
 include ("../scripts/storagecontroll.php");
 
-header("Access-Control-Allow-Origin: *");
-// header("Access-Control-Allow-Origin: ". $_SERVER['HTTP_ORIGIN']);
+// header("Access-Control-Allow-Origin: *");
+header("Access-Control-Allow-Origin: ". $_SERVER['HTTP_ORIGIN']);// echo $_SERVER['HTTP_ORIGIN'];
 header('Content-Type: application/json; charset=utf-8');
 header("Access-Control-Allow-Credentials: true");
 header("Access-Control-Allow-Methods: GET, POST, OPTIONS");
 header("Access-Control-Allow-Headers: Content-Type, Authorization");
 
-session_start([
-     'cookie_lifetime' => 86400,
-    'read_and_close'  => false
-]);
+ini_set("session.cookie_samesite","None");
+ini_set("session.cookie_secure",'1');
+ini_set("session.cookie_httponly",'1');
+// ini_set("session.use_strict_mode",'1');
+
+session_start(
+    
+    //  'cookie_lifetime' => 86400,
+    // 'read_and_close'  => false
+
+
+);
 
 //$handle by availablelanguage json
 $EN = "EN";
@@ -28,14 +38,14 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
         //$handle by availablelanguage json
         if (empty($lang)|| $lang==$EN) {
     
-            echo getlanguage($EN,getpagename($page));
+            echo json_encode(getlanguage($EN,getpagename($page)));
             
             $_SESSION["lang"] = $EN;
     
     
         } else if( $lang==$AR) {
     
-            echo getlanguage($AR,getpagename($page));
+            echo json_encode(getlanguage($AR,getpagename($page)));
             
             $_SESSION["lang"] = $AR;
     
@@ -49,6 +59,9 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
 function getpagename($page){
 
     if($page=="main"){return $page;}
+    else if($page=="services"){return $page;}
+    else if($page=="products"){return $page;}
+    else if($page=="productdetails"){return $page;}
     //$routes list
 
     return "main";

@@ -31,25 +31,31 @@ function getlanguage($lang,$page) {
     
     switch ($lang) {
         case "EN":
-            $jsonFilePath = '../languages/'.$page.'/EN-language.json';
+            $pageLangFilePath = '../languages/'.$page.'/EN-language.json';
+            $sharedLangFilePath = '../languages/shared/EN-language.json';
             break;
         case "AR":
-            $jsonFilePath = '../languages/'.$page.'/AR-language.json';
+            $pageLangFilePath = '../languages/'.$page.'/AR-language.json';
+            $sharedLangFilePath = '../languages/shared/AR-language.json';
             break;
         default:
-            $jsonFilePath = '../languages/'.$page.'/EN-language.json';
+            $pageLangFilePath = '../languages/'.$page.'/EN-language.json';
+            $sharedLangFilePath = '../languages/shared/EN-language.json';
             break;
     }
     
-    if (file_exists($jsonFilePath)) {
+    if (file_exists($pageLangFilePath) && file_exists($sharedLangFilePath)) {
     
-        $jsonData = file_get_contents($jsonFilePath);
-    
-        if ($jsonData === false) {
+        $pageLangJsonData =  json_decode(file_get_contents($pageLangFilePath),true);
+        $sharedLangJsonData =  json_decode(file_get_contents($sharedLangFilePath),true);
+
+        
+        if ($pageLangJsonData === false && $sharedLangJsonData === false) {
             http_response_code(500);
             return(['error' => 'Could not read language file.']);
         } else {
-
+            $jsonData = array_merge($sharedLangJsonData,$pageLangJsonData);
+            
             return($jsonData);
         }
 
@@ -127,7 +133,7 @@ function getcompanyfile() {
     
     if (file_exists("..".$pdf)) {
 
-        return(['url' => "http://localhost/nami-clone-data-api".$pdf]);
+        return(['url' => "https://192.168.1.100:443/nami-clone-data-api".$pdf]);
 
     } else {
 
@@ -165,7 +171,7 @@ function getservicesimage($id) {
 
     foreach($images as $img){
 
-        $imagesarr=array_merge($imagesarr,["id-" . explode(".",$img)[0] => ['image' => "http://localhost/nami-clone-data-api".$path.$img]]);
+        $imagesarr=array_merge($imagesarr,["id-" . explode(".",$img)[0] => ['image' => "https://192.168.1.100:443/nami-clone-data-api".$path.$img]]);
 
     }    
 
@@ -176,27 +182,27 @@ function getservicesimage($id) {
 // echo "<br>".getwhysecimage();
 function getwhysecimage() {
 
-    $path='../storage/whysec/images/';
+    $path='/storage/whysec/images/';
     $images=[];
     $imagesarr=[];
 
-    $images = array_diff(scandir($path), ['.', '..']);
+    $images = array_diff(scandir("../".$path), ['.', '..']);
 
     foreach($images as $img){
 
-        if (file_exists($path.$img)) {
-            $imagesarr=array_merge($imagesarr,[explode(".",$img)[0] =>['image' => $path.$img]]);
+        if (file_exists("../".$path.$img)) {
+            $imagesarr=array_merge($imagesarr,["id-" . explode(".",$img)[0] =>['image' =>"https://192.168.1.100:443/nami-clone-data-api".$path.$img]]);
             
         } else {
             
             http_response_code(404);
-            $imagesarr=array_merge($imagesarr,[explode(".",$img)[0] =>['error' => 'image file not found.']]);
+            $imagesarr=array_merge($imagesarr,["id-" . explode(".",$img)[0] =>['error' => 'image file not found.']]);
     
         }
 
     }    
 
-    return(json_encode($imagesarr));
+    return($imagesarr);
 
 }
 
@@ -219,7 +225,80 @@ function getproductsimage($id) {
 
         if (file_exists("../".$path.$img."/".$img.$type)) {
 
-            $imagesarr=array_merge($imagesarr,["id-" . $img =>['image' => "http://localhost/nami-clone-data-api".$path.$img."/".$img.$type]]);
+            $imagesarr=array_merge($imagesarr,["id-" . $img =>['image' => "https://192.168.1.100:443/nami-clone-data-api".$path.$img."/".$img.$type]]);
+            
+        } else {
+            
+            http_response_code(404);
+            $imagesarr=array_merge($imagesarr,["id-" . $img =>['error' => 'image file not found.']]);
+    
+        }
+
+    }    
+
+    return($imagesarr);
+
+    //! product file ###########--
+
+}
+
+//*productsimage storage
+// echo "<br>".getproductsimage("all");
+function getproductsdoc($id) {
+
+    $path='/storage/products/docs/';
+    $docs=[];
+    $docsarr=[];
+    $type = ".pdf";
+
+    if($id=="all"){
+        $docs = array_map('basename', glob("../".$path . '/*', GLOB_ONLYDIR));
+    }else{
+        $docs = [$id];
+    }
+
+    foreach($docs as $doc){
+
+        if (file_exists("../".$path.$doc."/".$doc.$type)) {
+
+            $docsarr=array_merge($docsarr,["id-" . $doc =>['document' => "https://192.168.1.100:443/nami-clone-data-api".$path.$doc."/".$doc.$type]]);
+            
+        } else {
+            
+            http_response_code(404);
+            $docsarr=array_merge($docsarr,["id-" . $doc =>['error' => 'document file not found.']]);
+    
+        }
+
+    }    
+
+    return($docsarr);
+
+    //! product file ###########--
+
+}
+
+//*projectsimage storage
+// echo "<br>".getprojectsimage("all");
+function getprojectsimage($id, $attach=false) {
+
+    $path='/storage/projects/images/';
+    $images=[];
+    $imagesarr=[];
+    $type = ".webp";
+
+    if($id && !$attach){
+        // $images = array_map('basename', glob("../".$path . '/*', GLOB_ONLYDIR));
+        $images = [$id];
+    }else if($id && $attach){
+        $images = [$id];
+    }
+
+    foreach($images as $img){
+
+        if (file_exists("../".$path.$img."/".$img.$type)) {
+
+            $imagesarr=array_merge($imagesarr,["id-" . $img =>['image' => "https://192.168.1.100:443/nami-clone-data-api".$path.$img."/".$img.$type]]);
             
         } else {
             
@@ -259,7 +338,7 @@ function getservicesbadgeimage($id) {
 
     foreach($images as $img){
 
-        $imagesarr=array_merge($imagesarr,["id-" . explode(".",$img)[0] =>['image' => "http://localhost/nami-clone-data-api".$path.$img]]);
+        $imagesarr=array_merge($imagesarr,["id-" . explode(".",$img)[0] =>['image' => "https://192.168.1.100:443/nami-clone-data-api".$path.$img]]);
 
     }    
 

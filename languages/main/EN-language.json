@@ -1,14 +1,4 @@
 {
-    "page":{
-        "language":"en",
-        "direction":"ltr",
-        "title":"Nami Software Solutions",
-        "meta":{}
-    },
-    "navBar":{
-        "navLogo":"http://localhost/nami-clone-data-api/storage/images/global/namilogo-EN.svg",
-        "navTabs":["Home","About us","Services","Our products","Portfolio","Marketing","Blogs","Careers","Contact us"]
-    },
     "home":{
         "title":{
             "first" : "Nami",
@@ -30,6 +20,11 @@
                 "email":"Email",
                 "phone":"Phone",
                 "description":"Description"
+            },
+            "alert":{
+                "success":"Request Sent successfully.",
+                "error":"Request failed.",
+                "reCaptcha":"Please verify that you're not a robot."
             },
             "submit":"Send"
         }
@@ -98,10 +93,15 @@
         "form":{
             "title":"Upload your CV",
             "inputs":{
-                "name":"Full name",
+                "name":"full name",
                 "phone":"phone number",
                 "job":"select the job",
                 "cvFile":{"title":"choose file","noFile":"No file chosen"}
+            },
+            "alert":{
+                "success":"Request Sent successfully.",
+                "error":"Request failed.",
+                "reCaptcha":"Please verify that you're not a robot."
             },
             "submit":"Apply now"
         }
@@ -119,34 +119,15 @@
                 "subject":"subject",
                 "message":"message"
             },
+            "alert":{
+                "success":"Request Sent successfully.",
+                "error":"Request failed.",
+                "reCaptcha":"Please verify that you're not a robot."
+            },
             "submit":"Send"
         },
         "locationTitle":"Visit us",
         "supportTitle":"Message us",
         "callTitle":"Call us at"
-    },
-    "ticker":{
-        "items":["Software","Graphic Design","Information Security","E-Commerce","Search Engine Optimization (SEO)","Digital marketing","Project management","Machine learning","Web development"]
-    },
-    "footer":{
-        "footerLogo":"http://localhost/nami-clone-data-api/storage/images/global/namilogo-EN.svg",
-        "description":"At Integrated Solutions, we combine creativity and professionalism to transform your ideas into inspiring digital experiences. Connect with us today to achieve tangible success together.",
-        "tabs":{
-            "services":{
-                "title":"Services",
-                "items":["Design services","Cloud services","Technical consulting","Digital marketing","Mobile application development","Website development"]
-            },
-            "links":{
-                "title":"Links",
-                "items":["Home","About us","Services","Contact us"]
-            },
-            "contactEmail":{
-                "title":"Contact email",
-                "items":["Support","Human resources","Sales and marketing"]
-            }
-        },
-        "downBar":{
-            "copyRights":"© 2025 All rights reserved for Nami Software Development Company."
-        }
     }
 }

@@ -3,13 +3,19 @@
 // $basedir = dirname(__FILE__) . DIRECTORY_SEPARATOR;
 include("configrution.php");
 
-session_start([
-     'cookie_lifetime' => 86400,
-    'read_and_close'  => false
-]);
+ini_set("session.cookie_samesite","None");
+ini_set("session.cookie_secure",'1');
+ini_set("session.cookie_httponly",'1');
+// ini_set("session.use_strict_mode",'1');
 
-//*services db 
-//$all load services
+session_start(
+    
+    //  'cookie_lifetime' => 86400,
+    // 'read_and_close'  => false
+
+);
+
+//*services db
 // echo "<br>".json_encode(getservices("5"));
 function getservices($id) {
 
@@ -17,108 +23,84 @@ function getservices($id) {
 
     //$get language form session
     $language = array_key_exists("lang",$_SESSION) ? strtolower($_SESSION["lang"]) : "en";
-// echo $_SESSION["lang"];
-    $asm = [];
-    
-    $services=[];
-    $objectives=[];
+    // echo $_SESSION["lang"];
 
-    // $servicessql = ($id=="all")?"SELECT * FROM services":"SELECT * FROM services where id = ".$id;
-    $objectivesgroup = "CONCAT('[', GROUP_CONCAT('\"', objectives.`objective-".$language."`, '\"'), ']')";
-    $servicessql = "SELECT services.id,services.`title-".$language."` as title ,services.`description-".$language."` as description ,".$objectivesgroup." as objectives FROM services JOIN objectives ON objectives.id = services.id ".(($id=="all")? "" : "where services.id = ".$id)." GROUP BY services.id";
+    $asm = [];
+    $services=[];
+
+    $objectivesformat = "CONCAT('[', GROUP_CONCAT('\"', objectives.`objective-".$language."`, '\"'), ']')";
+    $requestedtables="services.id,services.`title-".$language."` as title ,services.`description-".$language."` as description ,".$objectivesformat." as objectives";
+    $tablescollection="services JOIN objectives ON objectives.id = services.id";
+    $querycondition=($id=="all")? "" : "where services.id = ".$id;
+    $servicessql = "SELECT ".$requestedtables." FROM ".$tablescollection." ".$querycondition." GROUP BY services.id";
+
     $servicesresult = $conn->query($servicessql);
 
     if ($servicesresult->num_rows > 0) {
-
         $services = $servicesresult->fetch_all(MYSQLI_ASSOC);
-
     } else {
-
         //$send []
-
     }
 
-    // $objectivessql = ($id=="all")?"SELECT * FROM objectives":"SELECT * FROM objectives  where id = ".$id;
-    // $objectivesresult = $conn->query($objectivessql);
-
-    // if ($objectivesresult->num_rows > 0) {
-
-    //     $objectives = $objectivesresult->fetch_all(MYSQLI_ASSOC);
-
-    // } else {
-
-    //     //$send {}
-
-    // }
-
     //$assemble data
-    $asm = array_merge($services);//$objectives
-
-
-
+    $asm = array_merge($services); //use it if needed
     return $asm;
 
 }
 
 //*services why-sec + QA
-//$all load services
 // echo "<br>".json_encode(getwhysec());
 function getwhysec() {
+
     global $conn;
+
+    //$get language form session
+    $language = array_key_exists("lang",$_SESSION) ? strtolower($_SESSION["lang"]) : "en";
+    // echo $_SESSION["lang"];
     
     $asm = [];
-    
     $whysec=[];
 
-    $whysecsql = "SELECT * FROM `why-sec`";
+    $whysecsql = "SELECT id,`title-".$language."` as title ,`description-".$language."` as description  FROM `services_why-sec`";
+
     $whysecresult = $conn->query($whysecsql);
 
     if ($whysecresult->num_rows > 0) {
-
         $whysec = $whysecresult->fetch_all(MYSQLI_ASSOC);
-
     } else {
-
         //$send []
-
     }
 
-    $asm = $whysec;
-
-
-
+    $asm = array_merge($whysec);
     return $asm;
 }
 // echo "<br>".json_encode(getQA());
 function getQA() {
+
     global $conn;
-    
+
+    //$get language form session
+    $language = array_key_exists("lang",$_SESSION) ? strtolower($_SESSION["lang"]) : "en";
+    // echo $_SESSION["lang"];
+
     $asm = [];
-    
     $QA=[];
 
-    $QAsql = "SELECT * FROM `q&a`";
+    $QAsql = "SELECT id,`Q-".$language."` as Q ,`A-".$language."` as A FROM `services_q&a`";
+
     $QAresult = $conn->query($QAsql);
 
     if ($QAresult->num_rows > 0) {
-
         $QA = $QAresult->fetch_all(MYSQLI_ASSOC);
-
     } else {
-
         //$send []
-
     }
 
-    $asm = $QA;
-
-
-
+    $asm = array_merge($QA);
     return $asm;
 }
 
 //*products db
-//$all products join services badges
 // echo "<br>".json_encode(getproducts("all"));
 function getproducts($id) {
 
@@ -127,19 +109,40 @@ function getproducts($id) {
     //$get language form session
     $language = array_key_exists("lang",$_SESSION) ? strtolower($_SESSION["lang"]) : "en";
     // echo $language;
+
     $asm = [];
     
     $products=[];
-    $servicebadge=[];
-    $objectives=[];
-    $features=[];
-    $programminglanguages=[];
 
-    // $productssql = ($id=="all")?"SELECT * FROM products":"SELECT * FROM products where id = ".$id;
+    $servicebadgesformat = "CONCAT( '[', GROUP_CONCAT(DISTINCT CONCAT( '{', '\"id\":\"', `service-badge`.id, '\",', '\"title\":\"', `service-badge`.`title-".$language."`, '\",', '\"link\":\"', `products_service_badge`.link, '\"', '}' )), ']' )";
+    $servicebadgecollection="JOIN products ON products.id = products_service_badge.pid JOIN `service-badge` ON `service-badge`.id = products_service_badge.sbid";
     
-    $servicebadgesgroup = "CONCAT( '[', GROUP_CONCAT( '{', '\"id\":\"', `service-badge`.id, '\",', '\"title\":\"', `service-badge`.`title-".$language."`, '\",', '\"link\":\"', `products_service_badge`.link, '\"', '}' ), ']' )";
-    $productssql = "SELECT products.id, products.`title-".$language."` as title, products.`description-".$language."` as description, ".$servicebadgesgroup." AS serviceBadges FROM products_service_badge JOIN products ON products.id = products_service_badge.pid JOIN `service-badge` ON `service-badge`.id = products_service_badge.sbid GROUP BY products.id";
-    
+    if($id == "all"){
+
+        $requestedtables="products.id, products.`title-".$language."` as title, products.`description-".$language."` as description, ".$servicebadgesformat."AS serviceBadges";
+        $tablescollection="products_service_badge ".$servicebadgecollection;
+        
+        $productssql = "SELECT ".$requestedtables." FROM ".$tablescollection." GROUP BY products.id";
+    }
+    else if($id != "all"){
+        
+        $programminglanguagesformat="CONCAT('[', GROUP_CONCAT(DISTINCT CONCAT('{','\"id\":\"', `programming-languages`.id, '\",','\"title\":\"', `programming-languages`.title, '\"','}')), ']')";
+        $featuresformat="CONCAT('[', GROUP_CONCAT(DISTINCT CONCAT('\"', products_features.`feature-".$language."`, '\"')), ']')";
+        $objectivesformat="CONCAT('[', GROUP_CONCAT(DISTINCT CONCAT('\"', products_objectives.`objective-".$language."`, '\"')), ']')";
+        
+        $requestedtables="products.id, products.`title-".$language."` AS title, products.`description-".$language."` AS description, ".$servicebadgesformat." AS serviceBadges, ".$programminglanguagesformat." AS programmingLanguages, ".$featuresformat." AS features, ".$objectivesformat." AS objectives";
+        
+        $programminglanguagescollection="LEFT JOIN products_programming_languages ON products_programming_languages.pid = products.id LEFT JOIN `programming-languages` ON `programming-languages`.id = products_programming_languages.plid";
+        $featurescollection="LEFT JOIN products_features ON products_features.id = products.id";
+        $objectivescollection="LEFT JOIN products_objectives ON products_objectives.id = products.id";
+        
+        $tablescollection="products_service_badge ".$servicebadgecollection." ".$programminglanguagescollection." ".$featurescollection." ".$objectivescollection;
+
+        $querycondition="where products.id = ".$id;
+        
+        $productssql = "SELECT ".$requestedtables." FROM ".$tablescollection." ".$querycondition." GROUP BY products.id;";
+    }
+
     $productsresult = $conn->query($productssql);
 
     if ($productsresult->num_rows > 0) {
@@ -152,68 +155,9 @@ function getproducts($id) {
 
     }
 
-    // $servicebadgesql = ($id=="all")?"SELECT * FROM products_service_badge":"SELECT * FROM products_service_badge where pid = ".$id;
-    // $servicebadgeresult = $conn->query($servicebadgesql);
-
-    // if ($servicebadgeresult->num_rows > 0) {
-
-    //     $servicebadge = $servicebadgeresult->fetch_all(MYSQLI_ASSOC);
-
-    // } else {
-
-    //     //$send []
-
-    // }
-
-    //$if $id != all => get 
-    if($id != "all"){
-        $servicebadgesgroup = "CONCAT('[', GROUP_CONCAT('{ \"id\" : \"', `service-badge`.id, '\",' , '\"title\" : \"', `service-badge`.title, '\" }'), ']')";
-        $objectivesgroup = "CONCAT('[', GROUP_CONCAT('\"', products_objectives.objective, '\"'), ']')";
-        $objectivessql = "SELECT products.id,products.title,products.description,".$servicebadgesgroup."as servicebadges,".$objectivesgroup." as objectives FROM products_service_badge psb JOIN products ON products.id = psb.pid JOIN `service-badge` ON `service-badge`.id = psb.sbid JOIN products_objectives ON products_objectives.id = products.pid where products.id = ".$id." GROUP BY products.id;";
-        $objectivesresult = $conn->query($objectivessql);
-
-        if ($objectivesresult->num_rows > 0) {
-
-            $objectives = $objectivesresult->fetch_all(MYSQLI_ASSOC);
-
-        } else {
-
-            //$send {}
-
-        }
-
-        $featuressql = "SELECT * FROM products_features  where id = ".$id;
-        $featuresresult = $conn->query($featuressql);
-
-        if ($featuresresult->num_rows > 0) {
-
-            $features = $featuresresult->fetch_all(MYSQLI_ASSOC);
-
-        } else {
-
-            //$send {}
-
-        }
-
-        $programminglanguagessql = "SELECT * FROM products_programming_languages  where pid = ".$id;
-        $programminglanguagesresult = $conn->query($programminglanguagessql);
-
-        if ($programminglanguagesresult->num_rows > 0) {
-
-            $programminglanguages = $programminglanguagesresult->fetch_all(MYSQLI_ASSOC);
-
-        } else {
-
-            //$send {}
-
-        }
-
-    }
 
     //$assemble data
-    $asm = array_merge($products,$objectives,$features,$programminglanguages);//$servicebadge
-
-
+    $asm = array_merge($products);
 
     return $asm;
 
@@ -306,7 +250,7 @@ function getprojectbyid($id) {
 
     // $projectssql = ($id=="all")?"SELECT * FROM projects":"SELECT * FROM projects where id = ".$id;
     
-    //$servicebadgesgroup = "CONCAT( '[', GROUP_CONCAT( '{', '\"id\":\"', `service-badge`.id, '\",', '\"title\":\"', `service-badge`.`title-".$language."`, '\",', '\"link\":\"', `projects_service_badge`.link, '\"', '}' ), ']' )";
+    $servicebadgesgroup = "CONCAT( '[', GROUP_CONCAT( '{', '\"id\":\"', `service-badge`.id, '\",', '\"title\":\"', `service-badge`.`title-".$language."`, '\",', '\"link\":\"', `projects_service_badge`.link, '\"', '}' ), ']' )";
     
     $projectssql = "SELECT projects.id, projects.`title-".$language."` as title, projects.`description-".$language."` as description, ".$servicebadgesgroup." AS serviceBadges FROM projects_service_badge JOIN projects ON projects.id = projects_service_badge.pid JOIN `service-badge` ON `service-badge`.id = projects_service_badge.sbid GROUP BY projects.id";
     
@@ -463,3 +407,74 @@ function getjobs() {
         // while($row = $servicesresult->fetch_assoc()) {
         //     echo "id: " . $row["id"]. " - Name: " . $row["firstname"]. " " . $row["lastname"]. "<br>";
         // }
+
+
+/*
+        SELECT 
+    p.id, 
+    p.`title-en` AS title, 
+    p.`description-en` AS description, 
+    ".$servicebadgesformat." AS serviceBadges,
+    
+ -- Programming languages as JSON array
+    CONCAT(
+        '[', 
+        GROUP_CONCAT(
+            DISTINCT 
+            CONCAT(
+                '{',
+                '\"id\":\"', pl.id, '\",',
+                '\"title\":\"', pl.title, '\"',
+                '}'
+            )
+        ), 
+        ']'
+    ) AS programmingLanguages,
+
+    -- Features as JSON array
+    CONCAT(
+        '[', 
+        GROUP_CONCAT(
+            DISTINCT 
+            CONCAT(
+                '{',
+                '\"id\":\"', pf.id, '\",',
+                '\"feature\":\"', pf.`feature-en`, '\"',
+                '}'
+            )
+        ), 
+        ']'
+    ) AS features,
+
+    -- Objectives as JSON array
+    CONCAT(
+        '[', 
+        GROUP_CONCAT(
+            DISTINCT 
+            CONCAT(
+                '{',
+                '\"id\":\"', po.id, '\",',
+                '\"objective\":\"', po.`objective-en`, '\"',
+                '}'
+            )
+        ), 
+        ']'
+    ) AS objectives
+
+    FROM products_service_badge psb
+    JOIN products p ON p.id = psb.pid
+    JOIN `service-badge` sb ON sb.id = psb.sbid
+
+    -- Join for programming languages
+    LEFT JOIN products_programming_languages ppl ON ppl.pid = p.id
+    LEFT JOIN `programming-languages` pl ON pl.id = ppl.plid
+
+    -- Features (directly from linking table)
+    LEFT JOIN products_features pf ON pf.id = p.id
+
+    -- Objectives (directly from linking table)
+    LEFT JOIN products_objectives po ON po.id = p.id
+
+    GROUP BY p.id;
+        
+*/

@@ -1,0 +1,35 @@
+{
+    "serviceOrder":{
+        "objectivesList":{
+            "title":"Service objectives"
+        },
+        "buttons":{
+            "orderService":"Order The Service now"
+        }
+    },
+    "orderService":{
+        "form":{
+            "title":"",
+            "inputs":{
+                "name":"Name",
+                "email":"Email",
+                "phone":"Phone",
+                "service":"Service"
+            },
+            "alert":{
+                "success":"Order Sent successfully.",
+                "error":"Order failed.",
+                "reCaptcha":"Please verify that you're not a robot."
+            },
+            "submit":"Send"
+        }
+    },
+    "whyUs":{
+        "title":"Why us",
+        "subtitle":"Why to choose work with us"
+    },
+    "QA":{
+        "title":"FAQS",
+        "subtitle":"The most common questions that clients ask about website development"
+    }
+}

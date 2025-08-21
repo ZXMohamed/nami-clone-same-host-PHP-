@@ -1,0 +1,32 @@
+{
+    "objectivesList":{
+        "title":"اهداف النظام"
+    },
+    "featuresList":{
+        "title":"ميزات النظام"
+    },
+    "programmingLanguagesList":{
+        "title":"لغات البرمجة المستخدمة"
+    },
+    "buttons":{
+        "orderProduct":"طلب نسخة تجريبية",
+        "downloadSystemFile":"تحميل ملف النظام"
+    },
+    "orderProduct":{
+        "form":{
+            "title":"",
+            "inputs":{
+                "name":"الاسم",
+                "email":"البريد الالكتروني",
+                "phone":"الهاتف",
+                "product":"المنتج"
+            },
+            "alert":{
+                "success":"تم إرسال الطلب بنجاح",
+                "error":"فشل الطلب",
+                "reCaptcha":"من فضلك اكد انك لست روبوت"
+            },
+            "submit":"ارسال"
+        }
+    }
+}

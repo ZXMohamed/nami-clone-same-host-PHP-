@@ -1,0 +1,49 @@
+{
+    "page":{
+        "language":"en",
+        "direction":"ltr",
+        "title":"Nami Software Solutions",
+        "meta":{},
+        "form":{
+            "validationMsgs":{
+            "required":"This is a required field.",
+            "length":{
+                "less":{"middle":"less than","last":"chars"},
+                "more":{"middle":"more than","last":"chars"}
+            },
+            "valid":{"first":"this","last":"is not valid"},
+            "unknown":{"first":"unknown"},
+            "fileSize":{"first":"file is bigger than","last":"MB"}
+        }
+        }
+    },
+    "navBar":{
+        "navLogo":"https://192.168.1.100/nami-clone-data-api/storage/images/global/namilogo-EN.svg",
+        "navTabs":["Home","About us","Services","Our products","Portfolio","Marketing","Blogs","Careers","Contact us"]
+    },
+    "ticker":{
+        "items":["Software","Graphic Design","Information Security","E-Commerce","Search Engine Optimization (SEO)","Digital marketing","Project management","Machine learning","Web development"],
+        "delay":680
+    },
+    "footer":{
+        "footerLogo":"https://192.168.1.100/nami-clone-data-api/storage/images/global/namilogo-EN.svg",
+        "description":"At Integrated Solutions, we combine creativity and professionalism to transform your ideas into inspiring digital experiences. Connect with us today to achieve tangible success together.",
+        "tabs":{
+            "services":{
+                "title":"Services",
+                "items":["Design services","Cloud services","Technical consulting","Digital marketing","Mobile application development","Website development"]
+            },
+            "links":{
+                "title":"Links",
+                "items":["Home","About us","Services","Contact us"]
+            },
+            "contactEmail":{
+                "title":"Contact email",
+                "items":["Support","Human resources","Sales and marketing"]
+            }
+        },
+        "downBar":{
+            "copyRights":"© 2025 All rights reserved for Nami Software Development Company."
+        }
+    }
+}

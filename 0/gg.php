@@ -227,19 +227,19 @@ $pdo = new PDO('mysql:host=localhost;dbname='.$database.';charset=utf8', $userna
 
 
 // Connect to the database
-try {
-    $conn = new PDO("mysql:host=$servername;dbname=$database", $username, $password);
-    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
-    echo "Connected successfully.<br>";
-} catch (PDOException $e) {
-    die("Connection failed: " . $e->getMessage());
-}
+// try {
+//     $conn = new PDO("mysql:host=$servername;dbname=$database", $username, $password);
+//     $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+//     echo "Connected successfully.<br>";
+// } catch (PDOException $e) {
+//     die("Connection failed: " . $e->getMessage());
+// }
 
-// F-object containing project features
-$f_array = json_decode(file_get_contents("./o.json"),true);
-if (json_last_error() !== JSON_ERROR_NONE) {
-    die("Error decoding JSON: " . json_last_error_msg());
-}
+// // F-object containing project features
+// $f_array = json_decode(file_get_contents("./o.json"),true);
+// if (json_last_error() !== JSON_ERROR_NONE) {
+//     die("Error decoding JSON: " . json_last_error_msg());
+// }
 
 // foreach ($f_object as $title => $data) {
     
@@ -323,56 +323,56 @@ if (json_last_error() !== JSON_ERROR_NONE) {
 
 
 
-// Prepare the INSERT statement for the projects_SB table
-$sql_insert = "INSERT INTO projects_service_badge (pid, sbid, link) VALUES (?, ?, ?)";
-$stmt_insert = $conn->prepare($sql_insert);
+// // Prepare the INSERT statement for the projects_SB table
+// $sql_insert = "INSERT INTO projects_service_badge (pid, sbid, link) VALUES (?, ?, ?)";
+// $stmt_insert = $conn->prepare($sql_insert);
 
-// Loop through each project in the decoded JSON array
-foreach ($f_array as $project_title => $project_data) {
+// // Loop through each project in the decoded JSON array
+// foreach ($f_array as $project_title => $project_data) {
     
-    // Step 1: Get the project ID from the projects table
-    $sql_get_pid = "SELECT id FROM projects WHERE `title-en` = ?";
-    $stmt_get_pid = $conn->prepare($sql_get_pid);
-    $stmt_get_pid->execute([$project_title]);
-    $project_id = $stmt_get_pid->fetchColumn();
+//     // Step 1: Get the project ID from the projects table
+//     $sql_get_pid = "SELECT id FROM projects WHERE `title-en` = ?";
+//     $stmt_get_pid = $conn->prepare($sql_get_pid);
+//     $stmt_get_pid->execute([$project_title]);
+//     $project_id = $stmt_get_pid->fetchColumn();
 
-    if (!$project_id) {
-        echo "Warning: Project '{$project_title}' not found in the projects table.<br>";
-        continue; // Skip to the next project
-    }
+//     if (!$project_id) {
+//         echo "Warning: Project '{$project_title}' not found in the projects table.<br>";
+//         continue; // Skip to the next project
+//     }
 
-    // Step 2: Loop through the English and Arabic SB arrays
-    $sb_data_en = $project_data['SB'];
-    $sb_data_ar = $project_data['ar']['SB'];
+//     // Step 2: Loop through the English and Arabic SB arrays
+//     $sb_data_en = $project_data['SB'];
+//     $sb_data_ar = $project_data['ar']['SB'];
 
-    // Loop through English SB array
-    if (is_array($sb_data_en)) {
-        foreach ($sb_data_en as $index => $sb_item) {
+//     // Loop through English SB array
+//     if (is_array($sb_data_en)) {
+//         foreach ($sb_data_en as $index => $sb_item) {
             
-            // Step 3: Get the SB ID from the SB table using the English title
-            $sql_get_sbid = "SELECT id FROM `service-badge` WHERE `title-en` = ?";
-            $stmt_get_sbid = $conn->prepare($sql_get_sbid);
-            $stmt_get_sbid->execute([$sb_item['title']]);
-            $sb_id = $stmt_get_sbid->fetchColumn();
+//             // Step 3: Get the SB ID from the SB table using the English title
+//             $sql_get_sbid = "SELECT id FROM `service-badge` WHERE `title-en` = ?";
+//             $stmt_get_sbid = $conn->prepare($sql_get_sbid);
+//             $stmt_get_sbid->execute([$sb_item['title']]);
+//             $sb_id = $stmt_get_sbid->fetchColumn();
 
-            if ($sb_id) {
-                // Step 4: Get the link and insert into the projects_SB table
-                $link = $sb_item['link'];
-                try {
-                    $stmt_insert->execute([$project_id, $sb_id, $link]);
-                    echo "Successfully inserted relationship for Project '{$project_title}' and SB '{$sb_item['title']}'.<br>";
-                } catch (PDOException $e) {
-                    if ($e->getCode() == 23000) {
-                        echo "Relationship for Project '{$project_title}' and SB '{$sb_item['title']}' already exists.<br>";
-                    } else {
-                        throw $e;
-                    }
-                }
-            } else {
-                echo "Warning: English SB '{$sb_item['title']}' not found in the SB table.<br>";
-            }
-        }
-    }
+//             if ($sb_id) {
+//                 // Step 4: Get the link and insert into the projects_SB table
+//                 $link = $sb_item['link'];
+//                 try {
+//                     $stmt_insert->execute([$project_id, $sb_id, $link]);
+//                     echo "Successfully inserted relationship for Project '{$project_title}' and SB '{$sb_item['title']}'.<br>";
+//                 } catch (PDOException $e) {
+//                     if ($e->getCode() == 23000) {
+//                         echo "Relationship for Project '{$project_title}' and SB '{$sb_item['title']}' already exists.<br>";
+//                     } else {
+//                         throw $e;
+//                     }
+//                 }
+//             } else {
+//                 echo "Warning: English SB '{$sb_item['title']}' not found in the SB table.<br>";
+//             }
+//         }
+//     }
 
     // Loop through Arabic SB array and do the same
     // if (is_array($sb_data_ar)) {
@@ -400,8 +400,90 @@ foreach ($f_array as $project_title => $project_data) {
     //         }
     //     }
     // }
-}
+// }
 
+
+// // Close the connection
+// $conn = null;
+// ?>
+
+
+
+<?php
+// Database connection details
+// $servername = "localhost";
+// $username = "root";
+// $password = "";
+// $dbname = "your_database_name";
+
+// try {
+    $conn = new PDO("mysql:host=$servername;dbname=$database", $username, $password);
+    // Set the PDO error mode to exception
+    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+
+    // Path to the directory containing category folders
+    $basePath = "../vfrvrfrfgr";
+
+    // Get a list of all category folders
+    $categoryFolders = scandir($basePath);
+
+    // Prepare a statement for inserting into projects_category
+    $stmt = $conn->prepare("INSERT INTO projects_category (pid, cid) VALUES (:pid, :cid)");
+
+    foreach ($categoryFolders as $categoryFolder) {
+        // Skip '.' and '..'
+        if ($categoryFolder === '.' || $categoryFolder === '..') {
+            continue;
+        }
+
+        // Check if it's a directory
+        $categoryPath = $basePath . '/' . $categoryFolder;
+        if (is_dir($categoryPath)) {
+
+            // Get the category ID from the categories table
+            $categoryTitle = $categoryFolder; // Assuming folder name is the category title
+            $cidQuery = $conn->prepare("SELECT id FROM `portfolio-category` WHERE `title-en` = ?");
+            $cidQuery->execute([$categoryTitle]);
+            $cid = $cidQuery->fetchColumn();
+
+            if ($cid) {
+                // Get all files (projects) in the category folder
+                $projectFiles = scandir($categoryPath);
+
+                foreach ($projectFiles as $projectFile) {
+                    // Skip '.' and '..' and check for valid file
+                    if ($projectFile === '.' || $projectFile === '..' || !is_file($categoryPath . '/' . $projectFile)) {
+                        continue;
+                    }
+
+                    // Assuming the project title is the file name without the extension
+                    $projectTitle = pathinfo($projectFile, PATHINFO_FILENAME);
+
+                    // Get the project ID from the projects table
+                    $pidQuery = $conn->prepare("SELECT id FROM projects WHERE `title-en` = ?");
+                    $pidQuery->execute([$projectTitle]);
+                    $pid = $pidQuery->fetchColumn();
+
+                    if ($pid) {
+                        // Insert the project-category relationship
+                        $stmt->bindParam(':pid', $pid);
+                        $stmt->bindParam(':cid', $cid);
+                        $stmt->execute();
+                    } else {
+                        echo "Project '{$projectTitle}' not found in the 'projects' table.\n";
+                    }
+                }
+            } else {
+                echo "Category '{$categoryTitle}' not found in the 'categories' table.\n";
+            }
+        }
+    }
+
+    echo "Projects and categories have been successfully linked.\n";
+
+// } catch(PDOException $e) {
+//     echo "Connection failed: " . $e->getMessage();
+// }
 
 // Close the connection
 $conn = null;

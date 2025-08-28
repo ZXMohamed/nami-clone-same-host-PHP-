@@ -286,14 +286,7 @@ function getprojectsimage($id, $attach=false) {
     $images=[];
     $imagesarr=[];
     $type = ".webp";
-
-    if($id && !$attach){
-        // $images = array_map('basename', glob("../".$path . '/*', GLOB_ONLYDIR));
-        $images = [$id];
-    }else if($id && $attach){
-        $images = [$id];
-    }
-
+    $images=[$id];
     foreach($images as $img){
 
         if (file_exists("../".$path.$img."/".$img.$type)) {
@@ -302,16 +295,87 @@ function getprojectsimage($id, $attach=false) {
             
         } else {
             
-            http_response_code(404);
+            // http_response_code(404);
             $imagesarr=array_merge($imagesarr,["id-" . $img =>['error' => 'image file not found.']]);
     
         }
 
-    }    
+    }   
+    
+    //get gallery
+    $gallerypath='../storage/projects/images/'.$id."/gallery";
+    if ($attach && is_dir($gallerypath)) {
+
+        $gallery_path='/storage/projects/images/'.$id."/gallery";
+        $gallery_type = '.webp';
+        $gallery_imagesarr = [];
+    
+        $pattern = "{$gallerypath}/*{$gallery_type}";
+        // Use glob() to find files matching the pattern and merge them into the array
+        $foundImages = glob($pattern);
+        if ($foundImages) {
+
+            $imageNames = array_map('basename', $foundImages);
+
+            $gallery_imagesarr = $imageNames;
+            $gallery=[];
+
+            foreach($gallery_imagesarr as $img){
+
+                if (file_exists("..".$gallery_path."/".$img)) {
+
+                    $gallery=array_merge($gallery,["https://192.168.1.100:443/nami-clone-data-api".$gallery_path."/".$img]);
+                    
+                } else {
+                    
+                    // http_response_code(404);
+                    $gallery=array_merge($gallery,['image file not found.']);
+            
+                }
+            }
+            $imagesarr["id-" . $id]=array_merge($imagesarr["id-" . $id],['gallery' => $gallery]);
+        } 
+        
+    }
+
+
+    //get screens
+    $screenspath='../storage/projects/images/'.$id."/screens";
+    if ($attach && is_dir($screenspath)) {
+
+        $screens_path='/storage/projects/images/'.$id."/screens";
+        $screens_type = '.webp';
+        $screens_imagesarr = [];
+    
+        $pattern = "{$screenspath}/*{$screens_type}";
+        // Use glob() to find files matching the pattern and merge them into the array
+        $foundImages = glob($pattern);
+        if ($foundImages) {
+
+            $imageNames = array_map('basename', $foundImages);
+
+            $screens_imagesarr = $imageNames;
+            $screens=[];
+
+            foreach($screens_imagesarr as $img){
+
+                if (file_exists("..".$screens_path."/".$img)) {
+
+                    $screens=array_merge($screens,["https://192.168.1.100:443/nami-clone-data-api".$screens_path."/".$img]);
+                    
+                } else {
+                    
+                    // http_response_code(404);
+                    $screens=array_merge($screens,['image file not found.']);
+            
+                }
+            }
+            $imagesarr["id-" . $id]=array_merge($imagesarr["id-" . $id],['screens' => $screens]);
+        } 
+        
+    }
 
     return($imagesarr);
-
-    //! product file ###########--
 
 }
 

@@ -62,6 +62,9 @@ function getpagename($page){
     else if($page=="services"){return $page;}
     else if($page=="products"){return $page;}
     else if($page=="productdetails"){return $page;}
+    else if($page=="projectdetails"){return $page;}
+    else if($page=="marketing"){return $page;}
+    else if($page=="blogs"){return $page;}
     //$routes list
 
     return "main";

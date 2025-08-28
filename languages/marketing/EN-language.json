@@ -1,0 +1,38 @@
+{
+    "header":{
+        "subtitle":"You are my partner in everything",
+        "description":"At Nami Corporation, we create advanced marketing solutions that put our clients ahead of the competition. Our team of experts works on design and implementationDigital marketing strategies that achieve tangible results and enhance the presence of brands online. We are always looking forWe are looking for talented marketers to join our team and contribute to the success of our clients. Join us to be part of this exciting marketing journey!"
+    },
+    "marketers":{
+        "header":{
+            "title":"Our certified marketers",
+            "subtitle":"Get to know the most prominent marketers who speak on behalf of our company"
+        },
+        "marketersList" : [
+            {
+                "country":{"icon":"https://192.168.1.100:443/nami-clone-data-api/storage/country/images/SA.svg","title":"Agent Saudi Arabia"},
+                "marketer":{"name":"احمد ابوعتمان"}
+            },
+            {
+                "country":{"icon":"https://192.168.1.100:443/nami-clone-data-api/storage/country/images/EG.svg","title":"Agent Egypt"},
+                "marketer":{"name":"محمد العشري"}
+            }
+        ]
+    },
+    "partnership":{
+        "header":{
+            "title":"How to be our partner",
+            "subtitle":"Marketer partnership system"
+        },
+        "questions":[
+            {
+                "Q":"What is my role if I want to join this system?",
+                "A":"The sole role is to find clients for Nami. Start by searching for people in your network or on the internet and social media platforms who need websites or mobile apps. If the client you bring requests a service from Nami, you have now become a partner of Nami."
+            },
+            {
+                "Q":"What is my role if I want to join this system?",
+                "A":"Nami has introduced a new system called the \"Marketer Partnership Program,\" designed for those working in marketing and anyone looking to increase their income during their spare time."
+            }
+        ]
+    }
+}

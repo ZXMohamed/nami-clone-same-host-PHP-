@@ -1,12 +1,8 @@
 <?php
-include ("../scripts/dbcontroll.php");
-include ("../scripts/storagecontroll.php");
+include ("../controls/db/controller.php");
+include ("../controls/storage/controller.php");
+include ("../configs/headerconfig.php");
 
-header('Content-Type: application/json; charset=utf-8');
-header("Access-Control-Allow-Origin: " . $_SERVER['HTTP_ORIGIN']);
-header("Access-Control-Allow-Credentials: true");
-header("Access-Control-Allow-Methods: GET, POST, OPTIONS");
-header("Access-Control-Allow-Headers: Content-Type, Authorization");
 
 if ($_SERVER["REQUEST_METHOD"] == "GET") {
 
@@ -19,8 +15,8 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
         //$get all services data from db
         //$get all services image from storage
 
-        $services =  getservices("all");
-        $images = getservicesimage("all");
+        $services =  getServices("all");
+        $images = getServicesImage("all");
 
     } else if(ctype_digit($id)) {
 
@@ -28,8 +24,8 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
         //$get service data from db for id 
         //$get service image from storage for id
 
-        $services =  getservices($id);
-        $images = getservicesimage($id);
+        $services =  getServices($id);
+        $images = getServicesImage($id);
             
     }
 
@@ -37,7 +33,11 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
 
         $service['objectives'] = json_decode($service['objectives'],true);
         
-        $new = ["id-" . $service['id'] => array_merge($service,$images['id-' . $service['id']])];
+        if(array_key_exists('id-' . $service['id'],$images)){
+            $new = [array_merge($service,$images['id-' . $service['id']])];
+        }else{
+            $new = [array_merge($service,["image"=>null])];
+        }
         
         $output=array_merge($output,$new);
     }

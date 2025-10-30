@@ -1,4 +1,7 @@
 {
+    "page":{
+        "title":"Service details"
+    },
     "serviceOrder":{
         "objectivesList":{
             "title":"Service objectives"

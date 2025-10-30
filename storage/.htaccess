@@ -1,0 +1,16 @@
+# CORS for image files only
+<FilesMatch "\.(webp|jpg|jpeg|png|gif|svg|ico)$">
+    Header always set Access-Control-Allow-Origin "*"
+    Header always set Access-Control-Allow-Methods "GET, OPTIONS"
+    Header always set Access-Control-Allow-Headers "Origin, X-Requested-With, Content-Type, Accept, Authorization"
+</FilesMatch>
+
+# Handle preflight requests for all file types
+RewriteEngine On
+RewriteCond %{REQUEST_METHOD} OPTIONS
+RewriteRule ^(.*)$ $1 [R=200,L]
+
+# Force Apache to process .htaccess files
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+</IfModule>

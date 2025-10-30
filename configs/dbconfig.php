@@ -1,5 +1,7 @@
 <?php
-//$cors
+
+header('Cache-Control: public, max-age=86400');
+
 //$connect db
 
     $servername = "localhost";

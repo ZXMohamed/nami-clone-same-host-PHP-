@@ -1,4 +1,7 @@
 {
+    "page":{
+        "title":"تفاصيل الخدمة"
+    },
     "serviceOrder":{
         "objectivesList":{
             "title":"اهداف الخدمة"

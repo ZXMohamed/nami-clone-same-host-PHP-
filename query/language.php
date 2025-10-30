@@ -1,31 +1,18 @@
 <?php
 
-
-include ("../scripts/storagecontroll.php");
-
-// header("Access-Control-Allow-Origin: *");
-header("Access-Control-Allow-Origin: ". $_SERVER['HTTP_ORIGIN']);// echo $_SERVER['HTTP_ORIGIN'];
-header('Content-Type: application/json; charset=utf-8');
-header("Access-Control-Allow-Credentials: true");
-header("Access-Control-Allow-Methods: GET, POST, OPTIONS");
-header("Access-Control-Allow-Headers: Content-Type, Authorization");
-
-ini_set("session.cookie_samesite","None");
-ini_set("session.cookie_secure",'1');
-ini_set("session.cookie_httponly",'1');
-// ini_set("session.use_strict_mode",'1');
-
-session_start(
-    
-    //  'cookie_lifetime' => 86400,
-    // 'read_and_close'  => false
+include ("../controls/storage/controller.php");
+include ("../configs/headerconfig.php");
+include ("../configs/sessionconfig.php");
+include ("../configs/defaultLanguage.php");
 
 
-);
+$availableLanguagesJson = jsonFileFetch("../languages/availablelanguages.json");
 
-//$handle by availablelanguage json
-$EN = "EN";
-$AR = "AR";
+if(is_string($availableLanguagesJson)){
+    $availableLanguages = json_decode($availableLanguagesJson,true)["languages"];
+}else if(is_array($availableLanguagesJson) && array_key_exists("error",$availableLanguagesJson)){
+    $availableLanguages = null;
+}
 
 if ($_SERVER["REQUEST_METHOD"] == "GET") {
     
@@ -33,40 +20,53 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
 
         $page = htmlspecialchars($_GET['page']);
 
-        $lang = array_key_exists("lang", $_GET)?htmlspecialchars($_GET['lang']):$EN;
+        $lang = array_key_exists("lang", $_GET)?htmlspecialchars($_GET['lang']):$defaultLanguage;
         
-        //$handle by availablelanguage json
-        if (empty($lang)|| $lang==$EN) {
-    
-            echo json_encode(getlanguage($EN,getpagename($page)));
+        $requestedPage = validatePageName($page);
+        if(!$requestedPage){
+            http_response_code(404);
+            echo json_encode(["error"=>"Unknow Page!"]);
+            die();
+        }
+
+        //$handle by availableLanguage json
+        if (empty($lang) || $availableLanguages == null) {
+            http_response_code(200);
+            echo json_encode(getLanguage($defaultLanguage,$requestedPage));
+            $_SESSION["lang"] = $defaultLanguage;
             
-            $_SESSION["lang"] = $EN;
-    
-    
-        } else if( $lang==$AR) {
-    
-            echo json_encode(getlanguage($AR,getpagename($page)));
-            
-            $_SESSION["lang"] = $AR;
-    
-    
+        } else{
+            $unKnowLanguage = true;
+            foreach($availableLanguages as $AL){
+                if( $lang==$AL["requestName"]) {
+                    http_response_code(200);
+                    echo json_encode(getLanguage($AL["requestName"],$requestedPage));
+                    $_SESSION["lang"] = $AL["requestName"];
+                    $unKnowLanguage = false;
+                }
+            }
+            if($unKnowLanguage){
+                http_response_code(404);
+                echo json_encode(["error"=>"Unknow Language!"]);
+            }
         }
 
     }
 
 }
 
-function getpagename($page){
+function validatePageName($page){
 
     if($page=="main"){return $page;}
-    else if($page=="services"){return $page;}
+    else if($page=="service details"){return $page;}
     else if($page=="products"){return $page;}
-    else if($page=="productdetails"){return $page;}
-    else if($page=="projectdetails"){return $page;}
+    else if($page=="product details"){return $page;}
+    else if($page=="project details"){return $page;}
     else if($page=="marketing"){return $page;}
     else if($page=="blogs"){return $page;}
+    else if($page=="portfolio"){return $page;}
     //$routes list
 
-    return "main";
+    return null;
 
 }

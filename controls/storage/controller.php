@@ -1,5 +1,7 @@
 <?php
-    include("../errors/storageerrors.php");
+
+    include_once("../configs/sessionconfig.php");
+    include_once("../errors/storageerrors.php");
     include("locations.php");
     include("utils.php");
 
@@ -77,7 +79,7 @@
         $state=fileExist("..".$pdf);
 
         if(array_key_exists("path",$state))
-            return "https://192.168.1.100:443/nami-clone-data-api".$pdf;
+            return ["url"=>"https://192.168.1.100:443/nami-clone-data-api".$pdf];
         elseif(array_key_exists("error",$state))
             return $state;
 
@@ -184,7 +186,7 @@
                     }
                 }
 
-                if(array_key_exists("image",$imagesArr["id-" . $id])){
+                if(!empty($imagesArr)){
 
                     $imagesArr["id-" . $id]=array_merge($imagesArr["id-" . $id],['gallery' => $gallery]);
 
@@ -229,7 +231,7 @@
                 
                     }
                 }
-                if(array_key_exists("image",$imagesArr["id-" . $id])){
+                if(!empty($imagesArr)){
 
                     $imagesArr["id-" . $id]=array_merge($imagesArr["id-" . $id],['screens' => $screens]);
                     

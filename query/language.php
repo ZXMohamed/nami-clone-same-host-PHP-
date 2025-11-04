@@ -2,8 +2,8 @@
 
 include ("../controls/storage/controller.php");
 include ("../configs/headerconfig.php");
-include ("../configs/sessionconfig.php");
-include ("../configs/defaultLanguage.php");
+include_once ("../configs/sessionconfig.php");
+include_once ("../configs/defaultLanguage.php");
 
 
 $availableLanguagesJson = jsonFileFetch("../languages/availablelanguages.json");

@@ -2,7 +2,7 @@
 
 include ("../controls/storage/controller.php");
 include ("../configs/headerConfig.php");
-include ("../configs/sessionConfig.php");
+include_once ("../configs/sessionConfig.php");
 
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {

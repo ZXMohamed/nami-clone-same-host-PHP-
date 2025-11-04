@@ -14,6 +14,11 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
         //$get all services badge image from storage
 
         $products = getProducts("all");
+        if(array_key_exists("error",$products)){
+            echo json_encode($products);
+            die();
+        }
+
         $images = getProductsImage("all");
         $servicesBadgeImages = getServicesBadgeImage("all");
 
@@ -59,6 +64,11 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
         //$get all services badge image from storage for product of id
         
         $products = getProducts($id);
+        if(array_key_exists("error",$products)){
+            echo json_encode($products);
+            die();
+        }
+
         $images = getProductsImage($id);
         $docs = getProductsDoc($id);
 
@@ -70,19 +80,21 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
 
             $newProductServiceBadges=[];
 
-            foreach($productServiceBadges as $psb){
-
-                $servicesBadgeImages = getServicesBadgeImage($psb['id']);
-
-                if(array_key_exists('id-' . $psb['id'],$servicesBadgeImages)){
-                    $newPSB = [array_merge($psb,$servicesBadgeImages['id-' . $psb['id']])];
+            if($productServiceBadges){                
+                foreach($productServiceBadges as $psb){
+    
+                    $servicesBadgeImages = getServicesBadgeImage($psb['id']);
+    
+                    if(array_key_exists('id-' . $psb['id'],$servicesBadgeImages)){
+                        $newPSB = [array_merge($psb,$servicesBadgeImages['id-' . $psb['id']])];
+                    }
+                    else{
+                        $newPSB = [array_merge($psb,["image"=>null])];
+                    }
+    
+                    $newProductServiceBadges = array_merge($newProductServiceBadges,$newPSB);
+    
                 }
-                else{
-                    $newPSB = [array_merge($psb,["image"=>null])];
-                }
-
-                $newProductServiceBadges = array_merge($newProductServiceBadges,$newPSB);
-
             }
 
             $product['serviceBadges'] = $newProductServiceBadges;

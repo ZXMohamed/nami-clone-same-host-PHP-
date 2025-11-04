@@ -1,26 +1,34 @@
 <?php
+
+    include_once ("utils.php");
+
+
     function jsonFileFetch($path){
 
-        if (!file_exists($path)) {
+        $errorsMsgs = errorsMsgs();
         
+        if (!file_exists($path)) {
+            
             http_response_code(404);
-            return ['error' => 'File Not Found!'];
+            return ['error' => $errorsMsgs["notFound-storage"]];
             
         }
-
+        
         $jsonData = file_get_contents($path);
-    
+        
         if ($jsonData === false) {
             http_response_code(500);
-            return ['error' => 'Could Not Read File!'];
+            return ['error' => $errorsMsgs["unReadable"]];
         } else {
-
+            
             return($jsonData);
         }
-
+        
     }
-
+    
     function fileExist($path){
+        
+        $errorsMsgs = errorsMsgs();
 
         if (file_exists($path)) {
 
@@ -29,7 +37,7 @@
         } else {
 
             http_response_code(404);
-            return ['error' => 'File Not Found!'];
+            return ['error' => $errorsMsgs["notFound-storage"]];
 
         }
 

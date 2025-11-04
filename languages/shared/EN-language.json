@@ -17,6 +17,7 @@
     },
     "navBar":{
         "navLogo":"https://192.168.1.100/nami-clone-data-api/storage/images/global/namilogo-EN.svg",
+        "navLogoAlt":"Nami Software Solutions",
         "navTabs":{
                 "Home":{"title": "Home"},
                 "About us":{"title":"About us"},
@@ -40,6 +41,7 @@
     },
     "footer":{
         "footerLogo":"https://192.168.1.100/nami-clone-data-api/storage/images/global/namilogo-EN.svg",
+        "footerLogoAlt":"Nami Software Solutions",
         "description":"At Integrated Solutions, we combine creativity and professionalism to transform your ideas into inspiring digital experiences. Connect with us today to achieve tangible success together.",
         "tabs":{
             "services":{

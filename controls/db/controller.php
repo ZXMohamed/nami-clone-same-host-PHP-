@@ -1,11 +1,12 @@
 <?php
 
 include("../configs/dbconfig.php");
-include("../configs/sessionconfig.php");
-include("../errors/dberrors.php");
+include_once("../configs/sessionconfig.php");
+include_once("../errors/dberrors.php");
+include_once("../configs/defaultLanguage.php");
 
 //$get language form session
-$language = array_key_exists("lang",$_SESSION) ? strtolower($_SESSION["lang"]) : "en";
+$language = array_key_exists("lang",$_SESSION) ? strtolower($_SESSION["lang"]) : $defaultLanguage;
 // echo $_SESSION["lang"];
 
 
@@ -59,12 +60,12 @@ function getProducts($id) {
     global $conn, $language;
 
     $serviceBadgesFormat = "CONCAT( '[', GROUP_CONCAT(DISTINCT CONCAT( '{', '\"id\":\"', `service-badge`.id, '\",', '\"title\":\"', `service-badge`.`title-".$language."`, '\",', '\"link\":\"', `products_service_badge`.link, '\"', '}' )), ']' )";
-    $serviceBadgeCollection="JOIN products ON products.id = products_service_badge.pid JOIN `service-badge` ON `service-badge`.id = products_service_badge.sbid";
+    $serviceBadgeCollection="JOIN products_service_badge ON products.id = products_service_badge.pid JOIN `service-badge` ON `service-badge`.id = products_service_badge.sbid";
     
     if($id == "all"){
 
         $requestedCols="products.id, products.`title-".$language."` as title, products.`description-".$language."` as description, ".$serviceBadgesFormat."AS serviceBadges";
-        $tablesCollection="products_service_badge ".$serviceBadgeCollection;
+        $tablesCollection="products ".$serviceBadgeCollection;
         
         $productsSQL = "SELECT ".$requestedCols." FROM ".$tablesCollection." GROUP BY products.id";
     }
@@ -80,7 +81,7 @@ function getProducts($id) {
         $featuresCollection="LEFT JOIN products_features ON products_features.id = products.id";
         $objectivesCollection="LEFT JOIN products_objectives ON products_objectives.id = products.id";
         
-        $tablesCollection="products_service_badge ".$serviceBadgeCollection." ".$programmingLanguagesCollection." ".$featuresCollection." ".$objectivesCollection;
+        $tablesCollection="products ".$serviceBadgeCollection." ".$programmingLanguagesCollection." ".$featuresCollection." ".$objectivesCollection;
 
         $queryCondition="where products.id = ".$id;
         
@@ -125,7 +126,7 @@ function getProjectById($id) {
     global $conn, $language;
 
     $serviceBadgesFormat = "CONCAT( '[', GROUP_CONCAT(DISTINCT CONCAT( '{', '\"id\":\"', `service-badge`.id, '\",', '\"title\":\"', `service-badge`.`title-".$language."`, '\",', '\"link\":\"', `projects_service_badge`.link, '\"', '}' )), ']' )";
-    $serviceBadgeCollection="JOIN projects ON projects.id = projects_service_badge.pid JOIN `service-badge` ON `service-badge`.id = projects_service_badge.sbid";
+    $serviceBadgeCollection="LEFT JOIN projects_service_badge ON projects.id = projects_service_badge.pid LEFT JOIN `service-badge` ON `service-badge`.id = projects_service_badge.sbid";
     
     $programmingLanguagesFormat="CONCAT('[', GROUP_CONCAT(DISTINCT CONCAT('{','\"id\":\"', `programming-languages`.id, '\",','\"title\":\"', `programming-languages`.title, '\"','}')), ']')";
     $featuresFormat="CONCAT('[', GROUP_CONCAT(DISTINCT CONCAT('\"', projects_features.`feature-".$language."`, '\"')), ']')";
@@ -137,13 +138,12 @@ function getProjectById($id) {
     $featuresCollection="LEFT JOIN projects_features ON projects_features.id = projects.id";
     // $objectivesCollection="LEFT JOIN projects_objectives ON projects_objectives.id = projects.id";
     
-    $tablesCollection="projects_service_badge ".$serviceBadgeCollection." ".$programmingLanguagesCollection." ".$featuresCollection;//." ".$objectivesCollection;
+    $tablesCollection="projects ".$serviceBadgeCollection." ".$programmingLanguagesCollection." ".$featuresCollection;//." ".$objectivesCollection;
 
     $queryCondition="where projects.id = ".$id;
     
     $projectsSQL = "SELECT ".$requestedCols." FROM ".$tablesCollection." ".$queryCondition." GROUP BY projects.id;";
     
-
     $projectsResult = $conn->query($projectsSQL);
 
     return dbResult($projectsResult);
@@ -173,7 +173,7 @@ function getProjectsByCat($cat,$count,$search) {
 
 //*jobs
 // echo "<br>".json_encode(getjobs());
-function getjobs() {
+function getJobs() {
 
     global $conn;
 

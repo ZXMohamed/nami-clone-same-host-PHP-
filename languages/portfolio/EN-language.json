@@ -1,6 +1,11 @@
 {
     "page":{
-        "title":"Our Portfolio | Web Design, Mobile Apps & Branding Projects"
+        "title":"Our Portfolio | Web Design, Mobile Apps & Branding Projects",
+        "meta":{
+            "title":"Our Portfolio | Nami Software Solutions",
+            "description":"At Nami Corporation, we excel at providing innovative and advanced web and mobile solutions. We specialize inDesign and development of websites and mobile applications tailored to meet the needs of our customers unique. Explore how we can help you achieve your digital goals with the best quality and highest standards.",
+            "image":"https://192.168.1.100/nami-clone-data-api/storage/images/global/namilogo-EN.svg"
+        }
     },
     "header":{
         "subtitle":"We bring your digital vision to life",

@@ -14,6 +14,11 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
         $id = htmlspecialchars($_GET['id']);
 
         $projects = getProjectById($id);
+        if(array_key_exists("error",$projects)){
+            echo json_encode($projects);
+            die();
+        }
+
         // $images = getProjectsImage($id);
 
         $output = [];
@@ -26,19 +31,21 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
 
             $newProjectServiceBadges=[];
 
-            foreach($projectServiceBadges as $psb){
-
-                $servicesBadgeImages = getServicesBadgeImage($psb['id']);
-
-                if(array_key_exists('id-' . $psb['id'],$servicesBadgeImages)){
-                    $newPSB = [array_merge($psb,$servicesBadgeImages['id-' . $psb['id']])];
+            if($projectServiceBadges){
+                foreach($projectServiceBadges as $psb){
+    
+                    $servicesBadgeImages = getServicesBadgeImage($psb['id']);
+    
+                    if(array_key_exists('id-' . $psb['id'],$servicesBadgeImages)){
+                        $newPSB = [array_merge($psb,$servicesBadgeImages['id-' . $psb['id']])];
+                    }
+                    else{
+                        $newPSB = [array_merge($psb,["image"=>null])];
+                    }
+    
+                    $newProjectServiceBadges = array_merge($newProjectServiceBadges,$newPSB);
+    
                 }
-                else{
-                    $newPSB = [array_merge($psb,["image"=>null])];
-                }
-
-                $newProjectServiceBadges = array_merge($newProjectServiceBadges,$newPSB);
-
             }
             
             $project['serviceBadges'] = $newProjectServiceBadges;
@@ -51,9 +58,9 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
             
             //$new = ["id-" . $project["id"] => array_merge($project,$images['id-' . $project["id"]],$images["gallery"] ?? [],$images["screens"] ?? [])];
             if(array_key_exists('id-' . $project['id'],$images)){
-                $new = [array_merge($project,$images['id-' . $project["id"]],$images["gallery"] ?? [],$images["screens"] ?? [])];
+                $new = array_merge($project,$images['id-' . $project["id"]],$images["gallery"] ?? [],$images["screens"] ?? []);
             }else{
-                $new = [array_merge($project,["image"=>null],$images["gallery"] ?? [],$images["screens"] ?? [])];
+                $new = array_merge($project,["image"=>null],$images["gallery"] ?? [],$images["screens"] ?? []);
             }
             
             $output=array_merge($output,$new);

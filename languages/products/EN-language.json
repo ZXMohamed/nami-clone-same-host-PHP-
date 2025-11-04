@@ -1,6 +1,11 @@
 {
     "page":{
-        "title":"Our Products | Smart Software Solutions for Business Growth"
+        "title":"Our Products | Smart Software Solutions for Business Growth",
+        "meta":{
+            "title":"Our Products | Nami Software Solutions",
+            "description":"Nami Foundation provides integrated digital solutions for resale in website design And mobile applications. We resell upgraded products with the highest quality standards to meet your needs.",
+            "image":"https://192.168.1.100/nami-clone-data-api/storage/images/global/namilogo-EN.svg"
+        }
     },
     "header":{
         "subtitle":"Where quality meets innovation",

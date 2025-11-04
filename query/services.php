@@ -29,6 +29,11 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
             
     }
 
+    if(array_key_exists("error",$services)){
+        echo json_encode($services);
+        die();
+    }
+
     foreach($services as $service){
 
         $service['objectives'] = json_decode($service['objectives'],true);

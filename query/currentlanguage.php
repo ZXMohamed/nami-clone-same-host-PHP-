@@ -1,8 +1,8 @@
 <?php
 
-include ("../controls/storage/controller.php");
 include ("../configs/headerConfig.php");
 include_once ("../configs/sessionConfig.php");
+include ("../controls/storage/controller.php");
 
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
@@ -12,7 +12,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $lang = htmlspecialchars($_POST['lang']);
             
         $_SESSION["lang"] = $lang;
-    
+
     }
 
 }

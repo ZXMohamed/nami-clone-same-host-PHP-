@@ -4,7 +4,7 @@
         "meta":{
             "title":"التسويق | نامى للحلول البرمجية",
             "description":"في مؤسسة نامي، نبتكر حلول تسويقية متقدمة تضع عملاءنا في مقدمة المنافسة. فريقنا من الخبراء يعمل على تصميم وتنفيذاستراتيجيات تسويق رقمية تحقق نتائج ملموسة وتعزز من تواجد العلامات التجارية على الإنترنت. نحن نبحث دائمًا عن مسوقين موهوبين للانضمام إلى فريقنا والمساهمة في تحقيق النجاح لعملائنا. انضم إلينا لتكون جزءًا من رحلة التسويق المثيرة!",
-            "image":"https://192.168.1.100/nami-clone-data-api/storage/images/global/namilogo-AR.svg"
+            "image":"{baseUrl}storage/images/global/namilogo-AR.svg"
         }
     },
     "header":{
@@ -18,11 +18,11 @@
         },
         "marketersList" : [
             {
-                "country":{"icon":"https://192.168.1.100:443/nami-clone-data-api/storage/country/images/SA.svg","title":"وكيل السعودية"},
+                "country":{"icon":"{baseUrl}storage/country/images/SA.svg","title":"وكيل السعودية"},
                 "marketer":{"name":"احمد ابوعتمان"}
             },
             {
-                "country":{"icon":"https://192.168.1.100:443/nami-clone-data-api/storage/country/images/EG.svg","title":"وكيل مصر"},
+                "country":{"icon":"{baseUrl}storage/country/images/EG.svg","title":"وكيل مصر"},
                 "marketer":{"name":"محمد العشري"}
             }
         ]

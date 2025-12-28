@@ -4,7 +4,7 @@
         "meta":{
             "title":"Nami Software Solutions",
             "description":"For website design and development services and phone applications operating on the Android and iOS operating systems, the company provides integrated web solutions to all institutions in the world and has a huge customer base in all countries of the world.",
-            "image":"https://192.168.1.100/nami-clone-data-api/storage/images/global/namilogo-EN.svg"
+            "image":"{baseUrl}storage/images/global/namilogo-EN.svg"
         }
     },
     "home":{

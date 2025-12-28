@@ -1,3 +1,12 @@
 {
-    "languages":[{"title":"EN","requestName":"en"},{"title":"ع","requestName":"ar"}]
+    "languages":[
+        {
+            "title":"EN",
+            "requestName":"en"
+        },
+        {
+            "title":"ع",
+            "requestName":"ar"
+        }
+    ]
 }

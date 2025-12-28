@@ -4,7 +4,7 @@
         "meta":{
             "title":"Marketing | Nami Software Solutions",
             "description":"At Nami Corporation, we create advanced marketing solutions that put our clients ahead of the competition. Our team of experts works on design and implementationDigital marketing strategies that achieve tangible results and enhance the presence of brands online. We are always looking forWe are looking for talented marketers to join our team and contribute to the success of our clients. Join us to be part of this exciting marketing journey!",
-            "image":"https://192.168.1.100/nami-clone-data-api/storage/images/global/namilogo-EN.svg"
+            "image":"{baseUrl}storage/images/global/namilogo-EN.svg"
         }
     },
     "header":{
@@ -18,11 +18,11 @@
         },
         "marketersList" : [
             {
-                "country":{"icon":"https://192.168.1.100:443/nami-clone-data-api/storage/country/images/SA.svg","title":"Agent Saudi Arabia"},
+                "country":{"icon":"{baseUrl}storage/country/images/SA.svg","title":"Agent Saudi Arabia"},
                 "marketer":{"name":"احمد ابوعتمان"}
             },
             {
-                "country":{"icon":"https://192.168.1.100:443/nami-clone-data-api/storage/country/images/EG.svg","title":"Agent Egypt"},
+                "country":{"icon":"{baseUrl}storage/country/images/EG.svg","title":"Agent Egypt"},
                 "marketer":{"name":"محمد العشري"}
             }
         ]

@@ -4,7 +4,7 @@
         "meta":{
             "title":"منتجاتنا | نامى للحلول البرمجية",
             "description":"مؤسسة نامي تقدم حلولاً رقمية متكاملة لإعادة البيع في تصميم المواقع الإلكترونية وتطبيقات الجوال. نحن نعيد بيع منتجات مطورة بأعلى معايير الجودة لتلبية احتياجاتك",
-            "image":"https://192.168.1.100/nami-clone-data-api/storage/images/global/namilogo-AR.svg"
+            "image":"{baseUrl}storage/images/global/namilogo-AR.svg"
         }
     },
     "header":{

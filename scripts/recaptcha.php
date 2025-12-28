@@ -1,2 +1,4 @@
 <?php
-$reCaptchaSecret = "6LdAk10rAAAAACPCwzxYN5wCaSFfnbbJd5MQEAsw";
+    include_once("../configs/envconfig.php");
+    $reCaptchaSecret = $_ENV["RECAPTCHA_SECRET"];
+?>

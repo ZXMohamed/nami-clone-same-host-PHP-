@@ -24,7 +24,7 @@
 
         foreach($files as $file){
             $fileName = explode(".",$file)[0];
-            $filesArr=array_merge($filesArr, ["id-" . $fileName => [$fileType["title"] => "https://192.168.1.100:443/nami-clone-data-api".$path.$file]]);
+            $filesArr=array_merge($filesArr, ["id-" . $fileName => [$fileType["title"] => $_ENV["API_URL"]."/".$path.$file]]);
         } 
 
         return $filesArr;

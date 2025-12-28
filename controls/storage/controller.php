@@ -1,5 +1,6 @@
 <?php
 
+    include_once("../configs/envconfig.php");
     include_once("../configs/sessionconfig.php");
     include_once("../errors/storageerrors.php");
     include("locations.php");
@@ -27,9 +28,15 @@
         $sharedLangJsonState = jsonFileFetch($sharedLangJson);
 
         if(is_string($pageLangJsonState) && is_string($sharedLangJsonState)){
-            $pageLangJsonDataToObject =  json_decode($pageLangJsonState, true);
-            $sharedLangJsonDataToObject =  json_decode($sharedLangJsonState, true);
+
+            $pageLangJsonUrl=str_replace("{baseUrl}",$_ENV["API_URL"],$pageLangJsonState);
+            $sharedLangJsonUrl=str_replace("{baseUrl}",$_ENV["API_URL"],$sharedLangJsonState);
+            
+            $pageLangJsonDataToObject =  json_decode($pageLangJsonUrl, true);
+            $sharedLangJsonDataToObject =  json_decode($sharedLangJsonUrl, true);
+
             return array_merge_recursive($sharedLangJsonDataToObject,$pageLangJsonDataToObject);
+        
         }
         elseif((is_array($pageLangJsonState) && array_key_exists("error",$pageLangJsonState))){
             return $pageLangJsonState;
@@ -51,7 +58,8 @@
         $jsonFilePath = SOCIAL_FILE_PATH;
         $state = jsonFileFetch($jsonFilePath);
         if(is_string($state))
-            return $state;
+            return str_replace("{baseUrl}",$_ENV["API_URL"],$state);
+        
         elseif(is_array($state) && array_key_exists("error",$state))
             return json_encode($state);
 
@@ -64,7 +72,7 @@
         $jsonFilePath = LOCATION_FILE_PATH;
         $state = jsonFileFetch($jsonFilePath);
         if(is_string($state))
-            return $state;
+            return  str_replace("{baseUrl}",$_ENV["API_URL"],$state);
         elseif(is_array($state) && array_key_exists("error",$state))
             return json_encode($state);
 
@@ -79,7 +87,7 @@
         $state=fileExist("..".$pdf);
 
         if(array_key_exists("path",$state))
-            return ["url"=>"https://192.168.1.100:443/nami-clone-data-api".$pdf];
+            return ["url"=>$_ENV["API_URL"].$pdf];
         elseif(array_key_exists("error",$state))
             return $state;
 
@@ -176,7 +184,7 @@
 
                     if (file_exists("..".$gallery_path."/".$img)) {
 
-                        $gallery=array_merge($gallery,["https://192.168.1.100:443/nami-clone-data-api".$gallery_path."/".$img]);
+                        $gallery=array_merge($gallery,[$_ENV["API_URL"].$gallery_path."/".$img]);
                         
                     } else {
                         
@@ -222,7 +230,7 @@
 
                     if (file_exists("..".$screens_path."/".$img)) {
 
-                        $screens=array_merge($screens,["https://192.168.1.100:443/nami-clone-data-api".$screens_path."/".$img]);
+                        $screens=array_merge($screens,[$_ENV["API_URL"].$screens_path."/".$img]);
                         
                     } else {
                         

@@ -410,81 +410,134 @@ $pdo = new PDO('mysql:host=localhost;dbname='.$database.';charset=utf8', $userna
 
 
 <?php
-// Database connection details
-// $servername = "localhost";
-// $username = "root";
-// $password = "";
-// $dbname = "your_database_name";
+// // Database connection details
+// // $servername = "localhost";
+// // $username = "root";
+// // $password = "";
+// // $dbname = "your_database_name";
+
+// // try {
+//     $conn = new PDO("mysql:host=$servername;dbname=$database", $username, $password);
+//     // Set the PDO error mode to exception
+//     $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+
+//     // Path to the directory containing category folders
+//     $basePath = "../vfrvrfrfgr";
+
+//     // Get a list of all category folders
+//     $categoryFolders = scandir($basePath);
+
+//     // Prepare a statement for inserting into projects_category
+//     $stmt = $conn->prepare("INSERT INTO projects_category (pid, cid) VALUES (:pid, :cid)");
+
+//     foreach ($categoryFolders as $categoryFolder) {
+//         // Skip '.' and '..'
+//         if ($categoryFolder === '.' || $categoryFolder === '..') {
+//             continue;
+//         }
+
+//         // Check if it's a directory
+//         $categoryPath = $basePath . '/' . $categoryFolder;
+//         if (is_dir($categoryPath)) {
+
+//             // Get the category ID from the categories table
+//             $categoryTitle = $categoryFolder; // Assuming folder name is the category title
+//             $cidQuery = $conn->prepare("SELECT id FROM `portfolio-category` WHERE `title-en` = ?");
+//             $cidQuery->execute([$categoryTitle]);
+//             $cid = $cidQuery->fetchColumn();
+
+//             if ($cid) {
+//                 // Get all files (projects) in the category folder
+//                 $projectFiles = scandir($categoryPath);
+
+//                 foreach ($projectFiles as $projectFile) {
+//                     // Skip '.' and '..' and check for valid file
+//                     if ($projectFile === '.' || $projectFile === '..' || !is_file($categoryPath . '/' . $projectFile)) {
+//                         continue;
+//                     }
+
+//                     // Assuming the project title is the file name without the extension
+//                     $projectTitle = pathinfo($projectFile, PATHINFO_FILENAME);
+
+//                     // Get the project ID from the projects table
+//                     $pidQuery = $conn->prepare("SELECT id FROM projects WHERE `title-en` = ?");
+//                     $pidQuery->execute([$projectTitle]);
+//                     $pid = $pidQuery->fetchColumn();
+
+//                     if ($pid) {
+//                         // Insert the project-category relationship
+//                         $stmt->bindParam(':pid', $pid);
+//                         $stmt->bindParam(':cid', $cid);
+//                         $stmt->execute();
+//                     } else {
+//                         echo "Project '{$projectTitle}' not found in the 'projects' table.\n";
+//                     }
+//                 }
+//             } else {
+//                 echo "Category '{$categoryTitle}' not found in the 'categories' table.\n";
+//             }
+//         }
+//     }
+
+//     echo "Projects and categories have been successfully linked.\n";
+
+// // } catch(PDOException $e) {
+// //     echo "Connection failed: " . $e->getMessage();
+// // }
+
+// // Close the connection
+// $conn = null;
+?>
+
+<?php 
+// 1. Database Configuration
+// $host = 'localhost';
+// $db   = 'nami-db';
+// $user = 'root';
+// $pass = '';
+// $charset = 'utf8mb4';
+
+// $dsn = "mysql:host=$host;dbname=$db;charset=$charset";
+// $options = [
+//     PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
+//     PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+//     PDO::ATTR_EMULATE_PREPARES   => false,
+// ];
 
 // try {
-    $conn = new PDO("mysql:host=$servername;dbname=$database", $username, $password);
-    // Set the PDO error mode to exception
-    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
-
-    // Path to the directory containing category folders
-    $basePath = "../vfrvrfrfgr";
-
-    // Get a list of all category folders
-    $categoryFolders = scandir($basePath);
-
-    // Prepare a statement for inserting into projects_category
-    $stmt = $conn->prepare("INSERT INTO projects_category (pid, cid) VALUES (:pid, :cid)");
-
-    foreach ($categoryFolders as $categoryFolder) {
-        // Skip '.' and '..'
-        if ($categoryFolder === '.' || $categoryFolder === '..') {
-            continue;
-        }
-
-        // Check if it's a directory
-        $categoryPath = $basePath . '/' . $categoryFolder;
-        if (is_dir($categoryPath)) {
-
-            // Get the category ID from the categories table
-            $categoryTitle = $categoryFolder; // Assuming folder name is the category title
-            $cidQuery = $conn->prepare("SELECT id FROM `portfolio-category` WHERE `title-en` = ?");
-            $cidQuery->execute([$categoryTitle]);
-            $cid = $cidQuery->fetchColumn();
-
-            if ($cid) {
-                // Get all files (projects) in the category folder
-                $projectFiles = scandir($categoryPath);
-
-                foreach ($projectFiles as $projectFile) {
-                    // Skip '.' and '..' and check for valid file
-                    if ($projectFile === '.' || $projectFile === '..' || !is_file($categoryPath . '/' . $projectFile)) {
-                        continue;
-                    }
-
-                    // Assuming the project title is the file name without the extension
-                    $projectTitle = pathinfo($projectFile, PATHINFO_FILENAME);
-
-                    // Get the project ID from the projects table
-                    $pidQuery = $conn->prepare("SELECT id FROM projects WHERE `title-en` = ?");
-                    $pidQuery->execute([$projectTitle]);
-                    $pid = $pidQuery->fetchColumn();
-
-                    if ($pid) {
-                        // Insert the project-category relationship
-                        $stmt->bindParam(':pid', $pid);
-                        $stmt->bindParam(':cid', $cid);
-                        $stmt->execute();
-                    } else {
-                        echo "Project '{$projectTitle}' not found in the 'projects' table.\n";
-                    }
-                }
-            } else {
-                echo "Category '{$categoryTitle}' not found in the 'categories' table.\n";
-            }
-        }
-    }
-
-    echo "Projects and categories have been successfully linked.\n";
-
-// } catch(PDOException $e) {
-//     echo "Connection failed: " . $e->getMessage();
+//     $pdo = new PDO($dsn, $user, $pass, $options);
+// } catch (\PDOException $e) {
+//     die("Database Connection Error: " . $e->getMessage());
 // }
 
-// Close the connection
-$conn = null;
+// 2. Helper function to create a URL-friendly slug
+function slugify($text) {
+    $text = strtolower($text);
+    // $text = preg_replace('/[^a-z0-9\s-]/', '', $text);
+    $text = preg_replace('/[\s-]+/', '-', $text);
+    return trim($text, '-');
+}
+
+// 3. Fetch data from table
+$stmt = $pdo->query("SELECT id, `title-ar` FROM projects");
+$projects = $stmt->fetchAll();
+
+$txt="";
+
+// 5. Loop through projects
+foreach ($projects as $project) {
+    $id = $project['id'];
+    $titleSlug = slugify($project['title-ar']);
+    
+    // Construct the URL
+    $url = "/en/project-details/$titleSlug/$id";
+    
+    $txt = $txt.("<url>
+        <loc>" . htmlspecialchars($url) . "</loc>
+        <lastmod>2025-10-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>");
+}
+echo "<textarea>".$txt."</textArea>";
 ?>

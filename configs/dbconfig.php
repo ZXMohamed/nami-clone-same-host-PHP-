@@ -2,7 +2,7 @@
 
 header('Cache-Control: public, max-age=86400');
 
-//$connect db
+    //$connect db
 
     $servername = "localhost";
     $username = "root";

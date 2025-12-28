@@ -1,2 +1,3 @@
 <?php
-include("scripts/configrution.php");
+
+    echo ("NAMI Software Solution Clone API");

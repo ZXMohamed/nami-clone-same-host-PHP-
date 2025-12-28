@@ -11,7 +11,7 @@ $language = array_key_exists("lang",$_SESSION) ? strtolower($_SESSION["lang"]) :
 
 
 //*services
-// echo "<br>".json_encode(getservices("5"));
+// echo "<br>".json_encode(getServices("5"));
 function getServices($id) {
 
     global $conn, $language;
@@ -30,7 +30,7 @@ function getServices($id) {
 }
 
 //*services why-sec + QA
-// echo "<br>".json_encode(getwhysec());
+// echo "<br>".json_encode(getWhySec());
 function getWhySec() {
 
     global $conn, $language;
@@ -108,7 +108,7 @@ function getStatistics() {
 
 //*projects
 //$from portfolio-category
-// echo "<br>".json_encode(getportfolioscategory("all"));
+// echo "<br>".json_encode(getPortfoliosCategory("all"));
 function getPortfolioCategory() {
 
     global $conn, $language;
@@ -120,7 +120,7 @@ function getPortfolioCategory() {
     return dbResult($categoryResult);
 }
 //$from projects by id
-// echo "<br>".json_encode(getprojectbyid("6"));
+// echo "<br>".json_encode(getProjectById("6"));
 function getProjectById($id) {
 
     global $conn, $language;
@@ -150,7 +150,7 @@ function getProjectById($id) {
 
 }
 //from projects
-// echo "<br>".json_encode(getprojectsbycat("all"));
+// echo "<br>".json_encode(getProjectsByCat("all"));
 function getProjectsByCat($cat,$count,$search) {
 
     global $conn, $language;
@@ -172,7 +172,7 @@ function getProjectsByCat($cat,$count,$search) {
 }
 
 //*jobs
-// echo "<br>".json_encode(getjobs());
+// echo "<br>".json_encode(getJobs());
 function getJobs() {
 
     global $conn;

@@ -16,7 +16,7 @@
         }
     },
     "navBar":{
-        "navLogo":"https://192.168.1.100/nami-clone-data-api/storage/images/global/namilogo-AR.svg",
+        "navLogo":"{baseUrl}storage/images/global/namilogo-AR.svg",
         "navLogoAlt":"نامى للحلول البرمجية",
         "navTabs":{
             "Home":{"title": "الرئيسية"},
@@ -40,7 +40,7 @@
         "delay":1020
     },
     "footer":{
-        "footerLogo":"https://192.168.1.100/nami-clone-data-api/storage/images/global/namilogo-AR.svg",
+        "footerLogo":"{baseUrl}storage/images/global/namilogo-AR.svg",
         "footerLogoAlt":"نامى للحلول البرمجية",
         "description":"نحن في شركة الحلول المتكاملة، نجمع بين الإبداع والاحترافية لتحويل أفكارك إلى تجارب رقمية ملهمة. تواصل معنا اليوم لنحقق معًا نجاحًا ملموسًا.",
         "tabs":{

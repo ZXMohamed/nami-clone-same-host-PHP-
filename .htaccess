@@ -1,0 +1,16 @@
+RewriteEngine On
+
+# 1) Remove trailing slash (except root)
+RewriteCond %{REQUEST_URI} .+/$
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+# 2) Do NOT rewrite real files or directories
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# 3) Do NOT rewrite assets
+RewriteRule \.(js|mjs|css|png|jpg|jpeg|gif|svg|webp|ico|pdf|woff2?)$ - [L]
+
+# 4) SPA fallback
+RewriteRule ^ index.html [L]

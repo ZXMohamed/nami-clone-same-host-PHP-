@@ -1,0 +1,1 @@
+import { j as e } from "./index-CIhE0ILq.js"; const o ="./frontend/dist/assets/our%20side%20video-BUAJzORD.mp4",r=()=>e.jsx("video",{loop:!0,autoPlay:!0,muted:!0,className:"sideVideo",children:e.jsx("source",{src:o,type:"video/mp4"})});export{r as default};

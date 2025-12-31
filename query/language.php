@@ -40,8 +40,8 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
             foreach($availableLanguages as $AL){
                 if( $lang==$AL["requestName"]) {
                     http_response_code(200);
-                    echo json_encode(getLanguage($AL["requestName"],$requestedPage));
-                    $_SESSION["lang"] = $AL["requestName"];
+                    echo json_encode(getLanguage(strtoupper($AL["requestName"]),$requestedPage));
+                    $_SESSION["lang"] = strtoupper($AL["requestName"]);
                     $unKnowLanguage = false;
                 }
             }
